@@ -20,7 +20,7 @@ AddType "text/plain; charset=UTF-8" .txt
 
   RewriteCond %{HTTP_USER_AGENT} !Googlebot [NC]
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
-  RewriteRule ^(faq-marek|zrodla|cel-serwisu|regulamin|polityka-prywatnosci|polityka-cookies|kontakt)/?$ $1.md [L,T=text/markdown;charset=UTF-8]
+  RewriteRule ^(jak-to-dziala|faq-marek|zrodla|regulamin|polityka-prywatnosci|polityka-cookies|kontakt)/?$ $1.md [L,T=text/markdown;charset=UTF-8]
 
   # Standardowy fallback SPA dla brakujacych sciezek
   RewriteCond %{REQUEST_FILENAME} !-f

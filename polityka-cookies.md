@@ -20,4 +20,4 @@ Jeżeli w przyszłości administrator uruchomi narzędzia analityczne lub reklam
 
 Niezależnie od powyższego użytkownik może w każdej chwili samodzielnie zarządzać plikami cookies w ustawieniach swojej przeglądarki internetowej (Chrome, Firefox, Safari, Edge).
 
-W sprawach dotyczących niniejszej informacji można skorzystać z danych kontaktowych administratora wskazanych w [Polityce prywatności (pkt 7)](../polityka-prywatnosci/#administrator-danych) lub z formularza na stronie [Kontakt](../kontakt/).
+W sprawach dotyczących niniejszej informacji można skorzystać z danych kontaktowych administratora wskazanych w [Polityce prywatności (pkt 7)](../polityka-prywatnosci/#administrator-danych) lub na stronie [Kontakt](../kontakt/).

@@ -1,6 +1,6 @@
 # KosztPożyczek
 
-> Informacyjne zestawienie 11 pierwszych pożyczek krótkoterminowych 0% (chwilówek) w Polsce: kwoty promocyjne, okresy spłaty, opłaty weryfikacyjne, koszty po utracie promocji, lista pośredników i pozycji wykluczonych oraz osobne FAQ 11 firm (110 pytań).
+> Informacyjny serwis porównujący oferty pożyczek pozabankowych online w Polsce, w tym zestawienie 11 pierwszych pożyczek 0% wraz z kosztami, listą pośredników i pozycji wykluczonych oraz FAQ 11 firm (110 pytań).
 
 Stan danych: 25.12.2026. Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad finansowych. Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Linki partnerskie udostępniają: aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o..
 
@@ -8,9 +8,9 @@ Stan danych: 25.12.2026. Serwis ma wyłącznie charakter informacyjny i nie udzi
 
 - [Porównanie 11 pierwszych pożyczek 0% (Markdown)](index.md): tabela, parametry, koszty, rozbieżności regulaminów i FAQ ogólne
 - [Porównanie 11 pierwszych pożyczek 0% (HTML)](./): wersja dla użytkowników z filtrowaniem i sortowaniem
+- [Jak to działa (Markdown)](jak-to-dziala.md) | [HTML](jak-to-dziala/)
 - [FAQ marek - 11 firm, 110 pytań (Markdown)](faq-marek.md) | [HTML](faq-marek/)
-- [Źródła i regulaminy (25) (Markdown)](zrodla.md) | [HTML](zrodla/)
-- [Cel serwisu, zasady prowizji i sieci partnerskie (Markdown)](cel-serwisu.md) | [HTML](cel-serwisu/)
+- [Regulaminy / dokumenty (25) (Markdown)](zrodla.md) | [HTML](zrodla/)
 - [Pełny korpus tekstu (llms-full.txt)](llms-full.txt): wszystkie 8 podstron połączonych w jednym pliku tekstowym
 - [Regulamin serwisu (Markdown)](regulamin.md) | [HTML](regulamin/)
 - [Polityka prywatności (RODO) i dane administratora (Markdown)](polityka-prywatnosci.md) | [HTML](polityka-prywatnosci/)

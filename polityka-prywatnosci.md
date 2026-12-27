@@ -4,17 +4,17 @@ Informacje wymagane przepisami RODO · Ostatnia aktualizacja: 25 grudnia 2026 r.
 
 ## 1. Zakres i zasady ogólne
 
-Niniejsza polityka prywatności opisuje zasady przetwarzania danych osobowych użytkowników serwisu KosztPożyczek zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO) oraz ustawą o ochronie danych osobowych. Serwis działa w modelu minimalizacji danych - nie wymaga zakładania konta, logowania ani podawania danych finansowych.
+Niniejsza polityka prywatności opisuje zasady przetwarzania danych osobowych użytkowników serwisu KosztPożyczek zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO) oraz ustawą o ochronie danych osobowych. Serwis udostępnia informacyjne zestawienia ofert pożyczek pozabankowych i działa w modelu minimalizacji danych - nie wymaga zakładania konta, logowania ani podawania danych finansowych.
 
 ## 2. Cele i podstawy prawne przetwarzania danych
 
-- **Korespondencja z użytkownikiem:** dane przekazane dobrowolnie w wiadomości e-mail lub formularzu kontaktowym przetwarzane są w celu udzielenia odpowiedzi i obsługi zgłoszenia (podstawa: art. 6 ust. 1 lit. f RODO - prawnie uzasadniony interes administratora).
+- **Korespondencja z użytkownikiem:** dane przekazane dobrowolnie w wiadomości e-mail lub rozmowie telefonicznej przetwarzane są w celu udzielenia odpowiedzi i obsługi zgłoszenia (podstawa: art. 6 ust. 1 lit. f RODO - prawnie uzasadniony interes administratora).
 - **Bezpieczeństwo techniczne i logi serwera:** standardowe dane techniczne połączenia (np. adres IP, czas żądania, nagłówek przeglądarki) mogą być zapisywane wyłącznie przez dostawcę hostingu w celach zabezpieczenia przed nadużyciami i diagnostyki błędów (podstawa: art. 6 ust. 1 lit. f RODO).
 - **Obowiązki prawne:** ewentualne przetwarzanie związane z realizacją żądań organów publicznych lub obsługą reklamacji (podstawa: art. 6 ust. 1 lit. c RODO).
 
-## 3. Odbiorcy danych i linki do zewnętrznych podmiotów
+## 3. Odbiorcy danych, linki partnerskie i rozliczenia prowizji
 
-Dane techniczne serwera mogą być przetwarzane przez podmioty świadczące usługi hostingowe oraz obsługę poczty elektronicznej na podstawie odpowiednich umów powierzenia. Serwis zawiera linki partnerskie (sponsored) udostępniane przez sieci afiliacyjne (aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o.), prowadzące do zewnętrznych pożyczkodawców. Po opuszczeniu niniejszej witryny przetwarzanie danych osobowych odbywa się wyłącznie na zasadach określonych w politykach prywatności tych podmiotów trzecich.
+Dane techniczne serwera mogą być przetwarzane przez podmioty świadczące usługi hostingowe oraz obsługę poczty elektronicznej na podstawie odpowiednich umów powierzenia. Serwis zawiera linki partnerskie udostępniane przez sieci afiliacyjne (aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o.), prowadzące do zewnętrznych pożyczkodawców. Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Szczegółowy wykaz podmiotów partnerskich i zasad znajduje się w [Regulaminie](../regulamin/). Po opuszczeniu niniejszej witryny przetwarzanie danych osobowych odbywa się wyłącznie na zasadach określonych w politykach prywatności tych podmiotów trzecich.
 
 ## 4. Okres przechowywania danych i brak profilowania
 

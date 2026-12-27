@@ -10,7 +10,7 @@ WAŻNE: Promocja 0% obowiązuje wyłącznie po spełnieniu warunków regulaminu 
 
 Nie nadajemy punktów ani pozycji rankingowych - kolejność domyślna ma wyłącznie charakter porządkowy, a ofertę można filtrować i sortować według własnych kryteriów.
 
-Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansowego ani rekomendacji. Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Wszystkie pozostałe linki zewnętrzne mają `rel="nofollow noopener noreferrer"`.
+Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansowego ani rekomendacji.
 
 ## Zakres zestawienia
 
@@ -381,6 +381,26 @@ Serwisy przekazujące wniosek do podmiotów trzecich - nie gwarantują własnej 
 
 ## Ogólne pytania i odpowiedzi (FAQ)
 
+### Jaki to model biznesowy? Na czym zarabiacie?
+
+Korzystanie z serwisu jest bezpłatne. Serwis utrzymuje się z prowizji z linków partnerskich prowadzących do stron pożyczkodawców, przy czym nie wpływa to na koszt ani warunki pożyczki dla użytkownika.
+
+### Czy wypłacacie pożyczkę?
+
+Nie. KosztPożyczek jest serwisem informacyjnym i porównywarką - nie udziela pożyczek, nie przyjmuje wniosków ani nie wypłaca pieniędzy. Umowę zawierasz i środki otrzymujesz bezpośrednio od wybranej instytucji pożyczkowej.
+
+### Gdzie najlepiej wziąć pożyczkę?
+
+Nie ma jednej oferty najlepszej dla każdego. Warto porównać dostępne parametry, odwiedzić kilka stron pożyczkodawców i zestawić kwotę, okres spłaty, sposób weryfikacji oraz warunki umowy - dzięki temu możesz realnie zaoszczędzić na kosztach pożyczki i uniknąć niespodzianek.
+
+### Przejdę na stronę pożyczkodawcy i co dalej?
+
+Na stronie wybranego pożyczkodawcy wybierasz kwotę oraz okres spłaty, wypełniasz krótki formularz online i potwierdzasz tożsamość (najczęściej przez logowanie do banku lub symboliczny przelew weryfikacyjny). Po sprawdzeniu zdolności kredytowej otrzymujesz decyzję oraz formularz umowy do zapoznania i akceptacji, a po zatwierdzeniu środki trafiają na Twoje konto bankowe.
+
+### Czy moje dane są bezpieczne?
+
+W tym serwisie nie zakładasz konta, nie podajesz numeru PESEL ani danych bankowych i nie składasz wniosku pożyczkowego. Połączenie jest szyfrowane przez HTTPS, a dane osobowe potrzebne do zawarcia umowy przekazujesz dopiero bezpośrednio wybranemu pożyczkodawcy na jego stronie.
+
 ### Kiedy pierwsza pożyczka faktycznie ma koszt 0 zł i RRSO 0%?
 
 W zestawieniu 11 marek warunek 0% dotyczy wyłącznie spełnienia wymogów regulaminu promocji - zwykle pierwszej umowy u danego pożyczkodawcy, mieszczącej się w promocyjnym zakresie kwot i okresu, oraz terminowej spłaty całości zobowiązania. Pożyczkodawca ocenia zdolność kredytową indywidualnie.
@@ -407,7 +427,7 @@ W Oros, Kuki i Finbo opłata rejestracyjna wynosi 0,01 zł z własnego konta. W 
 
 ### Na jakie różnice w regulaminach i stronach ofert warto zwrócić uwagę?
 
-Oficjalne regulaminy promocji i strony produktów zawierają istotne szczegóły, które nie zawsze widać w skróconych hasłach reklamowych.
+Regulaminy promocji i strony produktów zawierają istotne szczegóły, które nie zawsze widać w skróconych hasłach reklamowych.
 
 #### Feniko - różne limity na podstronach
 
@@ -443,23 +463,11 @@ Do głównego katalogu nie włączono produktów, które nie spełniają ścisł
 
 Wykluczono m.in. Creditstar (0% odsetek, ale występują prowizja i koszty całkowite), karty i limity odnawialne (Netcredit, Halvo, Cardina, AXI-card), produkty ratalne (Wonga na Raty), oferty płatne od pierwszej umowy (EasyPLN, Ekspres Pożyczka, Wandoo/Avinto, AvaFin/Extra Portfel) oraz Letocredit (0,01%, a nie RRSO 0%).
 
-### Jak działają przyciski "Strona pożyczki" (linki sponsored) i kiedy naliczana jest prowizja?
-
-Przyciski "Strona pożyczki" oznaczone atrybutem rel="sponsored noopener noreferrer" są linkami partnerskimi prowadzącymi do stron ofert pożyczkodawców. Pozostałe linki zewnętrzne do źródeł i regulaminów oznaczono atrybutem rel="nofollow noopener noreferrer".
-
-#### Zasada wypłaty prowizji i 14-dniowe odstąpienie
-
-Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Linki partnerskie udostępniają: aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD (platforma MyLead) oraz Bonnier Business (Polska) sp. z o.o.
-
-#### Brak dopłat i neutralność zestawienia
-
-Przejście przez link partnerski nie zwiększa kosztu dla użytkownika. W zestawieniu celowo nie nadano punktów ani pozycji 1-11; obecność w katalogu nie stanowi indywidualnej rekomendacji ani porady finansowej.
-
 ## Podstrony serwisu
 
+- [Jak to działa](jak-to-dziala.md) ([HTML](jak-to-dziala/))
 - [FAQ marek - 11 firm, 110 pytań](faq-marek.md) ([HTML](faq-marek/))
-- [Źródła i regulaminy (25)](zrodla.md) ([HTML](zrodla/))
-- [Cel serwisu, zasady prowizji i linki partnerskie](cel-serwisu.md) ([HTML](cel-serwisu/))
+- [Regulaminy / dokumenty (25)](zrodla.md) ([HTML](zrodla/))
 - [Regulamin serwisu](regulamin.md) ([HTML](regulamin/))
 - [Polityka prywatności (RODO) i dane administratora](polityka-prywatnosci.md) ([HTML](polityka-prywatnosci/))
 - [Polityka cookies](polityka-cookies.md) ([HTML](polityka-cookies/))

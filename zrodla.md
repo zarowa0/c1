@@ -1,4 +1,4 @@
-# Źródła i regulaminy (25)
+# Regulaminy / dokumenty (25)
 
 > Pełny wykaz zweryfikowanych stron pożyczkodawców, formularzy informacyjnych i regulaminów promocji (stan danych: 25.12.2026).
 
