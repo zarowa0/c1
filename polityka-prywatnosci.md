@@ -14,7 +14,7 @@ Niniejsza polityka prywatności opisuje zasady przetwarzania danych osobowych u�
 
 ## 3. Odbiorcy danych i linki do zewnętrznych podmiotów
 
-Dane techniczne serwera mogą być przetwarzane przez podmioty świadczące usługi hostingowe oraz obsługę poczty elektronicznej na podstawie odpowiednich umów powierzenia. Serwis zawiera linki partnerskie (sponsored) prowadzące do zewnętrznych pożyczkodawców. Po opuszczeniu niniejszej witryny przetwarzanie danych osobowych odbywa się wyłącznie na zasadach określonych w politykach prywatności tych podmiotów trzecich.
+Dane techniczne serwera mogą być przetwarzane przez podmioty świadczące usługi hostingowe oraz obsługę poczty elektronicznej na podstawie odpowiednich umów powierzenia. Serwis zawiera linki partnerskie (sponsored) udostępniane przez sieci afiliacyjne (aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o.), prowadzące do zewnętrznych pożyczkodawców. Po opuszczeniu niniejszej witryny przetwarzanie danych osobowych odbywa się wyłącznie na zasadach określonych w politykach prywatności tych podmiotów trzecich.
 
 ## 4. Okres przechowywania danych i brak profilowania
 

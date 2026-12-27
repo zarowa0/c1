@@ -2,11 +2,15 @@
 
 > KosztPożyczek - zestawienie informacyjne krótkoterminowych pożyczek 0% w Polsce. Stan danych na: 25.12.2026.
 
+Darmowa pożyczka (promocja "pierwsza pożyczka za darmo", RRSO 0%) to krótkoterminowa pożyczka pozabankowa dla nowych klientów, w której oddajesz dokładnie tyle, ile pożyczyłeś - bez odsetek i prowizji.
+
+Składasz wniosek online u wybranego pożyczkodawcy, potwierdzasz tożsamość (najczęściej przez logowanie do banku lub symboliczny przelew 0,01-0,10 zł) i po pozytywnej ocenie zdolności kredytowej otrzymujesz pieniądze na konto. Warunkiem zachowania kosztu 0 zł jest terminowa spłata całej kwoty zgodnie z umową.
+
 WAŻNE: Promocja 0% obowiązuje wyłącznie po spełnieniu warunków regulaminu (zwykle pierwsza pożyczka i terminowa spłata). Pożyczkodawca ocenia zdolność kredytową indywidualnie. Porównuj łączny koszt zobowiązania oraz metodę weryfikacji tożsamości.
 
 Nie nadajemy punktów ani pozycji rankingowych - kolejność domyślna ma wyłącznie charakter porządkowy, a ofertę można filtrować i sortować według własnych kryteriów.
 
-Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansowego ani rekomendacji. Przyciski "Strona pożyczki" na wersji HTML są linkami partnerskimi (`rel="sponsored noopener noreferrer"`), bez dodatkowych opłat dla użytkownika. Wszystkie pozostałe linki zewnętrzne mają `rel="nofollow noopener noreferrer"`.
+Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansowego ani rekomendacji. Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Wszystkie pozostałe linki zewnętrzne mają `rel="nofollow noopener noreferrer"`.
 
 ## Zakres zestawienia
 
@@ -439,13 +443,17 @@ Do głównego katalogu nie włączono produktów, które nie spełniają ścisł
 
 Wykluczono m.in. Creditstar (0% odsetek, ale występują prowizja i koszty całkowite), karty i limity odnawialne (Netcredit, Halvo, Cardina, AXI-card), produkty ratalne (Wonga na Raty), oferty płatne od pierwszej umowy (EasyPLN, Ekspres Pożyczka, Wandoo/Avinto, AvaFin/Extra Portfel) oraz Letocredit (0,01%, a nie RRSO 0%).
 
-### Jak działają przyciski "Strona pożyczki" (linki sponsored)?
+### Jak działają przyciski "Strona pożyczki" (linki sponsored) i kiedy naliczana jest prowizja?
 
-Przyciski "Strona pożyczki" oznaczone atrybutem rel="sponsored noopener noreferrer" są miejscem na linki partnerskie i prowadzą do stron ofert pożyczkodawców. Pozostałe linki zewnętrzne do źródeł i regulaminów oznaczono atrybutem rel="nofollow noopener noreferrer".
+Przyciski "Strona pożyczki" oznaczone atrybutem rel="sponsored noopener noreferrer" są linkami partnerskimi prowadzącymi do stron ofert pożyczkodawców. Pozostałe linki zewnętrzne do źródeł i regulaminów oznaczono atrybutem rel="nofollow noopener noreferrer".
 
-#### Brak oceny punktowej i neutralność zestawienia
+#### Zasada wypłaty prowizji i 14-dniowe odstąpienie
 
-W zestawieniu celowo nie nadano punktów ani pozycji 1-11. Obecność w katalogu nie stanowi indywidualnej rekomendacji ani porady finansowej.
+Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Linki partnerskie udostępniają: aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD (platforma MyLead) oraz Bonnier Business (Polska) sp. z o.o.
+
+#### Brak dopłat i neutralność zestawienia
+
+Przejście przez link partnerski nie zwiększa kosztu dla użytkownika. W zestawieniu celowo nie nadano punktów ani pozycji 1-11; obecność w katalogu nie stanowi indywidualnej rekomendacji ani porady finansowej.
 
 ## FAQ marek - 11 firm, 110 pytań i odpowiedzi
 
@@ -1185,6 +1193,18 @@ FAQ firmy wskazuje prawo odstąpienia od umowy pożyczki w ciągu 14 dni od jej 
 - **Provident naChwile** (Pierwsza pożyczka za darmo, stan: 2026-12-25): [https://www.provident.pl/pierwsza-pozyczka-za-darmo](https://www.provident.pl/pierwsza-pozyczka-za-darmo) - Nowy klient, RRSO 0%, koszt całkowity zero przy terminowej spłacie
 - **MiLoan** (Darmowe chwilówki, stan: 2026-12-25): [https://miloan.pl/static/darmowe-chwilowki](https://miloan.pl/static/darmowe-chwilowki) - Max 3000 zł / 30 dni; wiek 21+; bez dokumentów dochodowych; BIK, ERIF, BIG, KRD, Credit-Check
 - **MiLoan** (Formularz informacyjny, stan: 2026-12-25): [https://miloan.pl/info](https://miloan.pl/info) - MILOAN POLSKA Sp. z o.o. jako kredytodawca, dane KRS i zasady wypłaty
+
+## Cel serwisu, zasady prowizji i podmioty udostępniające linki partnerskie
+
+- **Cel informacyjny:** Celem informacyjnym serwisu KosztPożyczek jest wyjaśnienie, czym są darmowe pożyczki krótkoterminowe, oraz przedstawienie ich dostępności, warunków promocji "pierwsza pożyczka za darmo", opłat weryfikacyjnych i kosztów po terminie.
+- **Cel biznesowy:** Celem biznesowym serwisu jest umożliwienie użytkownikowi przejścia na stronę wybranej instytucji pożyczkowej za pośrednictwem linku partnerskiego (oznaczonego atrybutem rel="sponsored noopener noreferrer"), jeśli jest zainteresowany złożeniem wniosku.
+- **Zasada wypłaty prowizji:** Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy.
+- **Brak dopłat:** Przejście przez link partnerski nie wiąże się z żadnymi dodatkowymi opłatami po stronie użytkownika i nie wpływa na warunki oferty pożyczkodawcy.
+
+- **aff44 sp. z o.o.** (Polska) - ul. Marka Kotańskiego 8/4, 10-166 Olsztyn; NIP: 5223035736, KRS: 0000570760, REGON: 362264862, Kapitał zakładowy: 500 000 zł
+- **Kredora sp. z o.o.** (Polska) - al. Jana Pawła II 27, 00-867 Warszawa; NIP: 5273147851, KRS: 0001150660, REGON: 540708198, Kapitał zakładowy: 5 000 zł
+- **MYLEAD CY LTD** (Cypr (operator platformy MyLead)) - Arch. Makariou III & Evagorou, 1-7, MITSI 3, 1. piętro, biuro 102, 1065 Nikozja, Cypr; Nr rejestrowy (HE): HE 450986, VAT UE: CY60026100J. Platforma wywodzi się z polskiego rynku (mylead.pl / mylead.global); obecnie jej operatorem jest spółka zarejestrowana na Cyprze.
+- **Bonnier Business (Polska) sp. z o.o.** (Polska) - ul. Kijowska 1, 03-738 Warszawa; NIP: 1130155210, KRS: 0000024847, REGON: 011823316, Kapitał zakładowy: 2 000 000 zł
 
 ## Podstrony serwisu
 

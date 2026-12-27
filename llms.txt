@@ -2,7 +2,7 @@
 
 > Informacyjne zestawienie 11 pierwszych pożyczek krótkoterminowych 0% (chwilówek) w Polsce: kwoty promocyjne, okresy spłaty, opłaty weryfikacyjne, przykłady kosztów po utracie promocji, lista pośredników i pozycji wykluczonych oraz 110 pytań i odpowiedzi dla 11 firm.
 
-Stan danych: 25.12.2026. Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad finansowych. Przyciski "Strona pożyczki" są linkami partnerskimi (`sponsored`); pozostałe linki zewnętrzne mają `rel="nofollow noopener noreferrer"`.
+Stan danych: 25.12.2026. Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad finansowych. Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Linki partnerskie udostępniają: aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o..
 
 ## Główne dokumenty (Markdown i HTML)
 
