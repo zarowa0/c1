@@ -7,7 +7,7 @@ Szablon strony kontaktowej w sprawach redakcyjnych, zgłoszeń nieaktualnych dan
 Strona służy do zgłaszania korekt w zestawieniu pożyczek 0%, niedziałających linków oraz ogólnych uwag redakcyjnych dotyczących serwisu.
 
 - **Aktualizacja oferty:** podaj nazwę marki, parametr wymagający zmiany oraz link do regulaminu.
-- **Reklamacja umowy pożyczki:** kieruj ją bezpośrednio do wybranej instytucji pożyczkowej (numery i e-maile znajdziesz w sekcji [FAQ marek](../#faq-marek)).
+- **Reklamacja umowy pożyczki:** kieruj ją bezpośrednio do wybranej instytucji pożyczkowej (numery i e-maile znajdziesz w sekcji [FAQ marek](../faq-marek/)).
 - **Dane właściciela i RODO:** pełne dane administratora serwisu publikujemy wyłącznie raz - w [Polityce prywatności (pkt 7)](../polityka-prywatnosci/#administrator-danych).
 
 ## Formularz wiadomości (szablon)

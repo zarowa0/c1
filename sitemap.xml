@@ -6,6 +6,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://twoja-domena.pl/faq-marek/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://twoja-domena.pl/zrodla/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://twoja-domena.pl/cel-serwisu/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://twoja-domena.pl/regulamin/</loc>
     <lastmod>2026-12-25</lastmod>
     <priority>0.4</priority>
