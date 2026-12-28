@@ -777,6 +777,92 @@
 - **Uwagi:** Przekazuje wniosek do zewnętrznych partnerów. Nie gwarantuje stałych parametrów ani oferty 0%.
 - **Strona:** https://zaimoo.pl/
 
+## Najczęściej zadawane pytania (FAQ)
+
+### Jaki to model biznesowy? Na czym zarabiacie?
+
+Korzystanie z serwisu jest bezpłatne. Serwis utrzymuje się z prowizji z linków partnerskich prowadzących do stron pożyczkodawców, przy czym nie wpływa to na koszt ani warunki pożyczki dla użytkownika.
+
+### Czy wypłacacie pożyczkę?
+
+Nie. KosztPożyczek jest serwisem informacyjnym i porównywarką - nie udziela pożyczek, nie przyjmuje wniosków ani nie wypłaca pieniędzy. Umowę zawierasz i środki otrzymujesz bezpośrednio od wybranej instytucji pożyczkowej.
+
+### Gdzie najlepiej wziąć pożyczkę?
+
+Nie ma jednej oferty najlepszej dla każdego. Warto porównać dostępne parametry, odwiedzić kilka stron pożyczkodawców i zestawić kwotę, okres spłaty, sposób weryfikacji oraz warunki umowy - dzięki temu możesz realnie zaoszczędzić na kosztach pożyczki i uniknąć niespodzianek.
+
+### Przejdę na stronę pożyczkodawcy i co dalej?
+
+Na stronie wybranego pożyczkodawcy wybierasz kwotę oraz okres spłaty, wypełniasz krótki formularz online i potwierdzasz tożsamość (najczęściej przez logowanie do banku lub symboliczny przelew weryfikacyjny). Po sprawdzeniu zdolności kredytowej otrzymujesz decyzję oraz formularz umowy do zapoznania i akceptacji, a po zatwierdzeniu środki trafiają na Twoje konto bankowe.
+
+### Czy moje dane są bezpieczne?
+
+W tym serwisie nie zakładasz konta, nie podajesz numeru PESEL ani danych bankowych i nie składasz wniosku pożyczkowego. Połączenie jest szyfrowane przez HTTPS, a dane osobowe potrzebne do zawarcia umowy przekazujesz dopiero bezpośrednio wybranemu pożyczkodawcy na jego stronie.
+
+### Czym różni się pożyczkodawca bezpośredni od pośrednika i agregatora?
+
+Pożyczkodawca bezpośredni sam udziela finansowania i jest drugą stroną umowy (np. Provident Polska, Wonga, Smartney, SuperGrosz, AvaFin, Feniko, Miloan, Vivigo, Net Gotówka czy KredytOK). Pośrednik i agregator przekazują wniosek do zewnętrznych partnerów, więc nazwa marki na stronie nie zawsze oznacza nazwę kredytodawcy z umowy.
+
+#### Marki z jednym operatorem lub grupą pośredniczącą
+
+Finbo, Oros i Kuki korzystają w procesie z pośrednika Fincapital, lecz umowy zawierane są z trzema odrębnymi spółkami (PrimaStar, Talaros i Ducatos). Pożyczka Plus i Smart Pożyczka działają jako pośrednicy w ramach Aventus Group, a osiem serwisów z grupy Loando Direct (m.in. PożyczkaOK, Askredyt, Cashmey, DuoCash, MoneyPlanet) przekazuje wniosek do instytucji partnerskich.
+
+#### Dlaczego to ważne przed podpisaniem umowy?
+
+To prawny pożyczkodawca odpowiada za obsługę pożyczki, naliczanie kosztów i rozliczenie ewentualnego odstąpienia od umowy. Przed akceptacją warunków warto sprawdzić jego pełną nazwę w formularzu informacyjnym.
+
+### Jak sprawdzić firmę pożyczkową w rejestrze KNF przed zawarciem umowy?
+
+Każda instytucja pożyczkowa udzielająca kredytów konsumenckich w Polsce musi posiadać aktywny wpis w Rejestrze Instytucji Pożyczkowych prowadzonym przez Komisję Nadzoru Finansowego. Od 1 stycznia 2024 r. instytucje pożyczkowe podlegają bezpośredniemu nadzorowi KNF.
+
+#### Wyszukiwanie po nazwie prawnej i numerze KRS
+
+W rejestrze KNF wyszukuj pełną nazwę spółki lub numer KRS z formularza informacyjnego, a nie samą nazwę marketingową domeny. W katalogu przy każdym zweryfikowanym pożyczkodawcy bezpośrednim i głównych pośrednikach podano odpowiednie numery rejestrowe.
+
+#### Różnica między numerami RIP i RPK
+
+Numer RIP oznacza wpis w Rejestrze Instytucji Pożyczkowych (uprawniający do udzielania pożyczek), natomiast numer RPK dotyczy Rejestru Pośredników Kredytowych (firm dopasowujących lub przekazujących wnioski do pożyczkodawców).
+
+### Jak uczciwie porównywać RRSO i koszty pożyczek ratalnych oraz krótkoterminowych?
+
+Wskaźnik RRSO uwzględnia koszty w skali roku, dlatego nie wolno bezpośrednio zestawiać ze sobą chwilówki na 30 dni i pożyczki ratalnej na 48 miesięcy. Między ofertami o różnych okresach spłaty miarodajne jest porównanie całkowitej kwoty do spłaty oraz harmonogramu rat.
+
+#### Ten sam koszyk kwoty i okresu
+
+Dla chwilówek najlepiej porównywać ten sam koszyk (np. 1 000 zł na 30 dni albo 3 000 zł na 30 dni), a dla pożyczek ratalnych identyczną kwotę i liczbę rat (np. 5 000 zł na 12 miesięcy). Zestawienie przykładów reprezentatywnych z różnych kwot i terminów zniekształca realną różnicę w cenie.
+
+#### Struktura spłaty kapitału
+
+W części pożyczek (np. w ofercie ratalnej Net Gotówka) pierwsze raty pokrywają głównie prowizję i odsetki, a kapitał spłacany jest dopiero w ostatniej racie. Zawsze sprawdź w formularzu informacyjnym nie tylko wysokość jednej raty, lecz także sumę wszystkich płatności.
+
+### Czy dodatkowe pakiety, ubezpieczenia i rabaty za terminową spłatę zmieniają koszt?
+
+Tak. Różnica między wariantem z rabatem terminowym lub bez usług dodatkowych a wariantem z pakietem opcjonalnym może wynosić od kilkuset do kilku tysięcy złotych całkowitego kosztu pożyczki.
+
+#### Warunkowe upusty za terminowość
+
+W SuperGrosz dla przykładu 4 500 zł na 42 miesiące RRSO przy spełnieniu warunków upustu wynosi 19,61% (łącznie 6 783,54 zł), a bez upustu wzrasta do 31,05% (łącznie 8 807,31 zł). Warto sprawdzać oba warianty przed zawarciem umowy.
+
+#### Usługi opcjonalne w formularzu
+
+W ofercie Aasa Polska (Pożyczka Plus) lub wybranych chwilówkach (np. pakiet Chroń PESEL w InstaFin) występują dodatkowe pakiety usług. Przed podpisaniem wniosku sprawdź, czy dana usługa jest dobrowolna i ile kosztuje osobno.
+
+### Czy od pożyczki pozabankowej można odstąpić w ciągu 14 dni?
+
+Tak. Przy umowach kredytu konsumenckiego zawieranych na odległość konsument ma prawo odstąpić od umowy w terminie 14 dni kalendarzowych bez podawania przyczyny i bez opłat karnych.
+
+#### Co trzeba zwrócić po odstąpieniu?
+
+Odstąpienie wymaga złożenia oświadczenia u faktycznego pożyczkodawcy (z umowy, nie u pośrednika) oraz zwrotu wypłaconego kapitału wraz z odsetkami ustawowymi za każdy dzień faktycznego korzystania ze środków. Prowizja przygotowawcza i opłaty za usługi powiązane z pożyczką nie są wtedy należne.
+
+### Dlaczego karty, limity odnawialne i leasing nie są mieszane z pożyczkami gotówkowymi?
+
+Karty kredytowe, limity odnawialne oraz leasing konsumencki działają według innych zasad naliczania opłat i spłaty niż klasyczna chwilówka lub pożyczka ratalna, dlatego w katalogu umieszczono je w osobnej sekcji.
+
+#### Przykłady produktów wydzielonych
+
+NetCredit i Halvo Card to produkty kartowe obsługiwane przez tę samą spółkę (Fincard Sp. z o.o.) z limitem odnawialnym. Bocian Finanse obejmuje m.in. PejKartę oraz leasing konsumencki zwrotny, a spółka MikroKasa zakończyła udzielanie pożyczek konsumenckich w grudniu 2021 r.
+
 ## Produkty innego typu i wycofane z katalogu (4)
 
 - **NetCredit** (Karta / limit odnawialny, Fincard Sp. z o.o.): Produkt kartowy z limitem odnawialnym, a nie klasyczna pożyczka gotówkowa. Ten sam podmiot prawny co Halvo Card. (https://www.netcredit.pl/)
