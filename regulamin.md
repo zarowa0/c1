@@ -1,6 +1,6 @@
 # Regulamin serwisu
 
-Obowiązuje od: [WSTAW DATĘ OBOWIĄZYWANIA, NP. 01.01.2027] · Ostatnia aktualizacja: 25 grudnia 2026 r.
+Obowiązuje od: [WSTAW DATĘ OBOWIĄZYWANIA, NP. 01.01.2027]
 
 ## 1. Postanowienia ogólne
 

@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-Informacje wymagane przepisami RODO · Ostatnia aktualizacja: 25 grudnia 2026 r.
+Informacje wymagane przepisami RODO
 
 ## 1. Zakres i zasady ogólne
 

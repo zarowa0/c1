@@ -1,6 +1,6 @@
 # FAQ marek - 11 firm, 110 pytań i odpowiedzi
 
-> Szczegółowe pytania dotyczące logowania, infolinii, przelewów weryfikacyjnych, spłaty i postępowania przy opóźnieniu (stan danych: 25.12.2026).
+> Szczegółowe pytania dotyczące logowania, infolinii, przelewów weryfikacyjnych, spłaty i postępowania przy opóźnieniu.
 
 ## Vivigo
 

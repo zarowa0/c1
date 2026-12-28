@@ -2,7 +2,7 @@
 
 > Informacyjny serwis porównujący oferty pożyczek pozabankowych online w Polsce, w tym zestawienie 11 pierwszych pożyczek 0% wraz z kosztami, listą pośredników i pozycji wykluczonych oraz FAQ 11 firm (110 pytań).
 
-Stan danych: 25.12.2026. Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad finansowych. Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Linki partnerskie udostępniają: aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o..
+Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad finansowych. Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Linki partnerskie udostępniają: aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o..
 
 ## Główne dokumenty (Markdown i HTML)
 
@@ -19,17 +19,17 @@ Stan danych: 25.12.2026. Serwis ma wyłącznie charakter informacyjny i nie udzi
 
 ## Marki objęte zestawieniem 0% (11 firm)
 
-- [InstaFin](faq-marek/#faq-marka-instafin): Pożyczkodawca bezpośredni, 1 100-5 000 zł, do 30 dni, weryfikacja: 0 zł
-- [Feniko](faq-marek/#faq-marka-feniko): Pożyczkodawca bezpośredni, 300-3 000 zł, 61 dni, weryfikacja: 0 zł
-- [Smart Pożyczka](faq-marek/#faq-marka-smart-pozyczka): Pożyczkodawca + obsługa przez pośrednika, 2 100-8 000 zł, 65 dni, weryfikacja: 0 zł
-- [Oros](faq-marek/#faq-marka-oros): Pożyczkodawca z pośrednictwem Fincapital, tylko 7 000 zł, 30 dni, weryfikacja: 0,01 zł
-- [Wonga](faq-marek/#faq-marka-wonga): Pożyczkodawca bezpośredni, 100-6 000 zł, 61 dni, weryfikacja: 0,10 zł
-- [Pożyczka Plus](faq-marek/#faq-marka-pozyczka-plus): Pożyczkodawca + pośrednik obsługujący profil/wniosek, 2 100-8 000 zł, 30 dni, weryfikacja: 0 zł
-- [Vivigo](faq-marek/#faq-marka-vivigo): Pożyczkodawca bezpośredni, 100-5 000 zł, 61 dni, weryfikacja: 0,01 zł
-- [Kuki](faq-marek/#faq-marka-kuki): Pośrednik + prawny pożyczkodawca Ducatos, tylko 7 000 zł, 30 dni, weryfikacja: 0,01 zł
 - [Finbo](faq-marek/#faq-marka-finbo): Pośrednik + prawny pożyczkodawca PrimaStar, tylko 7 000 zł, 30 dni, weryfikacja: 0,01 zł
-- [Provident naChwile](faq-marek/#faq-marka-provident-nachwile): Pożyczkodawca bezpośredni, 500-6 000 zł, 61 dni, weryfikacja: 0 zł
+- [Oros](faq-marek/#faq-marka-oros): Pożyczkodawca z pośrednictwem Fincapital, tylko 7 000 zł, 30 dni, weryfikacja: 0,01 zł
+- [InstaFin](faq-marek/#faq-marka-instafin): Pożyczkodawca bezpośredni, 1 100-5 000 zł, do 30 dni, weryfikacja: 0 zł
+- [Vivigo](faq-marek/#faq-marka-vivigo): Pożyczkodawca bezpośredni, 100-5 000 zł, 61 dni, weryfikacja: 0,01 zł
+- [Pożyczka Plus](faq-marek/#faq-marka-pozyczka-plus): Pożyczkodawca + pośrednik obsługujący profil/wniosek, 2 100-8 000 zł, 30 dni, weryfikacja: 0 zł
+- [Kuki](faq-marek/#faq-marka-kuki): Pośrednik + prawny pożyczkodawca Ducatos, tylko 7 000 zł, 30 dni, weryfikacja: 0,01 zł
 - [MiLoan](faq-marek/#faq-marka-miloan): Pożyczkodawca bezpośredni, do 3 000 zł, 30 dni, weryfikacja: 0 zł
+- [Smart Pożyczka](faq-marek/#faq-marka-smart-pozyczka): Pożyczkodawca + obsługa przez pośrednika, 2 100-8 000 zł, 65 dni, weryfikacja: 0 zł
+- [Feniko](faq-marek/#faq-marka-feniko): Pożyczkodawca bezpośredni, 300-3 000 zł, 61 dni, weryfikacja: 0 zł
+- [Wonga](faq-marek/#faq-marka-wonga): Pożyczkodawca bezpośredni, 100-6 000 zł, 61 dni, weryfikacja: 0,10 zł
+- [Provident naChwile](faq-marek/#faq-marka-provident-nachwile): Pożyczkodawca bezpośredni, 500-6 000 zł, 61 dni, weryfikacja: 0 zł
 
 ## Zasoby techniczne
 

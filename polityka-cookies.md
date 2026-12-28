@@ -1,7 +1,5 @@
 # Polityka cookies
 
-Ostatnia aktualizacja: 25 grudnia 2026 r.
-
 ## Baner zgody na pliki cookies nie jest wymagany
 
 Serwis **KosztPożyczek** **nie zapisuje analitycznych, reklamowych ani śledzących plików cookies** w przeglądarce użytkownika, nie używa pikseli marketingowych ani narzędzi do profilowania zachowań. Z tego względu wyświetlanie banera zgody na pliki cookies nie jest obecnie wymagane przepisami prawa.
