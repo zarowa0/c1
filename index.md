@@ -1,6 +1,6 @@
-# Pierwsza pożyczka 0% - porównanie 11 chwilówek i kosztów
+# Pierwsza pożyczka 0% - porównanie 12 chwilówek i kosztów
 
-> KosztPożyczek - zestawienie informacyjne krótkoterminowych pożyczek 0% w Polsce. Weryfikacja: 25.12.2026.
+> KosztPożyczek - zestawienie informacyjne krótkoterminowych pożyczek 0% w Polsce. Zweryfikowano: 25.12.2026.
 
 Darmowa pożyczka (promocja "pierwsza pożyczka za darmo", RRSO 0%) to krótkoterminowa pożyczka pozabankowa dla nowych klientów, w której oddajesz dokładnie tyle, ile pożyczyłeś - bez odsetek i prowizji.
 
@@ -14,7 +14,7 @@ Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansow
 
 ## Zakres zestawienia
 
-- Marki w katalogu 0%: 11
+- Marki w katalogu 0%: 12
 - Pośrednicy i agregatory (osobna tabela): 8
 - Pozycje wykluczone z 0%: 8
 - Zweryfikowane źródła: 25
@@ -27,12 +27,13 @@ Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansow
 - **Oros / Kuki / Finbo:** Warunek minimum 7 000 zł i pierwsza maksymalna kwota 7 000 zł oznacza de facto darmowość tylko dla 7 000 zł.
 - **Provident:** Wymagany może być dokument potwierdzający dochody - nie jest to wyłącznie dowód osobisty.
 
-## Tabela porównawcza 11 pierwszych pożyczek 0%
+## Tabela porównawcza 12 pierwszych pożyczek 0%
 
 | Marka | Model | Kwota 0% | Okres spłaty | Opłata weryfikacyjna | Wiek | Wymóg dochodu | Kolejna pożyczka do |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Finbo | Pośrednik + prawny pożyczkodawca PrimaStar | tylko 7 000 zł | 30 dni | 0,01 zł | 18-78 lat | Nie wskazano wymogu dokumentu | 20 000 zł |
 | Oros | Pożyczkodawca z pośrednictwem Fincapital | tylko 7 000 zł | 30 dni | 0,01 zł | 18-78 lat | Nie wskazano wymogu dokumentu | 20 000 zł |
+| Rodzinne Pożyczki | Pożyczkodawca bezpośredni | 300-3 000 zł | 61 dni | 0 zł | 19-71 lat | Nie wskazano wymogu dokumentu | 7 000 zł |
 | InstaFin | Pożyczkodawca bezpośredni | 1 100-5 000 zł | do 30 dni | 0 zł | 20-75 lat | Nie wskazano wymogu dokumentu | 9 000 zł |
 | Vivigo | Pożyczkodawca bezpośredni | 100-5 000 zł | 61 dni | 0,01 zł | od 18 lat | Nie wskazano wymogu dokumentu | 9 600 zł |
 | Pożyczka Plus | Pożyczkodawca + pośrednik obsługujący profil/wniosek | 2 100-8 000 zł | 30 dni | 0 zł | od 18 lat | Nie wskazano wymogu dokumentu | 20 000 zł |
@@ -43,7 +44,7 @@ Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansow
 | Wonga | Pożyczkodawca bezpośredni | 100-6 000 zł | 61 dni | 0,10 zł | od 18 lat | Nie wskazano wymogu dokumentu | 9 600 zł |
 | Provident naChwile | Pożyczkodawca bezpośredni | 500-6 000 zł | 61 dni | 0 zł | od 18 lat | Tak / może wymagać | - |
 
-## Szczegóły ofert (11 firm)
+## Szczegóły ofert (12 firm)
 
 ### Finbo - Pierwsza promocyjna pożyczka
 
@@ -98,6 +99,33 @@ Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansow
 - **Uwaga:** Darmowość nie obejmuje małych kwot: promocja 0% wymaga co najmniej 7 000 zł, a pierwsza pożyczka jest limitowana do 7 000 zł.
 - **Strona pożyczki:** https://www.oros.pl/pozyczka
 - **Źródło / regulamin:** https://www.oros.pl/pytania-i-odpowiedzi
+
+### Rodzinne Pożyczki - Pierwsza pożyczka za darmo
+
+- **Model:** Pożyczkodawca bezpośredni
+- **Pożyczkodawca / podmiot prawny:** Rodzinne Pożyczki Sp. z o.o. (KRS 0000777494; RIP000462)
+- **Operator / wniosek:** Wniosek przez serwis Rodzinne Pożyczki (bez zewnętrznego pośrednika)
+- **Status oferty:** Aktywna
+- **Kwota promocyjna 0%:** 300-3 000 zł
+- **Okres spłaty:** 61
+- **RRSO w promocji:** 0%
+- **Przykład 0%:** 3 000 zł na 61 dni, do spłaty 3 000 zł (koszt 0 zł)
+- **Opłata weryfikacyjna:** 0 zł (0 zł - weryfikacja Kontomatik (bez przelewu groszowego))
+- **Usługi opcjonalne:** Brak opłaty weryfikacyjnej (logowanie przez Kontomatik)
+- **Warunek 0%:** Pierwsza pożyczka w Rodzinne Pożyczki; kwota 300-3 000 zł; terminowa spłata w ciągu 61 dni; pozytywna ocena zdolności
+- **Konsekwencje opóźnienia:** Utrata promocji 0% przy opóźnieniu; naliczenie standardowych kosztów umowy oraz odsetek za opóźnienie
+- **Przykład standardowy (poza promocją / kolejna):** 1000 / 30 dni, koszt 120,00 zł, RRSO ok. 297%
+- **Kolejna pożyczka:** do 7 000 zł (RRSO: ok. 297% (standardowa pożyczka na 30 dni))
+- **Wiek:** 19-71 lat
+- **Metoda weryfikacji:** Logowanie do bankowości online (Kontomatik) - bez przelewu 0,01 zł
+- **Dokumenty / dochód:** Ocena zdolności kredytowej na podstawie danych z wniosku i rachunku
+- **Bazy / rejestry:** Weryfikacja w bazach informacji gospodarczej (KRD, ERIF) i rejestrach
+- **Godziny / obsługa:** Infolinia Pn-Pt 8:00-22:00, Sb-Nd 8:00-20:00
+- **Czas wypłaty:** Po pozytywnej decyzji; zależy od sesji bankowych
+- **Spłata:** Przelew na rachunek pożyczkodawcy
+- **Uwaga:** Bezpośredni pożyczkodawca z Krakowa (RIP000462). Odstąpienie od umowy przysługuje w terminie 14 dni.
+- **Strona pożyczki:** https://rodzinnepozyczki.pl/
+- **Źródło / regulamin:** https://rodzinnepozyczki.pl/
 
 ### InstaFin - Pierwsza pożyczka promocyjna
 
@@ -347,7 +375,7 @@ Serwisy przekazujące wniosek do podmiotów trzecich - nie gwarantują własnej 
 - **Crezu** (Pośrednik) - Kwoty 100-10 000 zł na 15-60 dni; rzeczywisty zakres zależy od partnera. Gwarancja własnego 0%: Nie. Uwaga: Porównywać dopiero po uzyskaniu oferty partnera (https://crezu.pl/)
 - **Cashtero** (Pośrednik) - Zakres 100-10 000 zł na 61-90 dni; koszty zależne od partnera. Gwarancja własnego 0%: Nie. Uwaga: Serwis pośredniczy, nie udziela jednej własnej chwilówki (https://cashtero.pl/)
 - **Zaimoo** (Pośrednik / agregator) - Do 5 000 zł na 30 dni; konkretna oferta zależy od partnera. Gwarancja własnego 0%: Nie. Uwaga: Wymaga weryfikacji nazwy kredytodawcy i finalnego formularza (https://zaimoo.pl/)
-- **Payto** (Pośrednik) - Do 80000 zł/120 mies. ogółem; produkt chwilówkowy i koszt zależą od partnera Gwarancja własnego 0%: Nie. Uwaga: Nie traktować hasła "od 0%" jako gwarancji darmowej chwilówki (https://payto.pl/)
+- **Payto** (Porównywarka / agregator) - Operator: Hype Marketing Sp. z o.o. (KRS 0000803099). Suwak 100-80 000 zł, 1-120 mies.; koszt i kredytodawca zależą od partnera. Gwarancja własnego 0%: Nie. Uwaga: Nie traktować hasła "od 0%" jako gwarancji darmowej chwilówki (https://payto.pl/)
 
 ## Pozycje wykluczone z zestawienia 0% (8)
 
@@ -403,7 +431,7 @@ W tym serwisie nie zakładasz konta, nie podajesz numeru PESEL ani danych bankow
 
 ### Kiedy pierwsza pożyczka faktycznie ma koszt 0 zł i RRSO 0%?
 
-W zestawieniu 11 marek warunek 0% dotyczy wyłącznie spełnienia wymogów regulaminu promocji - zwykle pierwszej umowy u danego pożyczkodawcy, mieszczącej się w promocyjnym zakresie kwot i okresu, oraz terminowej spłaty całości zobowiązania. Pożyczkodawca ocenia zdolność kredytową indywidualnie.
+W zestawieniu 12 marek warunek 0% dotyczy wyłącznie spełnienia wymogów regulaminu promocji - zwykle pierwszej umowy u danego pożyczkodawcy, mieszczącej się w promocyjnym zakresie kwot i okresu, oraz terminowej spłaty całości zobowiązania. Pożyczkodawca ocenia zdolność kredytową indywidualnie.
 
 #### Minimalne kwoty i stałe progi promocyjne
 

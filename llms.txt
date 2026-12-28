@@ -1,13 +1,13 @@
 # KosztPożyczek
 
-> Informacyjny serwis porównujący oferty pożyczek pozabankowych online w Polsce, w tym zestawienie 11 pierwszych pożyczek 0% wraz z kosztami, katalog firm pozabankowych (bezpośredni, pośrednicy i agregatory) oraz FAQ 11 firm (110 pytań).
+> Informacyjny serwis porównujący oferty pożyczek pozabankowych online w Polsce, w tym zestawienie 12 pierwszych pożyczek 0% wraz z kosztami, katalog firm pozabankowych (bezpośredni, pośrednicy i agregatory) oraz FAQ 11 firm (110 pytań).
 
 Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad finansowych. Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Linki partnerskie udostępniają: aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o..
 
 ## Główne dokumenty (Markdown i HTML)
 
-- [Porównanie 11 pierwszych pożyczek 0% (Markdown)](index.md): tabela, parametry, koszty, rozbieżności regulaminów i FAQ ogólne
-- [Porównanie 11 pierwszych pożyczek 0% (HTML)](./): wersja dla użytkowników z filtrowaniem i sortowaniem
+- [Porównanie 12 pierwszych pożyczek 0% (Markdown)](index.md): tabela, parametry, koszty, rozbieżności regulaminów i FAQ ogólne
+- [Porównanie 12 pierwszych pożyczek 0% (HTML)](./): wersja dla użytkowników z filtrowaniem i sortowaniem
 - [Pożyczki pozabankowe - katalog firm, pośredników i agregatorów (Markdown)](pozyczki-pozabankowe.md) | [HTML](pozyczki-pozabankowe/)
 - [Jak to działa (Markdown)](jak-to-dziala.md) | [HTML](jak-to-dziala/)
 - [FAQ marek - 11 firm, 110 pytań (Markdown)](faq-marek.md) | [HTML](faq-marek/)
@@ -18,10 +18,11 @@ Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad f
 - [Polityka cookies (Markdown)](polityka-cookies.md) | [HTML](polityka-cookies/)
 - [Kontakt (Markdown)](kontakt.md) | [HTML](kontakt/)
 
-## Marki objęte zestawieniem 0% (11 firm)
+## Marki objęte zestawieniem 0% (12 firm)
 
 - [Finbo](faq-marek/#faq-marka-finbo): Pośrednik + prawny pożyczkodawca PrimaStar, tylko 7 000 zł, 30 dni, weryfikacja: 0,01 zł
 - [Oros](faq-marek/#faq-marka-oros): Pożyczkodawca z pośrednictwem Fincapital, tylko 7 000 zł, 30 dni, weryfikacja: 0,01 zł
+- [Rodzinne Pożyczki](faq-marek/#faq-marka-rodzinne-pozyczki): Pożyczkodawca bezpośredni, 300-3 000 zł, 61 dni, weryfikacja: 0 zł
 - [InstaFin](faq-marek/#faq-marka-instafin): Pożyczkodawca bezpośredni, 1 100-5 000 zł, do 30 dni, weryfikacja: 0 zł
 - [Vivigo](faq-marek/#faq-marka-vivigo): Pożyczkodawca bezpośredni, 100-5 000 zł, 61 dni, weryfikacja: 0,01 zł
 - [Pożyczka Plus](faq-marek/#faq-marka-pozyczka-plus): Pożyczkodawca + pośrednik obsługujący profil/wniosek, 2 100-8 000 zł, 30 dni, weryfikacja: 0 zł

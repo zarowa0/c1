@@ -2,7 +2,41 @@
 
 > Zestawienie wyłącznie rynku pożyczek pozabankowych w Polsce z podziałem na bezpośrednich pożyczkodawców, pośredników oraz agregatory ofert.
 
-## Pożyczkodawcy bezpośredni (23)
+## Pożyczkodawcy bezpośredni (26)
+
+### Rodzinne Pożyczki
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Rodzinne Pożyczki Sp. z o.o. (KRS 0000777494, RIP000462)
+- **Kwota:** 300-3 000 zł (0%) / do 7 000 zł (kolejna)
+- **Okres spłaty:** do 61 dni (pierwsza)
+- **Przykład kosztów:** Pierwsza pożyczka: 3 000 zł / 61 dni, koszt 0 zł, do spłaty 3 000 zł, RRSO 0%. Kolejna pożyczka na 30 dni: RRSO ok. 297%.
+- **Uwagi:** Bezpośredni pożyczkodawca z Krakowa (ul. Rynek Główny 28; tel. +48 609 913 913). Weryfikacja bezpłatnie przez Kontomatik, wiek 19-71 lat.
+- **Strona:** https://rodzinnepozyczki.pl/
+
+### Vivi-Raty
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Soonly Finance Sp. z o.o. (KRS 0000418977)
+- **Kwota:** 1 000-9 600 zł
+- **Okres spłaty:** 3-12 mies.
+- **Powiązane marki:** Vivigo (krótkoterminowa), dawniej Zaplo
+- **Przykład kosztów:** 4 300 zł / 6 rat po 844,77 zł; łącznie 5 068,59 zł, koszt 768,59 zł, RRSO 77,8%. Wariant kalkulatora: 9 600 zł / 12 mies., łącznie 11 999,98 zł, RRSO 53,10%.
+- **Uwagi:** Pożyczka ratalna Soonly Finance (ul. Żwirki i Wigury 16c, 02-092 Warszawa; dawniej marka Zaplo). Zwrotna opłata rejestracyjna 0,01 zł.
+- **Strona:** https://www.viviraty.pl/
+
+### AlfaKredyt
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Rupi Finance Sp. z o.o. (KRS 0000768852)
+- **Kwota:** 500-5 000 zł (pierwsza) / do 8 000 zł (kolejna)
+- **Okres spłaty:** 7-30 dni
+- **Przykład kosztów:** Kalkulator: 5 000 zł / 30 dni, prowizja 540,42 zł, odsetki 59,58 zł, koszt 600,00 zł, do spłaty 5 600,00 zł, RRSO 297,03%.
+- **Uwagi:** Obecnie markę obsługuje Rupi Finance Sp. z o.o. (NIP 5272880319, al. Jana Pawła II 27, 00-867 Warszawa; tel. 22 100 66 33) - to odrębna spółka od dawnej ALFAKREDYT Sp. z o.o. (RIP000156 wykreślonej z KNF). Weryfikacja: przelew 0,01 zł lub TransactionLink.
+- **Strona:** https://www.alfakredyt.pl/
 
 ### Provident Polska (naCoDzień)
 
@@ -262,7 +296,7 @@
 - **Uwagi:** Oferuje pożyczki ratalne online dla konsumentów i JDG. Przed zawarciem umowy należy sprawdzić nazwę kredytodawcy w konkretnym formularzu informacyjnym.
 - **Strona:** https://ekassa.pl/
 
-## Pośrednicy i platformy wielomarkowe (34)
+## Pośrednicy i platformy wielomarkowe (33)
 
 ### Pożyczka Plus
 
@@ -612,17 +646,7 @@
 - **Uwagi:** Jeden formularz przekazywany do wielu partnerów; ostateczne parametry określa kredytodawca.
 - **Strona:** https://onlinepozyczka.pl/
 
-### Payto
-
-- **Rola:** Pośrednik
-- **Produkt:** Chwilówki i raty
-- **Podmiot / operator:** Serwis pośrednictwa finansowego
-- **Kwota:** do 80 000 zł (zakres ogólny partnerów)
-- **Okres spłaty:** do 120 mies.
-- **Uwagi:** Hasło "od 0%" dotyczy wybranych ofert partnerów i nie oznacza gwarancji darmowej pożyczki.
-- **Strona:** https://payto.pl/
-
-## Agregatory i porównywarki (15)
+## Agregatory i porównywarki (18)
 
 ### Loando.pl
 
@@ -776,6 +800,38 @@
 - **Okres spłaty:** 30 dni
 - **Uwagi:** Przekazuje wniosek do zewnętrznych partnerów. Nie gwarantuje stałych parametrów ani oferty 0%.
 - **Strona:** https://zaimoo.pl/
+
+### Payto
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Hype Marketing Sp. z o.o. (KRS 0000803099)
+- **Kwota:** 100-80 000 zł (zakres wyszukiwarki)
+- **Okres spłaty:** 1-120 mies.
+- **Obsługa / partnerzy:** M.in. Fincard, Aasa Polska, Aventus Group, Wandoo Finance, AIQLABS, Fincapital, Miloan, Argentum Capital, Everest Finanse, Provident Polska, Findao oraz banki
+- **Uwagi:** Porównywarka (NIP 5252800642, Plac Bankowy 2, 00-095 Warszawa). Nie udziela własnych pożyczek; hasło "od 0%" dotyczy wybranych ofert partnerów.
+- **Strona:** https://payto.pl/
+
+### HajsOnline
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Findao Sp. z o.o. (KRS 0000978068, RPK043128)
+- **Kwota:** 100-25 000 zł (zakres suwaka)
+- **Okres spłaty:** 3-36 mies. (oferty od 61 dni)
+- **Powiązane marki:** Tarata.pl, Youmoney.pl (ten sam operator Findao Sp. z o.o.)
+- **Uwagi:** Porównywarka i serwis przekazujący zapytania obsługiwany przez Findao Sp. z o.o. (Aleja Jana Pawła II 27, 00-867 Warszawa). Nie podejmuje decyzji kredytowych ani nie udziela pożyczek.
+- **Strona:** https://hajsonline.pl/
+
+### Miniratka
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** MarkOnline Sp. z o.o. (KRS 0000632902)
+- **Kwota:** 500-150 000 zł (zakres suwaka)
+- **Okres spłaty:** 2-48 mies. (stopka: 61 dni - 36 mies.)
+- **Uwagi:** Porównywarka ofert pożyczkowych (NIP 5252673149, ul. Prosta 70, 00-838 Warszawa; tel. +48 732 108 777). Nie udziela pożyczek i nie zawiera umów w imieniu kredytodawców.
+- **Strona:** https://miniratka.pl/
 
 ## Najczęściej zadawane pytania (FAQ)
 
