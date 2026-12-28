@@ -4,17 +4,6 @@
 
 ## Pożyczkodawcy bezpośredni (26)
 
-### Rodzinne Pożyczki
-
-- **Rola:** Pożyczkodawca bezpośredni
-- **Produkt:** Chwilówka
-- **Podmiot / operator:** Rodzinne Pożyczki Sp. z o.o. (KRS 0000777494, RIP000462)
-- **Kwota:** 300-3 000 zł (0%) / do 7 000 zł (kolejna)
-- **Okres spłaty:** do 61 dni (pierwsza)
-- **Przykład kosztów:** Pierwsza pożyczka: 3 000 zł / 61 dni, koszt 0 zł, do spłaty 3 000 zł, RRSO 0%. Kolejna pożyczka na 30 dni: RRSO ok. 297%.
-- **Uwagi:** Bezpośredni pożyczkodawca z Krakowa (ul. Rynek Główny 28; tel. +48 609 913 913). Weryfikacja bezpłatnie przez Kontomatik, wiek 19-71 lat.
-- **Strona:** https://rodzinnepozyczki.pl/
-
 ### Vivi-Raty
 
 - **Rola:** Pożyczkodawca bezpośredni
@@ -154,6 +143,17 @@
 - **Przykład kosztów:** Standardowy przykład: 7 000 zł / 30 dni, koszt 840,90 zł, łącznie 7 840,90 zł, RRSO 297,58%. Pierwsza pożyczka 7 000 zł dostępna z RRSO 0%.
 - **Uwagi:** Odrębna spółka pożyczkowa (Talaros Sp. z o.o.) korzystająca z obsługi pośrednika Fincapital. Darmowość w promocji 0% działa od progu 7 000 zł.
 - **Strona:** https://www.oros.pl/
+
+### Rodzinne Pożyczki
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Rodzinne Pożyczki Sp. z o.o. (KRS 0000777494, RIP000462)
+- **Kwota:** 300-3 000 zł (0%) / do 7 000 zł (kolejna)
+- **Okres spłaty:** do 61 dni (pierwsza)
+- **Przykład kosztów:** Pierwsza pożyczka: 3 000 zł / 61 dni, koszt 0 zł, do spłaty 3 000 zł, RRSO 0%. Kolejna pożyczka na 30 dni: RRSO ok. 297%.
+- **Uwagi:** Bezpośredni pożyczkodawca z Krakowa (ul. Rynek Główny 28; tel. +48 609 913 913). Weryfikacja bezpłatnie przez Kontomatik, wiek 19-71 lat.
+- **Strona:** https://rodzinnepozyczki.pl/
 
 ### Kuki
 
