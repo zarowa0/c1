@@ -14,7 +14,7 @@ Kalkulatory
 
 Oszacuj narastające odsetki za opóźnienie wyłącznie od wymagalnej kwoty, porównaj stawkę ustawową (9,25%) z maksymalną (18,50%) i sprawdź kolejne etapy.
 
-## Parametry obliczenia
+## [Parametry obliczenia](#parametry-obliczenia)
 
 Kwota wymagalna / zaległa (zł)
 
@@ -46,7 +46,7 @@ Odniesienie: maksymalne za opóźnienie (18,50%)
 
 Kwota nie obejmuje automatycznie kosztów sądowych ani egzekucyjnych; mogą powstać dopiero na dalszym etapie.
 
-## Najczęstsze pytania - Koszty i odsetki braku spłaty
+## [Najczęstsze pytania - Koszty i odsetki braku spłaty](#faq-kalkulator)
 
 Od jakiej kwoty nalicza się odsetki za opóźnienie - od całej pożyczki czy od niezapłaconej raty?
 
@@ -64,7 +64,7 @@ Co zrobić jak najszybciej, gdy wiem, że nie zdążę spłacić raty?
 
 Skontaktuj się z pożyczkodawcą jeszcze przed terminem spłaty, poproś o rozłożenie na raty lub restrukturyzację i nie zaciągaj kolejnej chwilówki na spłatę poprzedniej. Zachowuj potwierdzenia każdej wpłaty i korespondencji.
 
-## Zobacz też inne kalkulatory z tej grupy
+## [Zobacz też inne kalkulatory z tej grupy](#inne-kalkulatory)
 
 [Kalkulator odsetek pożyczki](../../kalkulatory/kalkulator-odsetek/)[Koszty sądowe i komornicze](../../kalkulatory/koszty-sadowe/)[Przedterminowa spłata kredytu](../../kalkulatory/kalkulator-przedterminowej-splaty/)
 
@@ -74,7 +74,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../../pozyczki-dla-firm/)
@@ -86,7 +86,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../../regulamin/)
 - [Polityka prywatności](../../polityka-prywatnosci/)

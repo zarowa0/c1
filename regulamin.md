@@ -2,19 +2,19 @@
 
 Obowiązuje od: [WSTAW DATĘ OBOWIĄZYWANIA, NP. 01.01.2027]
 
-## 1. Postanowienia ogólne
+## [1. Postanowienia ogólne](#postanowienia-ogolne)
 
 Niniejszy regulamin określa zasady korzystania z serwisu internetowego **KosztPożyczek** działającego pod adresem https://twoja-domena.pl. Dane administratora serwisu udostępniane są w [Polityce prywatności (pkt 7)](../polityka-prywatnosci/#administrator-danych).
 
-## 2. Charakter serwisu i cel działania
+## [2. Charakter serwisu, narzędzia i cel działania](#charakter-serwisu)
 
-Celem informacyjnym serwisu KosztPożyczek jest prezentowanie porównań i zestawień ofert pożyczek pozabankowych online wraz z opisem ich parametrów, dostępności, kosztów i zasad korzystania. W zestawieniach prezentowane są podstawowe parametry produktów finansowych, takie jak orientacyjna kwota, okres spłaty, przykładowe RRSO, wymagania wobec wnioskodawcy oraz stosowane metody weryfikacji tożsamości.
+Celem informacyjnym i edukacyjnym serwisu KosztPożyczek jest prezentowanie porównań i zestawień ofert finansowania pozabankowego (dla klientów indywidualnych oraz firm), a także udostępnianie bezpłatnych kalkulatorów finansowych, praktycznych instrukcji (m.in. dotyczących raportu BIK i zastrzeżenia PESEL) oraz przykładowych wzorów wniosków. W zestawieniach prezentowane są podstawowe parametry produktów finansowych dla konsumentów i przedsiębiorców, takie jak orientacyjna kwota, okres spłaty, przykładowe RRSO lub stawki, zabezpieczenia, wymagania wobec wnioskodawcy oraz stosowane metody weryfikacji tożsamości.
 
-Administrator serwisu nie jest bankiem, instytucją pożyczkową, pośrednikiem kredytowym ani doradcą finansowym. Nie zawiera umów pożyczek, nie przyjmuje wniosków kredytowych i nie dokonuje oceny zdolności kredytowej użytkowników. Wszelkie treści mają charakter wyłącznie informacyjny i nie stanowią oferty handlowej w rozumieniu Kodeksu cywilnego ani indywidualnej rekomendacji.
+Administrator serwisu nie jest bankiem, instytucją pożyczkową, pośrednikiem kredytowym, doradcą finansowym ani kancelarią prawną. Nie zawiera umów pożyczek, nie przyjmuje wniosków kredytowych i nie dokonuje oceny zdolności kredytowej użytkowników. Wyniki udostępnianych kalkulatorów, instrukcje postępowania (w tym dotyczące raportu BIK i rejestru PESEL) oraz przykładowe wzory wniosków (np. wzór wniosku RODO) mają charakter wyłącznie informacyjny, edukacyjny i poglądowy - nie stanowią oferty handlowej w rozumieniu Kodeksu cywilnego, porady prawnej ani indywidualnej rekomendacji.
 
-## 3. Model biznesowy, prowizje i podmioty partnerskie
+## [3. Model biznesowy, prowizje i podmioty partnerskie](#model-biznesowy)
 
-Celem biznesowym serwisu jest umożliwienie użytkownikowi przejścia na stronę wybranej instytucji pożyczkowej za pośrednictwem linku partnerskiego, jeśli jest zainteresowany sprawdzeniem oferty lub złożeniem wniosku. Przy pozycjach prezentowanych w zestawieniach przyciski "Strona pożyczki" prowadzą do zewnętrznych witryn pożyczkodawców lub partnerów afiliacyjnych i mogą być linkami partnerskimi oznaczonymi atrybutem `rel="sponsored noopener noreferrer"`.
+Celem biznesowym serwisu jest umożliwienie użytkownikowi przejścia na stronę wybranej instytucji pożyczkowej za pośrednictwem linku partnerskiego, jeśli jest zainteresowany sprawdzeniem oferty lub złożeniem wniosku. Przy wybranych pozycjach w zestawieniach przyciski przejścia prowadzą do zewnętrznych witryn pożyczkodawców lub partnerów afiliacyjnych i mogą być linkami partnerskimi oznaczonymi atrybutem `rel="sponsored noopener noreferrer"`.
 
 Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Przejście przez link partnerski nie wiąże się z żadnymi dodatkowymi opłatami po stronie użytkownika i nie wpływa na warunki oferty pożyczkodawcy.
 
@@ -27,16 +27,16 @@ Linki partnerskie udostępniane są przez następujące podmioty zewnętrzne (si
 
 Kolejność pozycji w zestawieniach nie stanowi rekomendacji. Przed zawarciem umowy użytkownik powinien samodzielnie zapoznać się z aktualnymi warunkami, tabelą opłat, formularzem informacyjnym i regulaminem danego pożyczkodawcy.
 
-## 4. Odpowiedzialność i aktualność danych
+## [4. Odpowiedzialność, kalkulatory i aktualność danych](#odpowiedzialnosc)
 
-Administrator dokłada starań, aby prezentowane parametry ofert oraz informacje z regulaminów były rzetelne i przejrzyste. Z uwagi na zmiany warunków stosowanych przez instytucje pożyczkowe dane wyświetlane w serwisie mają charakter informacyjny i mogą ulec zmianie - w szczególności w zakresie limitów kwot, okresu spłaty lub opłat.
+Administrator dokłada starań, aby prezentowane parametry ofert, stawki referencyjne w kalkulatorach, instrukcje oraz wzory wniosków były rzetelne i przejrzyste. Z uwagi na zmiany przepisów prawa oraz warunków stosowanych przez instytucje finansowe wszystkie treści i wyliczenia mają charakter szacunkowy i mogą ulec zmianie.
 
-Administrator nie ponosi odpowiedzialności za decyzje finansowe podjęte przez użytkownika, treść zewnętrznych stron internetowych ani wykonanie umów zawartych z podmiotami trzecimi.
+Użytkownik powinien samodzielnie dostosować treść przykładowych wzorów pism do swojej sytuacji przed ich wysłaniem. Administrator nie ponosi odpowiedzialności za decyzje finansowe podjęte przez użytkownika, treść zewnętrznych stron internetowych (w tym serwisów instytucji publicznych i prywatnych) ani wykonanie umów zawartych z podmiotami trzecimi.
 
-## 5. Reklamacje i zgłaszanie błędów w danych
+## [5. Reklamacje i zgłaszanie błędów w danych](#reklamacje)
 
-Uwagi dotyczące działania serwisu, nieaktualnych parametrów ofert lub reklamacje związane z funkcjonowaniem witryny można zgłaszać przy użyciu danych podanych na [stronie Kontakt](../kontakt/). Zgłoszenia rozpatrywane są w terminie do 14 dni od daty ich otrzymania. Reklamacje dotyczące samej umowy pożyczki należy składać bezpośrednio do instytucji pożyczkowej będącej stroną umowy.
+Uwagi dotyczące działania serwisu, kalkulatorów, nieaktualnych parametrów ofert lub reklamacje związane z funkcjonowaniem witryny można zgłaszać przy użyciu danych podanych na [stronie Kontakt](../kontakt/). Zgłoszenia rozpatrywane są w terminie do 14 dni od daty ich otrzymania. Reklamacje dotyczące samej umowy pożyczki należy składać bezpośrednio do instytucji pożyczkowej będącej stroną umowy.
 
-## 6. Prawa autorskie i postanowienia końcowe
+## [6. Prawa autorskie i postanowienia końcowe](#prawa-autorskie)
 
-Układ strony, teksty informacyjne, odpowiedzi FAQ oraz elementy graficzne (z wyłączeniem znaków towarowych podmiotów trzecich użytych w celach identyfikacyjnych i informacyjnych) podlegają ochronie prawnej. Administrator zastrzega prawo do zmiany niniejszego regulaminu wraz z aktualizacją daty obowiązywania w nagłówku dokumentu.
+Układ strony, teksty informacyjne, odpowiedzi FAQ, kalkulatory, instrukcje oraz elementy graficzne (z wyłączeniem znaków towarowych podmiotów trzecich użytych w celach identyfikacyjnych i informacyjnych) podlegają ochronie prawnej. Przykładowe wzory wniosków można bezpłatnie kopiować na własny użytek prywatny. Administrator zastrzega prawo do zmiany niniejszego regulaminu wraz z aktualizacją daty obowiązywania w nagłówku dokumentu.

@@ -14,7 +14,7 @@ Kalkulatory
 
 Sprawdź orientacyjną bezpieczną ratę i maksymalną kwotę pożyczki na podstawie dochodów, kosztów życia i obecnych obciążeń.
 
-## Parametry obliczenia
+## [Parametry obliczenia](#parametry-obliczenia)
 
 Dochód netto miesięcznie (zł)
 
@@ -52,7 +52,7 @@ Obecne obciążenia z kartami: 850,00 zł
 
 To orientacyjna analiza Twojego budżetu. Nie jest decyzją kredytową ani gwarancją uzyskania finansowania.
 
-## Najczęstsze pytania - Zdolność kredytowa
+## [Najczęstsze pytania - Zdolność kredytowa](#faq-kalkulator)
 
 Do czego służy ten kalkulator i czy zastępuje decyzję banku lub firmy pożyczkowej?
 
@@ -74,7 +74,7 @@ Po co w kalkulatorze wariant ostrożnościowy (+2 p.p. do oprocentowania)?
 
 Pokazuje on, jak spadłaby maksymalna kwota pożyczki przy droższym kredycie lub wzroście stóp procentowych. To ważne zabezpieczenie budżetu przed zaciągnięciem zobowiązania "na styk".
 
-## Zobacz też inne kalkulatory z tej grupy
+## [Zobacz też inne kalkulatory z tej grupy](#inne-kalkulatory)
 
 [Kalkulator rat](../../kalkulatory/kalkulator-rat/)[Kalkulator pożyczki gotówkowej](../../kalkulatory/kalkulator-pozyczki-gotowkowej/)[Kalkulator chwilówek](../../kalkulatory/kalkulator-chwilowek/)
 
@@ -84,7 +84,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../../pozyczki-dla-firm/)
@@ -96,7 +96,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../../regulamin/)
 - [Polityka prywatności](../../polityka-prywatnosci/)

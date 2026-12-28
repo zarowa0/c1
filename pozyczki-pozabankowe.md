@@ -841,7 +841,7 @@ Korzystanie z serwisu jest bezpłatne. Serwis utrzymuje się z prowizji z linkó
 
 ### Czy wypłacacie pożyczkę?
 
-Nie. KosztPożyczek jest serwisem informacyjnym i porównywarką - nie udziela pożyczek, nie przyjmuje wniosków ani nie wypłaca pieniędzy. Umowę zawierasz i środki otrzymujesz bezpośrednio od wybranej instytucji pożyczkowej.
+Nie. KosztPożyczek jest serwisem informacyjnym i porównywarką - nie udziela pożyczek, nie przyjmuje wniosków ani nie wypłaca pieniędzy. Udostępnia zestawienia ofert, kalkulatory finansowe, poradniki i wzory wniosków, a umowę zawierasz i środki otrzymujesz bezpośrednio od wybranej instytucji pożyczkowej.
 
 ### Gdzie najlepiej wziąć pożyczkę?
 
@@ -853,7 +853,7 @@ Na stronie wybranego pożyczkodawcy wybierasz kwotę oraz okres spłaty, wypełn
 
 ### Czy moje dane są bezpieczne?
 
-W tym serwisie nie zakładasz konta, nie podajesz numeru PESEL ani danych bankowych i nie składasz wniosku pożyczkowego. Połączenie jest szyfrowane przez HTTPS, a dane osobowe potrzebne do zawarcia umowy przekazujesz dopiero bezpośrednio wybranemu pożyczkodawcy na jego stronie.
+W tym serwisie nie zakładasz konta, nie podajesz numeru PESEL ani danych bankowych i nie składasz wniosku pożyczkowego. Kalkulatory działają lokalnie w przeglądarce bez wysyłania kwot na serwer, połączenie jest szyfrowane przez HTTPS, a dane osobowe potrzebne do zawarcia umowy przekazujesz dopiero bezpośrednio wybranemu pożyczkodawcy na jego stronie.
 
 ### Czym różni się pożyczkodawca bezpośredni od pośrednika i agregatora?
 

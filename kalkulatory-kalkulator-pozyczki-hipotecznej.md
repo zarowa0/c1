@@ -14,7 +14,7 @@ Kalkulatory
 
 Policz ratę, wskaźnik LTV, test wzrostu stóp (+2 p.p.) oraz dodatkowe koszty zabezpieczenia hipotecznego (prowizja, wycena, notariusz, PCC 19 zł).
 
-## Parametry obliczenia
+## [Parametry obliczenia](#parametry-obliczenia)
 
 Szacowana wartość nieruchomości (zł)
 
@@ -52,7 +52,7 @@ Prowizja: 6000,00 zł + wycena + notariusz + PCC 19 zł
 
 Pożyczka hipoteczna niesie ryzyko utraty nieruchomości przy braku spłaty. Ostateczne warunki zależą od wyceny i KW.
 
-## Najczęstsze pytania - Kalkulator pożyczki hipotecznej
+## [Najczęstsze pytania - Kalkulator pożyczki hipotecznej](#faq-kalkulator)
 
 Czym różni się pożyczka hipoteczna od kredytu hipotecznego?
 
@@ -70,7 +70,7 @@ Czy firma pozabankowa może udzielić konsumenckiej pożyczki pod hipotekę?
 
 Ustawa o kredycie hipotecznym ogranicza katalog podmiotów mogących udzielać konsumenckiego kredytu hipotecznego. Natomiast w segmencie B2B (dla firm) działają prywatne fundusze hipoteczne z zabezpieczeniem na nieruchomości - przed podpisaniem sprawdź zawsze rolę podmiotu, kolejność wpisu w KW i warunki spłaty balonu.
 
-## Zobacz też inne kalkulatory z tej grupy
+## [Zobacz też inne kalkulatory z tej grupy](#inne-kalkulatory)
 
 [Kalkulator pożyczki prywatnej](../../kalkulatory/kalkulator-pozyczki-prywatnej/)[Kalkulator pożyczki leasingowej / leasingu](../../kalkulatory/kalkulator-pozyczki-leasingowej/)[Kalkulator pożyczki pod zastaw / lombard](../../kalkulatory/kalkulator-pozyczki-pod-zastaw/)[Opłacalność inwestycji na kredyt](../../kalkulatory/kalkulator-inwestycji-na-kredyt/)
 
@@ -80,7 +80,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../../pozyczki-dla-firm/)
@@ -92,7 +92,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../../regulamin/)
 - [Polityka prywatności](../../polityka-prywatnosci/)

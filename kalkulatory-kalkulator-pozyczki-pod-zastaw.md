@@ -14,7 +14,7 @@ Kalkulatory
 
 Oszacuj kwotę do wypłaty na podstawie wartości przedmiotu i LTV, odsetki, opłaty za przechowanie oraz ewentualną nadwyżkę ze sprzedaży.
 
-## Parametry obliczenia
+## [Parametry obliczenia](#parametry-obliczenia)
 
 Szacowana wartość przedmiotu (zł)
 
@@ -46,7 +46,7 @@ Orientacyjna nadwyżka przy sprzedaży za 100% wartości
 
 Ustawa o konsumenckiej pożyczce lombardowej wymaga formy pisemnej pod rygorem nieważności i minimum 7 dni trwania umowy.
 
-## Najczęstsze pytania - Kalkulator pożyczki pod zastaw / lombard
+## [Najczęstsze pytania - Kalkulator pożyczki pod zastaw / lombard](#faq-kalkulator)
 
 Czy każda pożyczka pod zastaw to pożyczka lombardowa?
 
@@ -64,7 +64,7 @@ Jak sprawdzić legalność lombardu przed oddaniem wartościowego przedmiotu?
 
 Sprawdź pełną nazwę spółki (sp. z o.o. lub S.A. - działalność lombardowa wymaga formy spółki kapitałowej) oraz wpis w rejestrze przedsiębiorców wykonujących działalność lombardową prowadzonym przez KNF.
 
-## Zobacz też inne kalkulatory z tej grupy
+## [Zobacz też inne kalkulatory z tej grupy](#inne-kalkulatory)
 
 [Kalkulator pożyczki prywatnej](../../kalkulatory/kalkulator-pozyczki-prywatnej/)[Kalkulator pożyczki leasingowej / leasingu](../../kalkulatory/kalkulator-pozyczki-leasingowej/)[Kalkulator pożyczki hipotecznej](../../kalkulatory/kalkulator-pozyczki-hipotecznej/)[Opłacalność inwestycji na kredyt](../../kalkulatory/kalkulator-inwestycji-na-kredyt/)
 
@@ -74,7 +74,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../../pozyczki-dla-firm/)
@@ -86,7 +86,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../../regulamin/)
 - [Polityka prywatności](../../polityka-prywatnosci/)

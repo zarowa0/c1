@@ -14,7 +14,7 @@ Kalkulatory
 
 Policz kwotę faktycznie wypłaconą na konto, wpływ prowizji kredytowanej vs potrącanej z góry, koszt całkowity i przybliżone RRSO.
 
-## Parametry obliczenia
+## [Parametry obliczenia](#parametry-obliczenia)
 
 Kwota pożyczki / kredytu (zł)
 
@@ -58,7 +58,7 @@ NrRataKapitałOdsetkiSaldo1888,49 zł788,49 zł100,00 zł9211,51 zł2888,49 zł7
 
 Obliczenie opiera się na podanych parametrach. RRSO ma charakter orientacyjny dla równych miesięcznych przepływów.
 
-## Najczęstsze pytania - Kalkulator pożyczki gotówkowej
+## [Najczęstsze pytania - Kalkulator pożyczki gotówkowej](#faq-kalkulator)
 
 Co to znaczy, że prowizja jest potrącana z wypłaty albo kredytowana?
 
@@ -76,7 +76,7 @@ Czy wynik uwzględnia prawo do odstąpienia lub wcześniejszej spłaty?
 
 Nie automatycznie - pokazuje pełny koszt przy dotrzymaniu całego harmonogramu. Przy spłacie przed terminem w kredycie konsumenckim przysługuje proporcjonalny zwrot prowizji i opłat pozaodsetkowych (policzysz go w kalkulatorze przedterminowej spłaty).
 
-## Zobacz też inne kalkulatory z tej grupy
+## [Zobacz też inne kalkulatory z tej grupy](#inne-kalkulatory)
 
 [Zdolność kredytowa](../../kalkulatory/zdolnosc-kredytowa/)[Kalkulator rat](../../kalkulatory/kalkulator-rat/)[Kalkulator chwilówek](../../kalkulatory/kalkulator-chwilowek/)
 
@@ -86,7 +86,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../../pozyczki-dla-firm/)
@@ -98,7 +98,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../../regulamin/)
 - [Polityka prywatności](../../polityka-prywatnosci/)

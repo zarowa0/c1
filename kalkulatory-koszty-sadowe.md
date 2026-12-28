@@ -14,7 +14,7 @@ Kalkulatory
 
 Oblicz opłatę od pozwu według skali art. 13 (standardową lub 1/4 dla EPU/nakazowego) oraz orientacyjną opłatę egzekucyjną komornika (10% lub 3%).
 
-## Parametry obliczenia
+## [Parametry obliczenia](#parametry-obliczenia)
 
 Wartość przedmiotu sporu (WPS, zł)
 
@@ -42,7 +42,7 @@ Nie obejmuje kosztów zastępstwa i biegłych.
 
 To szacunek opłaty wstępnej i egzekucyjnej - nie zastępuje orzeczenia sądu ani postanowienia komornika. Może nie obejmować kosztów pełnomocnika, biegłych i apelacji.
 
-## Najczęstsze pytania - Koszty sądowe i komornicze
+## [Najczęstsze pytania - Koszty sądowe i komornicze](#faq-kalkulator)
 
 Ile wynosi standardowa opłata sądowa od pozwu o zapłatę?
 
@@ -60,7 +60,7 @@ Czy osoba przegrywająca zawsze zwraca koszty procesu?
 
 Co do zasady tak (art. 98 KPC) - strona przegrywająca pokrywa opłatę sądową oraz ewentualne koszty zastępstwa procesowego. W wyjątkowo trudnej sytuacji majątkowej można złożyć wniosek o zwolnienie od kosztów sądowych.
 
-## Zobacz też inne kalkulatory z tej grupy
+## [Zobacz też inne kalkulatory z tej grupy](#inne-kalkulatory)
 
 [Kalkulator odsetek pożyczki](../../kalkulatory/kalkulator-odsetek/)[Koszty i odsetki braku spłaty](../../kalkulatory/koszty-braku-splaty/)[Przedterminowa spłata kredytu](../../kalkulatory/kalkulator-przedterminowej-splaty/)
 
@@ -70,7 +70,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../../pozyczki-dla-firm/)
@@ -82,7 +82,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../../regulamin/)
 - [Polityka prywatności](../../polityka-prywatnosci/)

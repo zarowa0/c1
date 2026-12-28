@@ -14,7 +14,7 @@ Kalkulatory
 
 Oddziel rentowność projektu od kosztu długu. Sprawdź roczny przepływ gotówki po racie, DSCR, ROE oraz scenariusz wzrostu stóp (+2 p.p.).
 
-## Parametry obliczenia
+## [Parametry obliczenia](#parametry-obliczenia)
 
 Całkowity koszt inwestycji (zł)
 
@@ -54,7 +54,7 @@ Kwota kredytu: 300 000,00 zł
 
 Scenariusze są symulacją przepływów, a nie prognozą ani gwarancją zysku. Rata pozostaje do spłaty także przy spadku przychodu.
 
-## Najczęstsze pytania - Opłacalność inwestycji na kredyt
+## [Najczęstsze pytania - Opłacalność inwestycji na kredyt](#faq-kalkulator)
 
 Czy inwestycja na kredyt zawsze zwiększa stopę zwrotu (dźwignia finansowa)?
 
@@ -72,7 +72,7 @@ Czy kalkulator uwzględnia podatki i amortyzację?
 
 Nie - przedstawia wynik operacyjny przed podatkiem dochodowym (EBIT/NOI). W zależności od formy opodatkowania (ryczałt, skala, liniowy, CIT) ostateczny przepływ netto może być niższy.
 
-## Zobacz też inne kalkulatory z tej grupy
+## [Zobacz też inne kalkulatory z tej grupy](#inne-kalkulatory)
 
 [Kalkulator pożyczki prywatnej](../../kalkulatory/kalkulator-pozyczki-prywatnej/)[Kalkulator pożyczki leasingowej / leasingu](../../kalkulatory/kalkulator-pozyczki-leasingowej/)[Kalkulator pożyczki hipotecznej](../../kalkulatory/kalkulator-pozyczki-hipotecznej/)[Kalkulator pożyczki pod zastaw / lombard](../../kalkulatory/kalkulator-pozyczki-pod-zastaw/)
 
@@ -82,7 +82,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../../pozyczki-dla-firm/)
@@ -94,7 +94,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../../regulamin/)
 - [Polityka prywatności](../../polityka-prywatnosci/)

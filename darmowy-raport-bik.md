@@ -6,7 +6,7 @@
 
 [Załóż bezpłatne konto w BIK](https://nowekonto.bik.pl/register/confirm-identity-method-selection/)Przejście na nowekonto.bik.pl
 
-## Bezpłatna kopia danych (RODO)
+## [Bezpłatna kopia danych (RODO)](#bik-kopia-rodo)
 
 0,00 zł
 
@@ -15,7 +15,7 @@
 - Czas oczekiwania: ustawowo do 30 dni (zwykle w formie pliku PDF).
 - Nie zawiera oceny punktowej (scoringu) ani danych z BIG InfoMonitor.
 
-## Płatny Raport BIK
+## [Płatny Raport BIK](#bik-platny-raport)
 
 59,00 zł (pojedynczy)
 
@@ -24,14 +24,14 @@
 - Obejmuje również informacje z rejestru dłużników BIG InfoMonitor.
 - Dostępne też pakiety roczne (np. 6 raportów za 139 zł lub bez limitu za 239 zł).
 
-## Jak pobrać darmową kopię danych krok po kroku
+## [Jak pobrać darmową kopię danych krok po kroku](#bik-instrukcja)
 
 - **Załóż i zweryfikuj konto w BIK** - przejdź na stronę rejestracji [nowekonto.bik.pl](https://nowekonto.bik.pl/register/confirm-identity-method-selection/) i potwierdź tożsamość (np. przez mObywatel, Profil Zaufany lub przelew weryfikacyjny). Nie musisz kupować płatnego raportu ani abonamentu.
 - **Złóż wniosek o kopię danych (art. 15 RODO)** - po zalogowaniu otwórz formularz kontaktowy w panelu klienta BIK i wklej poniższą treść (uzupełniając swoje dane w nawiasach).
 - **Alternatywne drogi złożenia wniosku** - możesz też wysłać podpisany wniosek listem poleconym na adres Biura Informacji Kredytowej S.A. lub mailem podpisanym kwalifikowanym podpisem elektronicznym.
 - **Odbierz plik PDF** - BIK ma na odpowiedź maksymalnie miesiąc od otrzymania wniosku (art. 12 ust. 3 RODO). Po pobraniu sprawdź dokładnie, czy wszystkie spłacone pożyczki mają prawidłowy status.
 
-## Gotowy wzór wniosku RODO do wklejenia w formularzu BIK
+## [Gotowy wzór wniosku RODO do wklejenia w formularzu BIK](#bik-wzor-wniosku)
 
 Kopiuj treść wniosku
 
@@ -60,7 +60,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../pozyczki-dla-firm/)
@@ -72,7 +72,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../faq-marek/)
 - [Jak to działa](../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../regulamin/)
 - [Polityka prywatności](../polityka-prywatnosci/)

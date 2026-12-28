@@ -14,7 +14,7 @@ Kalkulatory
 
 Sprawdź koszt pożyczki krótkoterminowej (np. 14, 30 lub 61 dni) oraz zweryfikuj, czy prowizja mieści się w ustawowym limicie kosztów pozaodsetkowych.
 
-## Parametry obliczenia
+## [Parametry obliczenia](#parametry-obliczenia)
 
 Kwota pożyczki (zł)
 
@@ -50,7 +50,7 @@ RRSO ok. 263,53%
 
 Limit MPKK dotyczy kredytu konsumenckiego udzielanego przez firmę pożyczkową (ustawa o kredycie konsumenckim).
 
-## Najczęstsze pytania - Kalkulator chwilówek
+## [Najczęstsze pytania - Kalkulator chwilówek](#faq-kalkulator)
 
 Dlaczego limit prowizji dla pożyczki na 14 dni różni się od pożyczki na 30 dni?
 
@@ -68,7 +68,7 @@ Na co uważać przy przedłużaniu (refinansowaniu) chwilówki w ciągu 120 dni?
 
 Zgodnie z ustawą kolejne pożyczki i odroczenia udzielone przez tego samego lub powiązanego kredytodawcę w ciągu 120 dni podlegają łącznemu limitowi kosztów liczonemu od pierwotnej kwoty. Unikaj "rolowania" chwilówek - to najczęstsza przyczyna spirali zadłużenia.
 
-## Zobacz też inne kalkulatory z tej grupy
+## [Zobacz też inne kalkulatory z tej grupy](#inne-kalkulatory)
 
 [Zdolność kredytowa](../../kalkulatory/zdolnosc-kredytowa/)[Kalkulator rat](../../kalkulatory/kalkulator-rat/)[Kalkulator pożyczki gotówkowej](../../kalkulatory/kalkulator-pozyczki-gotowkowej/)
 
@@ -78,7 +78,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../../pozyczki-dla-firm/)
@@ -90,7 +90,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../../regulamin/)
 - [Polityka prywatności](../../polityka-prywatnosci/)

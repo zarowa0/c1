@@ -14,7 +14,7 @@ Kalkulatory
 
 Oblicz proporcjonalny zwrot prowizji i innych kosztów pozaodsetkowych (art. 49 ustawy o kredycie konsumenckim) przy wcześniejszej spłacie.
 
-## Parametry obliczenia
+## [Parametry obliczenia](#parametry-obliczenia)
 
 Zapłacona prowizja i opłaty pozaodsetkowe (zł)
 
@@ -40,7 +40,7 @@ Art. 52 ustawy o kredycie konsumenckim
 
 Dotyczy kredytów i pożyczek konsumenckich do 255 550 zł (oraz objętych ustawą). Termin rozliczenia przez kredytodawcę to 14 dni.
 
-## Najczęstsze pytania - Przedterminowa spłata kredytu
+## [Najczęstsze pytania - Przedterminowa spłata kredytu](#faq-kalkulator)
 
 Czy przy wcześniejszej spłacie pożyczki bank lub firma musi zwrócić część prowizji?
 
@@ -58,7 +58,7 @@ Czy ta zasada dotyczy także darmowych pożyczek 0% albo pożyczek firmowych?
 
 Przy pożyczce 0% nie było prowizji do zwrotu. Natomiast pożyczki czysto firmowe (B2B) oraz kredyty spoza reżimu ustawy o kredycie konsumenckim rozlicza się wyłącznie według warunków zapisanych w umowie.
 
-## Zobacz też inne kalkulatory z tej grupy
+## [Zobacz też inne kalkulatory z tej grupy](#inne-kalkulatory)
 
 [Kalkulator odsetek pożyczki](../../kalkulatory/kalkulator-odsetek/)[Koszty i odsetki braku spłaty](../../kalkulatory/koszty-braku-splaty/)[Koszty sądowe i komornicze](../../kalkulatory/koszty-sadowe/)
 
@@ -68,7 +68,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../../pozyczki-dla-firm/)
@@ -80,7 +80,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../../regulamin/)
 - [Polityka prywatności](../../polityka-prywatnosci/)

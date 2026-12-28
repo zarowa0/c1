@@ -14,7 +14,7 @@ Kalkulatory
 
 Policz odsetki za dowolną liczbę dni według wybranej stawki rocznej lub aktualnych stawek ustawowych (7,25%, 9,25%, 14,50%, 18,50%, B2B 13,75%).
 
-## Parametry obliczenia
+## [Parametry obliczenia](#parametry-obliczenia)
 
 Kwota bazowa (zł)
 
@@ -42,7 +42,7 @@ Odniesienie: maksymalne za opóźnienie (18,50%)
 
 W razie zmian stopy NBP w trakcie dłuższego okresu należy podzielić obliczenie na osobne przedziały dat.
 
-## Najczęstsze pytania - Kalkulator odsetek pożyczki
+## [Najczęstsze pytania - Kalkulator odsetek pożyczki](#faq-kalkulator)
 
 Jakie stawki odsetek obowiązują w Polsce przy stopie referencyjnej NBP 3,75%?
 
@@ -60,7 +60,7 @@ Czy rok przestępny zmienia wynik?
 
 Różnica między dzielnikiem 365 a 366 dni dla typowych kwot krótkoterminowych wynosi zwykle od kilku groszy do kilku złotych; w umowie zawsze sprawdź przyjętą konwencję liczenia dni.
 
-## Zobacz też inne kalkulatory z tej grupy
+## [Zobacz też inne kalkulatory z tej grupy](#inne-kalkulatory)
 
 [Koszty i odsetki braku spłaty](../../kalkulatory/koszty-braku-splaty/)[Koszty sądowe i komornicze](../../kalkulatory/koszty-sadowe/)[Przedterminowa spłata kredytu](../../kalkulatory/kalkulator-przedterminowej-splaty/)
 
@@ -70,7 +70,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../../pozyczki-dla-firm/)
@@ -82,7 +82,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../../regulamin/)
 - [Polityka prywatności](../../polityka-prywatnosci/)

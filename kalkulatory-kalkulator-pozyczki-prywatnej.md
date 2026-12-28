@@ -14,7 +14,7 @@ Kalkulatory
 
 Policz odsetki, ustawowy limit kosztów pozaodsetkowych z Kodeksu cywilnego (art. 720^2 KC) oraz sprawdź orientacyjny podatek PCC.
 
-## Parametry obliczenia
+## [Parametry obliczenia](#parametry-obliczenia)
 
 Kwota pożyczki (zł)
 
@@ -52,7 +52,7 @@ Odsetki: 98,63 zł
 
 Obowiązek PCC i wyjątki zależą od relacji stron, limitu 5-letniego oraz statusu VAT. Wynik ma charakter informacyjny.
 
-## Najczęstsze pytania - Kalkulator pożyczki prywatnej
+## [Najczęstsze pytania - Kalkulator pożyczki prywatnej](#faq-kalkulator)
 
 Czy pożyczka od znajomego lub rodziny musi być na piśmie?
 
@@ -70,7 +70,7 @@ Czy umowa między firmą a konsumentem lub na VAT też wymaga PCC?
 
 Gdy pożyczka podlega VAT albo jedna ze stron jest z tytułu tej czynności zwolniona z VAT, podatek PCC co do zasady nie występuje. Warto zweryfikować status podatkowy przed złożeniem deklaracji.
 
-## Zobacz też inne kalkulatory z tej grupy
+## [Zobacz też inne kalkulatory z tej grupy](#inne-kalkulatory)
 
 [Kalkulator pożyczki leasingowej / leasingu](../../kalkulatory/kalkulator-pozyczki-leasingowej/)[Kalkulator pożyczki hipotecznej](../../kalkulatory/kalkulator-pozyczki-hipotecznej/)[Kalkulator pożyczki pod zastaw / lombard](../../kalkulatory/kalkulator-pozyczki-pod-zastaw/)[Opłacalność inwestycji na kredyt](../../kalkulatory/kalkulator-inwestycji-na-kredyt/)
 
@@ -80,7 +80,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../../pozyczki-dla-firm/)
@@ -92,7 +92,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../../regulamin/)
 - [Polityka prywatności](../../polityka-prywatnosci/)

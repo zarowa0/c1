@@ -15,28 +15,6 @@
 - Uwagi: Oprócz pożyczki rozwojowej PaveNow udostępnia osobne produkty: finansowanie hipoteczne (100 tys.-4 mln zł), pomostowe na ZUS/US (5-100 tys. zł, 10-30 dni) oraz faktoring i finansowanie kontraktów (do 2 mln zł).
 - Strona: https://www.pavenow.io/pl/finansowanie/pozyczka-na-wzrost
 
-### PaveNow (pod nieruchomość)
-- Podmiot: PaveNow
-- Produkt: Pożyczka hipoteczna B2B
-- Kwota: 100 000-4 000 000 zł
-- Okres: 6-24 mies.
-- Cena / stawki: od 1,5% miesięcznie (nie jest to RRSO)
-- Zabezpieczenie: Hipoteka (LTV do 70% CORE, 75% RENT MAX, 90% PRIME)
-- Kto może wnioskować: Firmy z zabezpieczeniem na nieruchomości mieszkalnej lub komercyjnej.
-- Uwagi: Wariant z wysokim LTV wymaga spełnienia ścisłych kryteriów wyceny i stanu prawnego nieruchomości. Dolicz koszty notariusza i wpisu hipoteki.
-- Strona: https://www.pavenow.io/pl/finansowanie/pozyczka-biznes-zabezpieczona-nieruchomoscia
-
-### PaveNow (ZUS i podatki)
-- Podmiot: PaveNow
-- Produkt: Pożyczka pomostowa
-- Kwota: 5 000-100 000 zł
-- Okres: 10, 15 lub 30 dni
-- Cena / stawki: Jednorazowo: 12,5% (10 dni), 15% (15 dni), 17% (30 dni)
-- Zabezpieczenie: Celowa - spłata ZUS / US
-- Kto może wnioskować: Przedsiębiorstwa regulujące bieżące zobowiązania publicznoprawne.
-- Uwagi: Środki trafiają bezpośrednio do ZUS lub urzędu skarbowego, nie jako wolna gotówka. Ze względu na krótki termin przed wnioskiem policz pewne źródło spłaty.
-- Strona: https://www.pavenow.io/pl/finansowanie/pozyczka-pomostowa
-
 ### SMEO
 - Podmiot: SMEO S.A.
 - Produkt: Pożyczka ratalna online
@@ -102,6 +80,17 @@
 - Kto może wnioskować: JDG oraz spółki (dla sp. z o.o. finansowanie dostępne nawet od 1. dnia).
 - Uwagi: Deklarowana wypłata do 4 godzin. Dostępne dodatkowe usługi opcjonalne (np. Fresh Rata, Flexi Spłata) - sprawdź ich koszt w umowie.
 - Strona: https://visset.pl/
+
+### PaveNow (pod nieruchomość)
+- Podmiot: PaveNow
+- Produkt: Pożyczka hipoteczna B2B
+- Kwota: 100 000-4 000 000 zł
+- Okres: 6-24 mies.
+- Cena / stawki: od 1,5% miesięcznie (nie jest to RRSO)
+- Zabezpieczenie: Hipoteka (LTV do 70% CORE, 75% RENT MAX, 90% PRIME)
+- Kto może wnioskować: Firmy z zabezpieczeniem na nieruchomości mieszkalnej lub komercyjnej.
+- Uwagi: Wariant z wysokim LTV wymaga spełnienia ścisłych kryteriów wyceny i stanu prawnego nieruchomości. Dolicz koszty notariusza i wpisu hipoteki.
+- Strona: https://www.pavenow.io/pl/finansowanie/pozyczka-biznes-zabezpieczona-nieruchomoscia
 
 ### Avior Finance
 - Podmiot: Avior Finance
@@ -169,6 +158,17 @@
 - Uwagi: Spłata dopasowuje się do sprzedaży kartą - przy niższych wpływach dzienna kwota maleje. Decyzja możliwa nawet w 30 minut online.
 - Strona: https://wealthon.com/poscash
 
+### PaveNow (ZUS i podatki)
+- Podmiot: PaveNow
+- Produkt: Pożyczka pomostowa
+- Kwota: 5 000-100 000 zł
+- Okres: 10, 15 lub 30 dni
+- Cena / stawki: Jednorazowo: 12,5% (10 dni), 15% (15 dni), 17% (30 dni)
+- Zabezpieczenie: Celowa - spłata ZUS / US
+- Kto może wnioskować: Przedsiębiorstwa regulujące bieżące zobowiązania publicznoprawne.
+- Uwagi: Środki trafiają bezpośrednio do ZUS lub urzędu skarbowego, nie jako wolna gotówka. Ze względu na krótki termin przed wnioskiem policz pewne źródło spłaty.
+- Strona: https://www.pavenow.io/pl/finansowanie/pozyczka-pomostowa
+
 ## Pośrednicy i platformy (4)
 
 ### GoldKredyt
@@ -193,29 +193,29 @@
 - Uwagi: Serwis działa we współpracy z partnerami - wymagaj ujawnienia nazwy rzeczywistego pożyczkodawcy przed podpisaniem dokumentów.
 - Strona: https://pfphermes.pl/
 
-### Finoo
-- Podmiot: Finoo (kanał partnerski)
-- Produkt: Pożyczka pod zastaw dla firm
-- Kwota: 100 000-10 000 000 zł
-- Okres: do 36 mies.
-- Cena / stawki: Brak publicznej stawki (wycena indywidualna)
-- Zabezpieczenie: Hipoteka do 80% LTV według strony produktu
-- Kto może wnioskować: JDG i spółki; możliwa obsługa firm z wpisami BIG przy zabezpieczeniu.
-- Uwagi: Kanał kontaktowy kierujący do partnerów finansujących - zawsze zweryfikuj umowę i koszty u docelowego kredytodawcy.
-- Strona: https://finoo.pl/pozyczka-pod-zastaw
+### FINROI
+- Podmiot: Hill Capital sp. z o.o. (RPK047848)
+- Produkt: Pożyczka online i pod zastaw dla firm
+- Kwota: 5 000-5 000 000 zł
+- Okres: 3-60 mies.
+- Cena / stawki: Indywidualnie u wybranej instytucji finansującej
+- Zabezpieczenie: Hipoteka do 80% LTV w wariancie pod zastaw (również nieruchomość osoby trzeciej za zgodą)
+- Kto może wnioskować: JDG oraz spółki; jeden wniosek kierowany do wielu dostawców finansowania.
+- Uwagi: Dawniej Finoo. Operator Hill Capital sp. z o.o. (NIP: 5273150385, ul. Żelazna 51/53, Warszawa) działa jako pośrednik kredytowy. Przy zabezpieczeniu hipotecznym wpisy BIK/KRD nie muszą wykluczać finansowania.
+- Strona: https://finroi.pl/pl
 
 ### Aventus Biznes
-- Podmiot: Aventus Group
-- Produkt: Kanał wnioskowy dla firm
-- Kwota: Zależnie od partnera
-- Okres: Zależnie od partnera
-- Cena / stawki: Określa instytucja finansująca
-- Zabezpieczenie: Zależnie od partnera
-- Kto może wnioskować: Przedsiębiorcy składający zapytanie do instytucji partnerskich.
-- Uwagi: Aventus Biznes przekazuje wnioski do podmiotów zewnętrznych - nie jest samodzielnym kredytodawcą.
-- Strona: https://aventusgroup.pl/nasze-marki/
+- Podmiot: Aventus Biznes
+- Produkt: Krótkoterminowa pożyczka dla firm
+- Kwota: do 10 000 zł (nowi) / do 20 000 zł (powracający)
+- Okres: 15-45 dni
+- Cena / stawki: Określa umowa pożyczki w formularzu online
+- Zabezpieczenie: Ocena wniosku bez zabezpieczenia rzeczowego
+- Kto może wnioskować: Przedsiębiorcy z aktywną działalnością gospodarczą wpisaną do CEIDG.
+- Uwagi: Wnioski przyjmowane są 24/7 online, decyzja przekazywana jest SMS-em. Dostępna usługa przedłużenia terminu spłaty.
+- Strona: https://aventusbiznes.pl/
 
-## Alternatywy i podmioty do sprawdzenia (4)
+## Alternatywy i podmioty do sprawdzenia (2)
 
 ### Finbee
 - Podmiot: Finbee Polska
@@ -228,17 +228,6 @@
 - Uwagi: Uwaga: strona główna prezentuje ofertę, lecz podstrona /pozyczki/ wskazuje brak udzielania nowych pożyczek w Polsce. Przed wnioskiem potwierdź dostępność.
 - Strona: https://pl.finbee.com/
 
-### CapitalKo
-- Podmiot: CapitalKo
-- Produkt: Pożyczka B2B (status nieaktywny)
-- Kwota: Brak aktualnych danych publicznych
-- Okres: Do potwierdzenia
-- Cena / stawki: Brak danych publicznych
-- Zabezpieczenie: Do potwierdzenia
-- Kto może wnioskować: Wymaga bezpośredniej weryfikacji przed podaniem danych firmy.
-- Uwagi: Nie potwierdzono aktualnej strony ofertowej z publicznymi parametrami finansowania firmowego.
-- Strona: https://www.google.com/search?q=CapitalKo+pozyczka+dla+firm
-
 ### Wandoo Biznes
 - Podmiot: Wandoo Finance
 - Produkt: Brak osobnego produktu firmowego
@@ -249,17 +238,6 @@
 - Kto może wnioskować: Na stronie głównej prezentowane są wyłącznie pożyczki konsumenckie.
 - Uwagi: Uwzględnione wyłącznie dla porządku informacyjnego - brak potwierdzonej oferty B2B.
 - Strona: https://wandoo.pl/
-
-### Alior Bank (finansowanie firm)
-- Podmiot: Alior Bank S.A.
-- Produkt: Kredyt bankowy dla firm
-- Kwota: Zależnie od zdolności kredytowej
-- Okres: Zależnie od produktu bankowego
-- Cena / stawki: Cennik bankowy (zwykle niższy koszt niż pozabankowy)
-- Zabezpieczenie: Zależnie od kwoty i rodzaju kredytu
-- Kto może wnioskować: Firmy spełniające bankowe kryteria dochodowe i historię BIK.
-- Uwagi: Instytucja bankowa (nie pozabankowa) - umieszczona osobno jako punkt odniesienia przy porównywaniu kosztów finansowania firmowego.
-- Strona: https://www.aliorbank.pl/male-firmy.html
 
 ## Najczęstsze pytania o pożyczki pozabankowe dla firm
 
@@ -276,7 +254,7 @@ Sprawdź kolejność wpisu hipoteki w księdze wieczystej, kto pokrywa koszty no
 W finansowaniu firmowym oprocentowanie np. 10-14,5% rocznie często jest tylko częścią kosztu. Głównym obciążeniem bywa jednorazowa prowizja (potrącana z wypłaty albo doliczana do salda). Zawsze porównuj kwotę netto otrzymaną na konto z łączną kwotą do oddania.
 
 ### Kto faktycznie udziela pożyczki na platformie lub u pośrednika?
-Serwisy takie jak GoldKredyt, PFP Hermes, Finoo czy Aventus Biznes przekazują wniosek do partnerów. Przed podpisaniem umowy i przekazaniem danych finansowych wymagaj podania pełnej nazwy spółki będącej pożyczkodawcą oraz projektu umowy z harmonogramem.
+Serwisy takie jak GoldKredyt, PFP Hermes, FINROI (dawniej Finoo) czy Aventus Biznes przekazują wniosek do partnerów. Przed podpisaniem umowy i przekazaniem danych finansowych wymagaj podania pełnej nazwy spółki będącej pożyczkodawcą oraz projektu umowy z harmonogramem.
 
 ### Czym jest finansowanie obrotowe z terminala POS (np. Wealthon POSCASH)?
 Zamiast stałej miesięcznej raty spłata odbywa się jako określony procent (np. do 20%) codziennych płatności kartowych przechodzących przez terminal. Przy niższych obrotach spłata automatycznie zwalnia, ale wymaga regularnej sprzedaży bezgotówkowej.

@@ -14,7 +14,7 @@ Kalkulatory
 
 Oblicz miesięczną ratę, sumę odsetek, całkowity koszt i podgląd harmonogramu dla rat równych (annuitetowych) lub malejących.
 
-## Parametry obliczenia
+## [Parametry obliczenia](#parametry-obliczenia)
 
 Kwota pożyczki / kredytu (zł)
 
@@ -50,7 +50,7 @@ NrRataKapitałOdsetkiSaldo1888,49 zł788,49 zł100,00 zł9211,51 zł2888,49 zł7
 
 Wynik nie uwzględnia kosztów, których nie podano. Sprawdź formularz informacyjny i umowę przed podpisaniem.
 
-## Najczęstsze pytania - Kalkulator rat
+## [Najczęstsze pytania - Kalkulator rat](#faq-kalkulator)
 
 Czym różnią się raty równe od malejących i kiedy które są tańsze?
 
@@ -68,7 +68,7 @@ Jak działa kalkulator przy oprocentowaniu 0%?
 
 Gdy wpiszesz 0%, część kapitałowa równa się po prostu kwocie podzielonej przez liczbę rat, bez odsetek. Jeśli jednak występuje prowizja lub ubezpieczenie, całkowity koszt nadal będzie większy od zera.
 
-## Zobacz też inne kalkulatory z tej grupy
+## [Zobacz też inne kalkulatory z tej grupy](#inne-kalkulatory)
 
 [Zdolność kredytowa](../../kalkulatory/zdolnosc-kredytowa/)[Kalkulator pożyczki gotówkowej](../../kalkulatory/kalkulator-pozyczki-gotowkowej/)[Kalkulator chwilówek](../../kalkulatory/kalkulator-chwilowek/)
 
@@ -78,7 +78,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../../pozyczki-dla-firm/)
@@ -90,7 +90,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../../regulamin/)
 - [Polityka prywatności](../../polityka-prywatnosci/)

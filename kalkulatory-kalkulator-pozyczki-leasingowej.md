@@ -14,7 +14,7 @@ Kalkulatory
 
 Oblicz opłatę wstępną, ratę miesięczną, wykup oraz łączny wypływ gotówki brutto dla leasingu lub finansowania środka trwałego.
 
-## Parametry obliczenia
+## [Parametry obliczenia](#parametry-obliczenia)
 
 Cena przedmiotu brutto (zł)
 
@@ -52,7 +52,7 @@ Cena netto przedmiotu: 81 300,81 zł
 
 Kalkulator nie uwzględnia indywidualnych rozliczeń podatkowych (CIT/PIT/VAT), ubezpieczeń OC/AC/GAP ani opłat rejestracyjnych.
 
-## Najczęstsze pytania - Kalkulator pożyczki leasingowej / leasingu
+## [Najczęstsze pytania - Kalkulator pożyczki leasingowej / leasingu](#faq-kalkulator)
 
 Czym różni się leasing od pożyczki leasingowej?
 
@@ -70,7 +70,7 @@ Czy konsument może skorzystać z leasingu?
 
 Tak, dostępny jest leasing konsumencki, jednak zasady odstąpienia, rękojmi i opłat różnią się od typowego kredytu konsumenckiego. Przed podpisaniem przeczytaj tabelę opłat i prowizji za aneksy oraz ubezpieczenia.
 
-## Zobacz też inne kalkulatory z tej grupy
+## [Zobacz też inne kalkulatory z tej grupy](#inne-kalkulatory)
 
 [Kalkulator pożyczki prywatnej](../../kalkulatory/kalkulator-pozyczki-prywatnej/)[Kalkulator pożyczki hipotecznej](../../kalkulatory/kalkulator-pozyczki-hipotecznej/)[Kalkulator pożyczki pod zastaw / lombard](../../kalkulatory/kalkulator-pozyczki-pod-zastaw/)[Opłacalność inwestycji na kredyt](../../kalkulatory/kalkulator-inwestycji-na-kredyt/)
 
@@ -80,7 +80,7 @@ Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek
 
 Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
 
-## Sekcje serwisu
+## [Sekcje serwisu](#stopka-sekcje)
 
 - [Pożyczki pozabankowe](../../pozyczki-pozabankowe/)
 - [Pożyczki dla firm](../../pozyczki-dla-firm/)
@@ -92,7 +92,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
-## Dokumenty prawne
+## [Dokumenty prawne](#stopka-prawne)
 
 - [Regulamin](../../regulamin/)
 - [Polityka prywatności](../../polityka-prywatnosci/)
