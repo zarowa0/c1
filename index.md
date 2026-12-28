@@ -463,6 +463,7 @@ Wykluczono m.in. Creditstar (0% odsetek, ale występują prowizja i koszty całk
 
 ## Podstrony serwisu
 
+- [Pożyczki pozabankowe - katalog firm, pośredników i agregatorów](pozyczki-pozabankowe.md) ([HTML](pozyczki-pozabankowe/))
 - [Jak to działa](jak-to-dziala.md) ([HTML](jak-to-dziala/))
 - [FAQ marek - 11 firm, 110 pytań](faq-marek.md) ([HTML](faq-marek/))
 - [Regulaminy / dokumenty (25)](zrodla.md) ([HTML](zrodla/))

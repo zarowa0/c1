@@ -1,6 +1,6 @@
 # KosztPożyczek
 
-> Informacyjny serwis porównujący oferty pożyczek pozabankowych online w Polsce, w tym zestawienie 11 pierwszych pożyczek 0% wraz z kosztami, listą pośredników i pozycji wykluczonych oraz FAQ 11 firm (110 pytań).
+> Informacyjny serwis porównujący oferty pożyczek pozabankowych online w Polsce, w tym zestawienie 11 pierwszych pożyczek 0% wraz z kosztami, katalog firm pozabankowych (bezpośredni, pośrednicy i agregatory) oraz FAQ 11 firm (110 pytań).
 
 Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad finansowych. Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Linki partnerskie udostępniają: aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o..
 
@@ -8,10 +8,11 @@ Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad f
 
 - [Porównanie 11 pierwszych pożyczek 0% (Markdown)](index.md): tabela, parametry, koszty, rozbieżności regulaminów i FAQ ogólne
 - [Porównanie 11 pierwszych pożyczek 0% (HTML)](./): wersja dla użytkowników z filtrowaniem i sortowaniem
+- [Pożyczki pozabankowe - katalog firm, pośredników i agregatorów (Markdown)](pozyczki-pozabankowe.md) | [HTML](pozyczki-pozabankowe/)
 - [Jak to działa (Markdown)](jak-to-dziala.md) | [HTML](jak-to-dziala/)
 - [FAQ marek - 11 firm, 110 pytań (Markdown)](faq-marek.md) | [HTML](faq-marek/)
 - [Regulaminy / dokumenty (25) (Markdown)](zrodla.md) | [HTML](zrodla/)
-- [Pełny korpus tekstu (llms-full.txt)](llms-full.txt): wszystkie 8 podstron połączonych w jednym pliku tekstowym
+- [Pełny korpus tekstu (llms-full.txt)](llms-full.txt): wszystkie 9 podstron połączonych w jednym pliku tekstowym
 - [Regulamin serwisu (Markdown)](regulamin.md) | [HTML](regulamin/)
 - [Polityka prywatności (RODO) i dane administratora (Markdown)](polityka-prywatnosci.md) | [HTML](polityka-prywatnosci/)
 - [Polityka cookies (Markdown)](polityka-cookies.md) | [HTML](polityka-cookies/)
