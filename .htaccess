@@ -20,7 +20,11 @@ AddType "text/plain; charset=UTF-8" .txt
 
   RewriteCond %{HTTP_USER_AGENT} !Googlebot [NC]
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
-  RewriteRule ^(pozyczki-pozabankowe|jak-to-dziala|faq-marek|zrodla|regulamin|polityka-prywatnosci|polityka-cookies|kontakt)/?$ $1.md [L,T=text/markdown;charset=UTF-8]
+  RewriteRule ^(pozyczki-pozabankowe|pozyczki-dla-firm-pod-zastaw|pozyczki-dla-firm|darmowy-raport-bik|pesel-zastrzez-cofnij|kalkulatory|jak-to-dziala|faq-marek|zrodla|regulamin|polityka-prywatnosci|polityka-cookies|kontakt)/?$ $1.md [L,T=text/markdown;charset=UTF-8]
+
+  RewriteCond %{HTTP_USER_AGENT} !Googlebot [NC]
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^kalkulatory/(zdolnosc-kredytowa|kalkulator-rat|kalkulator-pozyczki-gotowkowej|kalkulator-chwilowek|kalkulator-pozyczki-prywatnej|kalkulator-pozyczki-leasingowej|kalkulator-pozyczki-hipotecznej|kalkulator-pozyczki-pod-zastaw|kalkulator-inwestycji-na-kredyt|kalkulator-odsetek|koszty-braku-splaty|koszty-sadowe|kalkulator-przedterminowej-splaty)/?$ kalkulatory-$1.md [L,T=text/markdown;charset=UTF-8]
 
   # Standardowy fallback SPA dla brakujacych sciezek
   RewriteCond %{REQUEST_FILENAME} !-f

@@ -1,6 +1,6 @@
 # KosztPożyczek
 
-> Informacyjny serwis porównujący oferty pożyczek pozabankowych online w Polsce, w tym zestawienie 12 pierwszych pożyczek 0% wraz z kosztami, katalog firm pozabankowych (bezpośredni, pośrednicy i agregatory) oraz FAQ 11 firm (110 pytań).
+> Informacyjny serwis porównujący oferty pożyczek pozabankowych online w Polsce, w tym zestawienie 12 pierwszych pożyczek 0%, katalog firm pozabankowych (bezpośredni, pośrednicy i agregatory), katalog pożyczek dla firm (33 ofert), podkategorię pożyczek dla firm pod zastaw (21 ofert), 13 kalkulatorów finansowych, poradniki BIK/PESEL oraz FAQ 11 firm (110 pytań).
 
 Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad finansowych. Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Linki partnerskie udostępniają: aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o..
 
@@ -9,14 +9,35 @@ Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad f
 - [Porównanie 12 pierwszych pożyczek 0% (Markdown)](index.md): tabela, parametry, koszty, rozbieżności regulaminów i FAQ ogólne
 - [Porównanie 12 pierwszych pożyczek 0% (HTML)](./): wersja dla użytkowników z filtrowaniem i sortowaniem
 - [Pożyczki pozabankowe - katalog firm, pośredników i agregatorów (Markdown)](pozyczki-pozabankowe.md) | [HTML](pozyczki-pozabankowe/)
+- [Pożyczki pozabankowe dla firm (B2B) - 33 ofert (Markdown)](pozyczki-dla-firm.md) | [HTML](pozyczki-dla-firm/)
+- [Pożyczki dla firm pod zastaw - 21 ofert, słowniczek i FAQ (Markdown)](pozyczki-dla-firm-pod-zastaw.md) | [HTML](pozyczki-dla-firm-pod-zastaw/)
+- [Darmowy Raport BIK (kopia danych RODO) i wzór wniosku (Markdown)](darmowy-raport-bik.md) | [HTML](darmowy-raport-bik/)
+- [PESEL - zastrzeż lub cofnij zastrzeżenie (mObywatel) (Markdown)](pesel-zastrzez-cofnij.md) | [HTML](pesel-zastrzez-cofnij/)
+- [Kalkulatory pożyczkowe i finansowe (13 narzędzi) (Markdown)](kalkulatory.md) | [HTML](kalkulatory/)
 - [Jak to działa (Markdown)](jak-to-dziala.md) | [HTML](jak-to-dziala/)
 - [FAQ marek - 11 firm, 110 pytań (Markdown)](faq-marek.md) | [HTML](faq-marek/)
 - [Regulaminy / dokumenty (25) (Markdown)](zrodla.md) | [HTML](zrodla/)
-- [Pełny korpus tekstu (llms-full.txt)](llms-full.txt): wszystkie 9 podstron połączonych w jednym pliku tekstowym
+- [Pełny korpus tekstu (llms-full.txt)](llms-full.txt): wszystkie 27 podstron połączonych w jednym pliku tekstowym
 - [Regulamin serwisu (Markdown)](regulamin.md) | [HTML](regulamin/)
 - [Polityka prywatności (RODO) i dane administratora (Markdown)](polityka-prywatnosci.md) | [HTML](polityka-prywatnosci/)
 - [Polityka cookies (Markdown)](polityka-cookies.md) | [HTML](polityka-cookies/)
 - [Kontakt (Markdown)](kontakt.md) | [HTML](kontakt/)
+
+## Kalkulatory finansowe (13 narzędzi)
+
+- [Kalkulator zdolności kredytowej (szacunek budżetu) (Markdown)](kalkulatory-zdolnosc-kredytowa.md) | [HTML](kalkulatory/zdolnosc-kredytowa/): Sprawdź orientacyjną bezpieczną ratę i maksymalną kwotę pożyczki na podstawie dochodów, kosztów życia i obecnych obciążeń.
+- [Kalkulator rat - równe i malejące z harmonogramem (Markdown)](kalkulatory-kalkulator-rat.md) | [HTML](kalkulatory/kalkulator-rat/): Oblicz miesięczną ratę, sumę odsetek, całkowity koszt i podgląd harmonogramu dla rat równych (annuitetowych) lub malejących.
+- [Kalkulator pożyczki gotówkowej z prowizją i RRSO (Markdown)](kalkulatory-kalkulator-pozyczki-gotowkowej.md) | [HTML](kalkulatory/kalkulator-pozyczki-gotowkowej/): Policz kwotę faktycznie wypłaconą na konto, wpływ prowizji kredytowanej vs potrącanej z góry, koszt całkowity i przybliżone RRSO.
+- [Kalkulator chwilówek z limitem ustawowym MPKK (Markdown)](kalkulatory-kalkulator-chwilowek.md) | [HTML](kalkulatory/kalkulator-chwilowek/): Sprawdź koszt pożyczki krótkoterminowej (np. 14, 30 lub 61 dni) oraz zweryfikuj, czy prowizja mieści się w ustawowym limicie kosztów pozaodsetkowych.
+- [Kalkulator pożyczki prywatnej (limit KC + PCC 0,5%) (Markdown)](kalkulatory-kalkulator-pozyczki-prywatnej.md) | [HTML](kalkulatory/kalkulator-pozyczki-prywatnej/): Policz odsetki, ustawowy limit kosztów pozaodsetkowych z Kodeksu cywilnego (art. 720^2 KC) oraz sprawdź orientacyjny podatek PCC.
+- [Kalkulator leasingu i pożyczki leasingowej (Markdown)](kalkulatory-kalkulator-pozyczki-leasingowej.md) | [HTML](kalkulatory/kalkulator-pozyczki-leasingowej/): Oblicz opłatę wstępną, ratę miesięczną, wykup oraz łączny wypływ gotówki brutto dla leasingu lub finansowania środka trwałego.
+- [Kalkulator pożyczki hipotecznej z LTV i kosztami zabezpieczenia (Markdown)](kalkulatory-kalkulator-pozyczki-hipotecznej.md) | [HTML](kalkulatory/kalkulator-pozyczki-hipotecznej/): Policz ratę, wskaźnik LTV, test wzrostu stóp (+2 p.p.) oraz dodatkowe koszty zabezpieczenia hipotecznego (prowizja, wycena, notariusz, PCC 19 zł).
+- [Kalkulator pożyczki pod zastaw i pożyczki lombardowej (Markdown)](kalkulatory-kalkulator-pozyczki-pod-zastaw.md) | [HTML](kalkulatory/kalkulator-pozyczki-pod-zastaw/): Oszacuj kwotę do wypłaty na podstawie wartości przedmiotu i LTV, odsetki, opłaty za przechowanie oraz ewentualną nadwyżkę ze sprzedaży.
+- [Kalkulator opłacalności inwestycji na kredyt (Cash Flow i DSCR) (Markdown)](kalkulatory-kalkulator-inwestycji-na-kredyt.md) | [HTML](kalkulatory/kalkulator-inwestycji-na-kredyt/): Oddziel rentowność projektu od kosztu długu. Sprawdź roczny przepływ gotówki po racie, DSCR, ROE oraz scenariusz wzrostu stóp (+2 p.p.).
+- [Kalkulator odsetek prostych (kapitałowe, ustawowe, maksymalne) (Markdown)](kalkulatory-kalkulator-odsetek.md) | [HTML](kalkulatory/kalkulator-odsetek/): Policz odsetki za dowolną liczbę dni według wybranej stawki rocznej lub aktualnych stawek ustawowych (7,25%, 9,25%, 14,50%, 18,50%, B2B 13,75%).
+- [Kalkulator kosztów i odsetek w przypadku braku spłaty (Markdown)](kalkulatory-koszty-braku-splaty.md) | [HTML](kalkulatory/koszty-braku-splaty/): Oszacuj narastające odsetki za opóźnienie wyłącznie od wymagalnej kwoty, porównaj stawkę ustawową (9,25%) z maksymalną (18,50%) i sprawdź kolejne etapy.
+- [Kalkulator orientacyjnych kosztów sądowych i komorniczych (Markdown)](kalkulatory-koszty-sadowe.md) | [HTML](kalkulatory/koszty-sadowe/): Oblicz opłatę od pozwu według skali art. 13 (standardową lub 1/4 dla EPU/nakazowego) oraz orientacyjną opłatę egzekucyjną komornika (10% lub 3%).
+- [Kalkulator przedterminowej spłaty kredytu konsumenckiego (Markdown)](kalkulatory-kalkulator-przedterminowej-splaty.md) | [HTML](kalkulatory/kalkulator-przedterminowej-splaty/): Oblicz proporcjonalny zwrot prowizji i innych kosztów pozaodsetkowych (art. 49 ustawy o kredycie konsumenckim) przy wcześniejszej spłacie.
 
 ## Marki objęte zestawieniem 0% (12 firm)
 

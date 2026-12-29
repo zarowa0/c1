@@ -492,6 +492,11 @@ Wykluczono m.in. Creditstar (0% odsetek, ale występują prowizja i koszty całk
 ## Podstrony serwisu
 
 - [Pożyczki pozabankowe - katalog firm, pośredników i agregatorów](pozyczki-pozabankowe.md) ([HTML](pozyczki-pozabankowe/))
+- [Pożyczki pozabankowe dla firm (B2B) - 33 ofert](pozyczki-dla-firm.md) ([HTML](pozyczki-dla-firm/))
+- [Pożyczki dla firm pod zastaw - 21 ofert i FAQ](pozyczki-dla-firm-pod-zastaw.md) ([HTML](pozyczki-dla-firm-pod-zastaw/))
+- [Kalkulatory finansowe (13 narzędzi)](kalkulatory.md) ([HTML](kalkulatory/))
+- [Darmowy Raport BIK (kopia danych RODO)](darmowy-raport-bik.md) ([HTML](darmowy-raport-bik/))
+- [PESEL - zastrzeż lub cofnij zastrzeżenie](pesel-zastrzez-cofnij.md) ([HTML](pesel-zastrzez-cofnij/))
 - [Jak to działa](jak-to-dziala.md) ([HTML](jak-to-dziala/))
 - [FAQ marek - 11 firm, 110 pytań](faq-marek.md) ([HTML](faq-marek/))
 - [Regulaminy / dokumenty (25)](zrodla.md) ([HTML](zrodla/))
