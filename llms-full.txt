@@ -494,6 +494,11 @@ Wykluczono m.in. Creditstar (0% odsetek, ale występują prowizja i koszty całk
 ## Podstrony serwisu
 
 - [Pożyczki pozabankowe - katalog firm, pośredników i agregatorów](pozyczki-pozabankowe.md) ([HTML](pozyczki-pozabankowe/))
+- [Chwilówki - 49 ofert](chwilowki.md) ([HTML](chwilowki/))
+- [Chwilówki od ręki - 29 ofert](chwilowki-od-reki.md) ([HTML](chwilowki-od-reki/))
+- [Bez zaświadczeń / na dowód - 38 ofert](pozyczki-bez-zaswiadczen.md) ([HTML](pozyczki-bez-zaswiadczen/))
+- [Pożyczki na raty - 44 ofert](pozyczki-na-raty.md) ([HTML](pozyczki-na-raty/))
+- [Pożyczki długoterminowe - 17 ofert](pozyczki-dlugoterminowe.md) ([HTML](pozyczki-dlugoterminowe/))
 - [Pożyczki pozabankowe dla firm (B2B) - 33 ofert](pozyczki-dla-firm.md) ([HTML](pozyczki-dla-firm/))
 - [Pożyczki dla firm pod zastaw - 21 ofert i FAQ](pozyczki-dla-firm-pod-zastaw.md) ([HTML](pozyczki-dla-firm-pod-zastaw/))
 - [Kalkulatory finansowe (13 narzędzi)](kalkulatory.md) ([HTML](kalkulatory/))
@@ -514,6 +519,13 @@ Wykluczono m.in. Creditstar (0% odsetek, ale występują prowizja i koszty całk
 # Pożyczki pozabankowe - katalog firm, pośredników i agregatorów
 
 > Zestawienie wyłącznie rynku pożyczek pozabankowych w Polsce z podziałem na bezpośrednich pożyczkodawców, pośredników oraz agregatory ofert.
+
+Podkategorie pożyczek pozabankowych:
+- [Chwilówki (49 ofert)](chwilowki.md) ([HTML](chwilowki/))
+- [Chwilówki od ręki (29 ofert)](chwilowki-od-reki.md) ([HTML](chwilowki-od-reki/))
+- [Bez zaświadczeń / na dowód (38 ofert)](pozyczki-bez-zaswiadczen.md) ([HTML](pozyczki-bez-zaswiadczen/))
+- [Pożyczki na raty (44 ofert)](pozyczki-na-raty.md) ([HTML](pozyczki-na-raty/))
+- [Pożyczki długoterminowe (17 ofert)](pozyczki-dlugoterminowe.md) ([HTML](pozyczki-dlugoterminowe/))
 
 ## Pożyczkodawcy bezpośredni (26)
 
@@ -555,7 +567,7 @@ Wykluczono m.in. Creditstar (0% odsetek, ale występują prowizja i koszty całk
 ### Provident naChwile
 
 - **Rola:** Pożyczkodawca bezpośredni
-- **Produkt:** Krótkoterminowa (1 rata)
+- **Produkt:** Chwilówka (1 rata)
 - **Podmiot / operator:** Provident Polska S.A. (KRS 0000009389, RIP000055)
 - **Kwota:** 500-6 000 zł
 - **Okres spłaty:** 61 dni (1 rata)
@@ -1441,6 +1453,2123 @@ NetCredit i Halvo Card to produkty kartowe obsługiwane przez tę samą spółk�
 
 ---
 
+<!-- source: chwilowki.md -->
+
+# Chwilówki online - zestawienie firm, pośredników i agregatorów (49)
+
+> Oferty krótkoterminowe spłacane zazwyczaj jednorazowo w terminie 7-65 dni oraz podmioty udostępniające zarówno chwilówki, jak i pożyczki ratalne. Przed wyborem sprawdź rolę podmiotu (pożyczkodawca czy pośrednik) oraz całkowitą kwotę do zapłaty.
+
+Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozabankowe.md) ([HTML](pozyczki-pozabankowe/)).
+
+## Pożyczkodawcy bezpośredni (17)
+
+### AlfaKredyt
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Rupi Finance Sp. z o.o. (KRS 0000768852)
+- **Kwota:** 500-5 000 zł (pierwsza) / do 8 000 zł (kolejna)
+- **Okres spłaty:** 7-30 dni
+- **Przykład kosztów:** Kalkulator: 5 000 zł / 30 dni, prowizja 540,42 zł, odsetki 59,58 zł, koszt 600,00 zł, do spłaty 5 600,00 zł, RRSO 297,03%.
+- **Uwagi:** Obecnie markę obsługuje Rupi Finance Sp. z o.o. (NIP 5272880319, al. Jana Pawła II 27, 00-867 Warszawa; tel. 22 100 66 33) - to odrębna spółka od dawnej ALFAKREDYT Sp. z o.o. (RIP000156 wykreślonej z KNF). Weryfikacja: przelew 0,01 zł lub TransactionLink.
+- **Strona:** https://www.alfakredyt.pl/
+
+### Provident naChwile
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka (1 rata)
+- **Podmiot / operator:** Provident Polska S.A. (KRS 0000009389, RIP000055)
+- **Kwota:** 500-6 000 zł
+- **Okres spłaty:** 61 dni (1 rata)
+- **Przykład kosztów:** Dla nowych klientów promocja RRSO 0% przy terminowej spłacie po 61 dniach.
+- **Uwagi:** Krótkoterminowy produkt jednoratalny Provident Polska. Wymagany może być dokument potwierdzający dochód.
+- **Strona:** https://www.provident.pl/pozyczka-krotkoterminowa
+
+### Wonga
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka i ratalna
+- **Podmiot / operator:** Wonga.pl Sp. z o.o. (KRS 0000412352)
+- **Kwota:** 100-6 000 zł (chwilówka) / do 15 000 zł (raty)
+- **Okres spłaty:** 61 dni lub 3-48 mies.
+- **Przykład kosztów:** Ratalna: 6 000 zł / 41 rat po 183 zł i ostatnia 204,83 zł, łącznie 10 407,83 zł, RRSO 73,69%. Krótkoterminowa: 1 000 zł / 61 dni, RRSO 0% dla nowych klientów.
+- **Uwagi:** Dwa odrębne produkty jednego pożyczkodawcy: pożyczka krótkoterminowa (z promocją 0% dla nowych klientów) oraz dłuższa pożyczka ratalna.
+- **Strona:** https://www.wonga.pl/
+
+### KredytOK
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Jednoratalna i ratalna
+- **Podmiot / operator:** Capital Service S.A. (KRS 0000407127, RIP000123)
+- **Kwota:** 500-2 000 zł (1 rata) / 1 000-20 000 zł (raty)
+- **Okres spłaty:** 6-36 mies. (ratalna)
+- **Przykład kosztów:** Ratalna: 5 000 zł / 24 mies., RRSO 47,17%. Dla pożyczki jednoratalnej publikowane jest odrębne RRSO 120,06%.
+- **Uwagi:** Dwa osobne produkty spółki Capital Service S.A. (wpisanej również jako Mała Instytucja Płatnicza). Należy oceniać wariant jednoratalny i ratalny oddzielnie.
+- **Strona:** https://www.kredytok.pl/
+
+### Finbo
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** PrimaStar Sp. z o.o. (KRS 0000655110)
+- **Kwota:** 500-20 000 zł (promo 0%: 7 000 zł)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Standardowy przykład: 7 000 zł / 30 dni, koszt 840,90 zł, łącznie 7 840,90 zł, RRSO 297,58%. Pierwsza pożyczka 7 000 zł dostępna z RRSO 0%.
+- **Uwagi:** Prawnym kredytodawcą w umowie jest PrimaStar Sp. z o.o., a Fincapital obsługuje wniosek jako pośrednik. Promocja 0% obejmuje wyłącznie kwotę 7 000 zł.
+- **Strona:** https://www.finbo.pl/
+
+### Oros
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Talaros Sp. z o.o. (KRS 0000909985)
+- **Kwota:** 500-7 000 zł (pierwsza) / do 20 000 zł (kolejna)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Standardowy przykład: 7 000 zł / 30 dni, koszt 840,90 zł, łącznie 7 840,90 zł, RRSO 297,58%. Pierwsza pożyczka 7 000 zł dostępna z RRSO 0%.
+- **Uwagi:** Odrębna spółka pożyczkowa (Talaros Sp. z o.o.) korzystająca z obsługi pośrednika Fincapital. Darmowość w promocji 0% działa od progu 7 000 zł.
+- **Strona:** https://www.oros.pl/
+
+### Rodzinne Pożyczki
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Rodzinne Pożyczki Sp. z o.o. (KRS 0000777494, RIP000462)
+- **Kwota:** 300-3 000 zł (0%) / do 7 000 zł (kolejna)
+- **Okres spłaty:** do 61 dni (pierwsza)
+- **Przykład kosztów:** Pierwsza pożyczka: 3 000 zł / 61 dni, koszt 0 zł, do spłaty 3 000 zł, RRSO 0%. Kolejna pożyczka na 30 dni: RRSO ok. 297%.
+- **Uwagi:** Bezpośredni pożyczkodawca z Krakowa (ul. Rynek Główny 28; tel. +48 609 913 913). Weryfikacja bezpłatnie przez Kontomatik, wiek 19-71 lat.
+- **Strona:** https://rodzinnepozyczki.pl/
+
+### Kuki
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Ducatos Sp. z o.o. (KRS 0000655385)
+- **Kwota:** 500-20 000 zł (promo 0%: 7 000 zł)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Standardowy przykład: 7 000 zł / 30 dni, koszt 840,90 zł, łącznie 7 840,90 zł, RRSO 297,58%. Pierwsza pożyczka 7 000 zł dostępna z RRSO 0%.
+- **Uwagi:** Prawnym kredytodawcą jest Ducatos Sp. z o.o. Mimo wspólnego pośrednika (Fincapital) jest to odrębny podmiot prawny od Finbo i Oros.
+- **Strona:** https://www.kuki.pl/
+
+### AvaFin (dawniej Lendon)
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** AvaFin Poland Sp. z o.o. (KRS 0000453034)
+- **Kwota:** 500-15 000 zł
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** 1 000 zł / 30 dni: koszt 120,14 zł, łącznie 1 120,14 zł, RRSO 297,63%.
+- **Uwagi:** Jedna spółka udziela finansowania pod markami AvaFin oraz Extraportfel. Limit pierwszej pożyczki bywa niższy niż maksymalny limit dla powracających klientów.
+- **Strona:** https://www.avafin.pl/
+
+### Extraportfel
+
+- **Rola:** Pożyczkodawca bezpośredni (grupa)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** AvaFin Poland Sp. z o.o. (KRS 0000453034)
+- **Kwota:** 500-15 000 zł
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Marka powiązana z tym samym kredytodawcą co AvaFin (AvaFin Poland Sp. z o.o.). W analizie rynku stanowi jedną grupę kapitałową.
+- **Strona:** https://www.extraportfel.pl/
+
+### Vivigo
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Soonly Finance Sp. z o.o. (KRS 0000418977)
+- **Kwota:** 100-5 000 zł (0%) / do 9 600 zł (kolejna)
+- **Okres spłaty:** 61 dni (promo) / 30 dni (kolejna)
+- **Przykład kosztów:** Kolejna pożyczka: 6 100 zł / 30 dni, koszt 732,41 zł, łącznie 6 832,41 zł, RRSO 297,32%. Pierwsza pożyczka do 5 000 zł / 61 dni z RRSO 0%.
+- **Uwagi:** Zweryfikowany pożyczkodawca bezpośredni. Promocja 0% dla nowych klientów obejmuje oddzielne warunki niż standardowa pożyczka 30-dniowa.
+- **Strona:** https://www.vivigo.pl/
+
+### InstaFin
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** INSTAFIN Sp. z o.o. (KRS 0001155038)
+- **Kwota:** 1 100-5 000 zł (0%) / do 9 000 zł (kolejna)
+- **Okres spłaty:** do 30 dni
+- **Przykład kosztów:** Standardowy przykład: 1 000 zł / 30 dni, koszt 120,12 zł, RRSO 297,54%. Pierwsza pożyczka 1 100-5 000 zł dostępna z RRSO 0%.
+- **Uwagi:** Wniosek składany bezpośrednio bez zewnętrznego pośrednika. Pakiet Chroń PESEL (100 zł) jest opcjonalny i nie wpływa na decyzję.
+- **Strona:** https://instafin.pl/
+
+### Feniko
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Jednoratalna i krótkie raty
+- **Podmiot / operator:** Feniko Finanse Sp. z o.o. (KRS 0000752082)
+- **Kwota:** 300-7 000 zł (promo 0%: 300-3 000 zł wg regulaminu)
+- **Okres spłaty:** do 2 mies. / 61 dni (promo)
+- **Uwagi:** W części podstron pojawia się promocja do 5 000 zł, natomiast regulamin promocji określa limit 300-3 000 zł na 61 dni. Wymagany stały udokumentowany dochód.
+- **Strona:** https://feniko.pl/
+
+### MiLoan
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Miloan Polska Sp. z o.o. (KRS 0000613477)
+- **Kwota:** do 3 000 zł (0%) / do 7 000 zł (kolejna)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Standardowy przykład: 3 000 zł / 30 dni, łącznie 3 360,30 zł, RRSO 297,46%. Pierwsza pożyczka do 3 000 zł z RRSO 0% przy terminowej spłacie.
+- **Uwagi:** Wymagany minimalny wiek 21 lat. Oferta kartowa MiLoan Card jest odrębnym produktem.
+- **Strona:** https://miloan.pl/
+
+### easyPLN
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka i ratalna
+- **Podmiot / operator:** Fintopia Technology Sp. z o.o. (KRS 0001024410)
+- **Kwota:** do 30 000 zł
+- **Okres spłaty:** 30 dni lub raty
+- **Uwagi:** Pożyczki online udzielane przez Fintopia Technology Sp. z o.o. Wcześniejsza promocja RRSO 0% została wycofana - aktualnie pożyczka jest płatna.
+- **Strona:** https://easypln.pl/
+
+### Minicredit
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Minicredit Sp. z o.o. (KRS 0000371165, RIP000616)
+- **Kwota:** 500-9 000 zł (wg kalkulatora)
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Instytucja pożyczkowa z wpisem w Rejestrze Instytucji Pożyczkowych KNF. Bieżące koszty i limity podaje formularz informacyjny.
+- **Strona:** https://minicredit.pl/
+
+### Creditu
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** FinGO Capital S.A. (KRS 0000663247, RIP000090)
+- **Kwota:** 1 000-3 000 zł (wg kalkulatora)
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Marka obsługiwana przez FinGO Capital S.A. wpisaną do Rejestru Instytucji Pożyczkowych KNF. Ostateczny koszt określa umowa po ocenie zdolności.
+- **Strona:** https://creditu.pl/
+
+## Pośrednicy i platformy wielomarkowe (17)
+
+### Pożyczka Plus
+
+- **Rola:** Pośrednik (Aventus Group)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Pośrednik: Aventus Group Sp. z o.o. (partnerzy m.in. Arena Finance, TUSUMI)
+- **Kwota:** 500-20 000 zł (promo 0%: 2 100-8 000 zł)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Dla nowych klientów 2 100-8 000 zł / 30 dni z RRSO 0%. Kolejna pożyczka: 8 000 zł / 30 dni, do spłaty 8 960,91 zł, RRSO 297,52%.
+- **Uwagi:** Platforma pośrednictwa Aventus Group. Nazwa prawnego pożyczkodawcy (np. Arena Finance Sp. z o.o., KRS 0000617270) widnieje w formularzu umowy.
+- **Strona:** https://pozyczkaplus.pl/
+
+### Smart Pożyczka
+
+- **Rola:** Pośrednik (Aventus Group)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Pośrednik: Aventus Group Sp. z o.o. (partner m.in. LTU Finance)
+- **Kwota:** 500-20 000 zł (promo 0%: 2 100-8 000 zł)
+- **Okres spłaty:** 65 dni (promo) / 30 dni (kolejna)
+- **Przykład kosztów:** Dla nowych klientów 2 100-8 000 zł / 65 dni z RRSO 0%. Kolejna pożyczka: 8 000 zł / 30 dni, koszt 960,91 zł, RRSO 297,52%.
+- **Uwagi:** Aventus Group obsługuje profil klienta i przekazuje wniosek do instytucji pożyczkowych (np. LTU Finance Sp. z o.o., KRS 0000611492, RIP000405).
+- **Strona:** https://smartpozyczka.pl/
+
+### Wandoo
+
+- **Rola:** Pośrednik (Wandoo Finance)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Wandoo Finance Sp. z o.o. (KRS 0000629774, RPK017716)
+- **Kwota:** 500-5 000 zł
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Pośrednik kredytowy reprezentujący kilka instytucji pożyczkowych. Nie liczyć Wandoo i Avinto jako dwóch niezależnych pożyczkodawców.
+- **Strona:** https://wandoo.pl/
+
+### Avinto
+
+- **Rola:** Pośrednik (Wandoo Finance)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Wandoo Finance Sp. z o.o. (KRS 0000629774, RPK017716)
+- **Kwota:** 500-5 000 zł
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Serwis działa w tym samym modelu pośrednictwa co Wandoo. Finalnego kredytodawcę wskazuje konkretny formularz informacyjny.
+- **Strona:** https://avinto.pl/
+
+### Szybka Gotówka
+
+- **Rola:** Pośrednik / marka wielopodmiotowa
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Szybka Gotówka Sp. z o.o. (współpraca: Ranto Sp. z o.o., Kasa Boom Sp. z o.o.) (KRS 0000461830)
+- **Kwota:** 500-20 000 zł (wg dopasowania)
+- **Okres spłaty:** 7-65 dni
+- **Uwagi:** W procesie udzielania pożyczek występują podmioty powiązane, m.in. Ranto Sp. z o.o. (KRS 0001027071) i Kasa Boom Sp. z o.o. (KRS 0000810432).
+- **Strona:** https://szybkagotowka.pl/
+
+### Freezl
+
+- **Rola:** Pośrednik / platforma
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Ranto Sp. z o.o. (KRS 0001027071)
+- **Kwota:** 400-15 000 zł
+- **Okres spłaty:** 7, 30 lub 65 dni
+- **Uwagi:** Platforma obsługiwana przez Ranto Sp. z o.o., współpracująca z instytucjami pożyczkowymi przy dopasowaniu oferty.
+- **Strona:** https://freezl.pl/
+
+### Ekspres Pożyczka
+
+- **Rola:** Pośrednik umocowany
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Argentum Capital Sp. z o.o. (KRS 0000337492, RIP000110)
+- **Kwota:** 500-8 000 zł (wg oferty partnera)
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Spółka działa jako pośrednik umocowany do zawierania umów w imieniu partnerów (np. DigitalFin Sp. z o.o.).
+- **Strona:** https://eksprespozyczka.pl/
+
+### MoneyPlanet
+
+- **Rola:** Pośrednik (Loando Direct)
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Loando Direct Sp. z o.o. (KRS 0000624003, RPK018024)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Serwis pośrednictwa zarządzany przez Loando Direct Sp. z o.o. (rejestr pośredników KNF).
+- **Strona:** https://moneyplanet.pl/
+
+### Kredu
+
+- **Rola:** Pośrednik (Loando Direct)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Loando Direct Sp. z o.o. (KRS 0000624003, RPK018024)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Serwis pośrednictwa w ramach Loando Direct Sp. z o.o. (RPK018024).
+- **Strona:** https://kredu.pl/
+
+### Ofin (OfinPożyczka)
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** MoneyBeat Sp. z o.o. (KRS 0000577778)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Platforma pośrednictwa kierująca wnioski do współpracujących firm pożyczkowych. Nie udziela własnych pożyczek.
+- **Strona:** https://ofin.pl/
+
+### Lendero
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Platforma pośrednictwa (powiązania operacyjne z Aventus Group)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Bezpłatny pośrednik przekazujący jeden wniosek do wybranych instytucji pożyczkowych.
+- **Strona:** https://lendero.pl/
+
+### Modna Pożyczka
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Pośrednik przekazujący wnioski do partnerów
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Warunki umowy, koszt całkowity i pożyczkodawcę określa wybrany partner po przesłaniu formularza.
+- **Strona:** https://modnapozyczka.pl/
+
+### OnlineGotowka
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Kopula Solutions Sp. z o.o. (KRS 0001079451)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Platforma pośrednictwa pożyczkowego - umowa pożyczki zawierana jest z instytucją finansową wybraną po analizie wniosku.
+- **Strona:** https://onlinegotowka.pl/
+
+### SuperKasa
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Odrębny serwis pośrednictwa (nie łączyć z SuperGrosz)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Mimo zbliżonej nazwy jest to odrębny serwis od SuperGrosz (AIQLABS Sp. z o.o.).
+- **Strona:** https://superkasa.pl/
+
+### Wygodna pożyczka
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Serwis pośrednictwa ofertowego
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Umowa i rzeczywiste koszty wynikają zawsze z oferty dobranego pożyczkodawcy.
+- **Strona:** https://wygodnapozyczka.pl/
+
+### Cashtogo (CASH2GO)
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Serwis pośrednictwa współpracujący z sieciami partnerskimi
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Platforma przekierowująca wnioski pożyczkowe do podmiotów zewnętrznych. Sprawdź regulamin i zgody marketingowe przed wysłaniem formularza.
+- **Strona:** https://cashtogo.pl/
+
+### OnlinePożyczka.pl
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Serwis pośrednictwa pożyczkowego
+- **Kwota:** do 1 000 zł (wybrane oferty partnerów)
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Jeden formularz przekazywany do wielu partnerów; ostateczne parametry określa kredytodawca.
+- **Strona:** https://onlinepozyczka.pl/
+
+## Agregatory i porównywarki (15)
+
+### Loando.pl
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Loando Direct Sp. z o.o. (KRS 0000624003, RPK018024)
+- **Kwota:** 1 000-150 000 zł (oferty partnerów)
+- **Okres spłaty:** 12-120 mies.
+- **Uwagi:** Główna porównywarka i platforma pośrednictwa grupy Loando Direct. Nie jest bezpośrednim pożyczkodawcą.
+- **Strona:** https://loando.pl/
+
+### Youmoney.pl
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Findao Sp. z o.o. (KRS 0000978068, RPK043128)
+- **Kwota:** 100-10 000 zł (zakres partnerów)
+- **Okres spłaty:** 15-60 dni
+- **Uwagi:** Porównywarka pożyczek krótkoterminowych obsługiwana przez Findao Sp. z o.o. (Warszawa).
+- **Strona:** https://youmoney.pl/
+
+### CreditYES
+
+- **Rola:** Agregator / portal ofertowy
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** DoAff SIA (Ryga, Łotwa; nr 40203426084)
+- **Kwota:** 100-10 000 zł (zakres partnerów)
+- **Okres spłaty:** 2-6 mies.
+- **Uwagi:** Zagraniczny portal agregujący wnioski i kierujący je do partnerskich instytucji pożyczkowych.
+- **Strona:** https://credityes.pl/
+
+### Crezu
+
+- **Rola:** Agregator / wyszukiwarka
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Platforma automatycznego dopasowania ofert
+- **Kwota:** 100-10 000 zł (zakres partnerów)
+- **Okres spłaty:** 15-60 dni
+- **Uwagi:** Darmowa wyszukiwarka pożyczek; nie gwarantuje własnej oferty 0% ani konkretnego pożyczkodawcy.
+- **Strona:** https://crezu.pl/
+
+### SolCredit
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Platforma porównawcza kierująca do partnerów
+- **Kwota:** 1 000-30 000 zł (zakres partnerów)
+- **Okres spłaty:** 91-120 dni
+- **Uwagi:** Porównywarka pozabankowa bez własnego RRSO - ostateczny koszt określa partner.
+- **Strona:** https://solcredit.pl/
+
+### Cashtero
+
+- **Rola:** Agregator / wyszukiwarka
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Platforma dopasowania ofert pożyczkowych
+- **Kwota:** 100-10 000 zł (zakres partnerów)
+- **Okres spłaty:** 61-90 dni
+- **Uwagi:** Serwis przekazuje zapytanie do partnerów finansowych i prezentuje dopasowane propozycje.
+- **Strona:** https://cashtero.pl/
+
+### Credy
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Traffic Control OÜ (Tallinn, Estonia; nr 11501857)
+- **Kwota:** 500-3 000 zł (zakres partnerów)
+- **Okres spłaty:** 1-31 dni
+- **Uwagi:** Międzynarodowa porównywarka pożyczek online; umowa jest zawierana wyłącznie z zewnętrznym partnerem.
+- **Strona:** https://credy.pl/
+
+### Binixo
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** INFINSA LTD (Cypr; HE 472348)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Zagraniczna porównywarka ofert pozabankowych. Przed podaniem danych sprawdź zakres zgód marketingowych.
+- **Strona:** https://binixo.pl/
+
+### Scorector
+
+- **Rola:** Portal scoringowo-ofertowy
+- **Produkt:** Scoring i oferty
+- **Podmiot / operator:** Portal analityczno-ofertowy (dobór produktów partnerów)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Koncentruje się na ocenie profilu finansowego oraz przekierowaniach do partnerskich ofert pożyczkowych.
+- **Strona:** https://scorector.pl/
+
+### FinRada
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Portal porównujący oferty pożyczkowe
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Zestawienie ofert partnerów zewnętrznych - nie posiada statusu bezpośredniej instytucji pożyczkowej.
+- **Strona:** https://finrada.pl/
+
+### Chwilowkionline24.pl
+
+- **Rola:** Portal ofertowy / agregator
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Portal informacyjno-ofertowy
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Agreguje propozycje chwilówek od firm zewnętrznych. Warunki zawsze potwierdzaj na stronie docelowego pożyczkodawcy.
+- **Strona:** https://chwilowkionline24.pl/
+
+### Finpug
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Platforma automatycznego doboru ofert
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Dopasowuje propozycje firm zewnętrznych; nie udziela własnej pożyczki.
+- **Strona:** https://finpug.pl/
+
+### Zaimoo
+
+- **Rola:** Agregator / pośrednik
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Agregator ofert pozabankowych
+- **Kwota:** do 5 000 zł (zakres partnerów)
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Przekazuje wniosek do zewnętrznych partnerów. Nie gwarantuje stałych parametrów ani oferty 0%.
+- **Strona:** https://zaimoo.pl/
+
+### Payto
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Hype Marketing Sp. z o.o. (KRS 0000803099)
+- **Kwota:** 100-80 000 zł (zakres wyszukiwarki)
+- **Okres spłaty:** 1-120 mies.
+- **Uwagi:** Porównywarka (NIP 5252800642, Plac Bankowy 2, 00-095 Warszawa). Nie udziela własnych pożyczek; hasło "od 0%" dotyczy wybranych ofert partnerów.
+- **Strona:** https://payto.pl/
+
+### HajsOnline
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Findao Sp. z o.o. (KRS 0000978068, RPK043128)
+- **Kwota:** 100-25 000 zł (zakres suwaka)
+- **Okres spłaty:** 3-36 mies. (oferty od 61 dni)
+- **Uwagi:** Porównywarka i serwis przekazujący zapytania obsługiwany przez Findao Sp. z o.o. (Aleja Jana Pawła II 27, 00-867 Warszawa). Nie podejmuje decyzji kredytowych ani nie udziela pożyczek.
+- **Strona:** https://hajsonline.pl/
+
+## FAQ: chwilówki online
+
+### Czym jest chwilówka i ile wynosi ustawowy limit jej kosztów?
+
+Chwilówka to krótkoterminowa pożyczka konsumencka spłacana zwykle jedną kwotą (np. po 30 lub 61 dniach). Podlega ustawie o kredycie konsumenckim, która ogranicza maksymalne pozaodsetkowe koszty kredytu (MPKK).
+
+#### Maksymalny limit pozaodsetkowy
+
+Dla okresu krótszego niż 30 dni limit pozaodsetkowy wynosi 5% pożyczonej kwoty. Przy okresie od 30 dni wzwyż limit to 10% kwoty plus 10% w skali roku, a łącznie nie więcej niż 45% całkowitej kwoty kredytu w całym okresie umowy. Odsetki maksymalne mają osobny ustawowy limit.
+
+#### Na co patrzeć zamiast hasła reklamowego
+
+Porównuj dwie liczby obok siebie w formularzu informacyjnym: ile pieniędzy dostaniesz na konto i ile dokładnie złotych musisz oddać w konkretnym dniu.
+
+### Dlaczego RRSO ok. 297% nie oznacza, że oddasz trzy razy więcej?
+
+RRSO przelicza całkowity koszt pożyczki na pełny rok kalendarzowy, nawet jeśli umowa trwa tylko 30 dni. Z tego powodu procent na krótkim terminie wygląda bardzo wysoko.
+
+*Przykład skali poza promocją 0%: przy 1 000 zł na 30 dni koszt ok. 120 zł daje do spłaty ok. 1 120 zł, mimo że RRSO wynosi blisko 297%. Wskaźnik RRSO służy do porównywania ofert o tej samej kwocie i dokładnie tym samym okresie spłaty.*
+
+### Kiedy pierwsza chwilówka 0% naprawdę jest darmowa?
+
+Promocja 0% działa wyłącznie jako wyjątek dla nowych klientów danego pożyczkodawcy i po spełnieniu warunków regulaminu.
+
+*Najczęstsze warunki utraty promocji: przekroczenie terminu spłaty choćby o jeden dzień, kwota poza limitem promocji (czasem obowiązuje próg minimalny albo maksymalny), kolejna pożyczka u tej samej spółki lub złożenie wniosku poza kanałem objętym promocją.*
+
+### Czy chwilówka sprawdza BIK i KRD oraz czy widać ją później w banku?
+
+Instytucje pożyczkowe mają obowiązek oceny zdolności kredytowej. Weryfikują bazy informacji gospodarczej (BIG InfoMonitor, KRD, ERIF) oraz bardzo często BIK.
+
+*Zarówno zapytania, jak i aktywne lub niedawno spłacone zobowiązania mogą być widoczne dla banku przy staraniu się np. o kredyt gotówkowy lub hipoteczny. Hasło "bez BIK" nie oznacza braku jakiejkolwiek weryfikacji ryzyka.*
+
+### Co grozi przy przedłużaniu lub braniu kolejnej chwilówki na spłatę poprzedniej?
+
+Rolowanie (przedłużanie terminu za dodatkową opłatą) lub spłata jednej chwilówki kolejną nie zmniejsza kapitału, a szybko powiększa łączny koszt zobowiązania.
+
+*Jeśli już przed terminem wiesz, że nie oddasz całości z jednej wypłaty, nie bierz kolejnej chwilówki na spłatę starej. Skontaktuj się z pożyczkodawcą w sprawie spłaty w ratach lub porozmawiaj z bezpłatnym rzecznikiem konsumentów.*
+
+### Jakie masz prawa po zawarciu umowy chwilówki?
+
+Jako konsument możesz odstąpić od umowy w ciągu 14 dni od jej zawarcia bez podawania przyczyny (oddajesz pożyczony kapitał i odsetki wyłącznie za faktyczne dni korzystania z pieniędzy) oraz spłacić pożyczkę wcześniej.
+
+*Przy wcześniejszej spłacie całkowity koszt pożyczki ulega proporcjonalnemu obniżeniu o okres, o który skrócono umowę. W razie sporu możesz bezpłatnie zwrócić się do miejskiego lub powiatowego rzecznika konsumentów albo Rzecznika Finansowego.*
+
+---
+
+<!-- source: chwilowki-od-reki.md -->
+
+# Chwilówki od ręki - szybkie pożyczki online i dopasowanie ofert (29)
+
+> Pożyczkodawcy bezpośredni i szybkie serwisy dopasowania z wnioskiem 100% online oraz elektroniczną weryfikacją tożsamości. Rzeczywisty czas wypłaty zależy od wyniku oceny zdolności, wybranej metody weryfikacji oraz dostępności przelewów natychmiastowych.
+
+Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozabankowe.md) ([HTML](pozyczki-pozabankowe/)).
+
+## Pożyczkodawcy bezpośredni (14)
+
+### AlfaKredyt
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Rupi Finance Sp. z o.o. (KRS 0000768852)
+- **Kwota:** 500-5 000 zł (pierwsza) / do 8 000 zł (kolejna)
+- **Okres spłaty:** 7-30 dni
+- **Przykład kosztów:** Kalkulator: 5 000 zł / 30 dni, prowizja 540,42 zł, odsetki 59,58 zł, koszt 600,00 zł, do spłaty 5 600,00 zł, RRSO 297,03%.
+- **Uwagi:** Obecnie markę obsługuje Rupi Finance Sp. z o.o. (NIP 5272880319, al. Jana Pawła II 27, 00-867 Warszawa; tel. 22 100 66 33) - to odrębna spółka od dawnej ALFAKREDYT Sp. z o.o. (RIP000156 wykreślonej z KNF). Weryfikacja: przelew 0,01 zł lub TransactionLink.
+- **Strona:** https://www.alfakredyt.pl/
+
+### Wonga
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka i ratalna
+- **Podmiot / operator:** Wonga.pl Sp. z o.o. (KRS 0000412352)
+- **Kwota:** 100-6 000 zł (chwilówka) / do 15 000 zł (raty)
+- **Okres spłaty:** 61 dni lub 3-48 mies.
+- **Przykład kosztów:** Ratalna: 6 000 zł / 41 rat po 183 zł i ostatnia 204,83 zł, łącznie 10 407,83 zł, RRSO 73,69%. Krótkoterminowa: 1 000 zł / 61 dni, RRSO 0% dla nowych klientów.
+- **Uwagi:** Dwa odrębne produkty jednego pożyczkodawcy: pożyczka krótkoterminowa (z promocją 0% dla nowych klientów) oraz dłuższa pożyczka ratalna.
+- **Strona:** https://www.wonga.pl/
+
+### Finbo
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** PrimaStar Sp. z o.o. (KRS 0000655110)
+- **Kwota:** 500-20 000 zł (promo 0%: 7 000 zł)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Standardowy przykład: 7 000 zł / 30 dni, koszt 840,90 zł, łącznie 7 840,90 zł, RRSO 297,58%. Pierwsza pożyczka 7 000 zł dostępna z RRSO 0%.
+- **Uwagi:** Prawnym kredytodawcą w umowie jest PrimaStar Sp. z o.o., a Fincapital obsługuje wniosek jako pośrednik. Promocja 0% obejmuje wyłącznie kwotę 7 000 zł.
+- **Strona:** https://www.finbo.pl/
+
+### Oros
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Talaros Sp. z o.o. (KRS 0000909985)
+- **Kwota:** 500-7 000 zł (pierwsza) / do 20 000 zł (kolejna)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Standardowy przykład: 7 000 zł / 30 dni, koszt 840,90 zł, łącznie 7 840,90 zł, RRSO 297,58%. Pierwsza pożyczka 7 000 zł dostępna z RRSO 0%.
+- **Uwagi:** Odrębna spółka pożyczkowa (Talaros Sp. z o.o.) korzystająca z obsługi pośrednika Fincapital. Darmowość w promocji 0% działa od progu 7 000 zł.
+- **Strona:** https://www.oros.pl/
+
+### Rodzinne Pożyczki
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Rodzinne Pożyczki Sp. z o.o. (KRS 0000777494, RIP000462)
+- **Kwota:** 300-3 000 zł (0%) / do 7 000 zł (kolejna)
+- **Okres spłaty:** do 61 dni (pierwsza)
+- **Przykład kosztów:** Pierwsza pożyczka: 3 000 zł / 61 dni, koszt 0 zł, do spłaty 3 000 zł, RRSO 0%. Kolejna pożyczka na 30 dni: RRSO ok. 297%.
+- **Uwagi:** Bezpośredni pożyczkodawca z Krakowa (ul. Rynek Główny 28; tel. +48 609 913 913). Weryfikacja bezpłatnie przez Kontomatik, wiek 19-71 lat.
+- **Strona:** https://rodzinnepozyczki.pl/
+
+### Kuki
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Ducatos Sp. z o.o. (KRS 0000655385)
+- **Kwota:** 500-20 000 zł (promo 0%: 7 000 zł)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Standardowy przykład: 7 000 zł / 30 dni, koszt 840,90 zł, łącznie 7 840,90 zł, RRSO 297,58%. Pierwsza pożyczka 7 000 zł dostępna z RRSO 0%.
+- **Uwagi:** Prawnym kredytodawcą jest Ducatos Sp. z o.o. Mimo wspólnego pośrednika (Fincapital) jest to odrębny podmiot prawny od Finbo i Oros.
+- **Strona:** https://www.kuki.pl/
+
+### AvaFin (dawniej Lendon)
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** AvaFin Poland Sp. z o.o. (KRS 0000453034)
+- **Kwota:** 500-15 000 zł
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** 1 000 zł / 30 dni: koszt 120,14 zł, łącznie 1 120,14 zł, RRSO 297,63%.
+- **Uwagi:** Jedna spółka udziela finansowania pod markami AvaFin oraz Extraportfel. Limit pierwszej pożyczki bywa niższy niż maksymalny limit dla powracających klientów.
+- **Strona:** https://www.avafin.pl/
+
+### Extraportfel
+
+- **Rola:** Pożyczkodawca bezpośredni (grupa)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** AvaFin Poland Sp. z o.o. (KRS 0000453034)
+- **Kwota:** 500-15 000 zł
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Marka powiązana z tym samym kredytodawcą co AvaFin (AvaFin Poland Sp. z o.o.). W analizie rynku stanowi jedną grupę kapitałową.
+- **Strona:** https://www.extraportfel.pl/
+
+### Vivigo
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Soonly Finance Sp. z o.o. (KRS 0000418977)
+- **Kwota:** 100-5 000 zł (0%) / do 9 600 zł (kolejna)
+- **Okres spłaty:** 61 dni (promo) / 30 dni (kolejna)
+- **Przykład kosztów:** Kolejna pożyczka: 6 100 zł / 30 dni, koszt 732,41 zł, łącznie 6 832,41 zł, RRSO 297,32%. Pierwsza pożyczka do 5 000 zł / 61 dni z RRSO 0%.
+- **Uwagi:** Zweryfikowany pożyczkodawca bezpośredni. Promocja 0% dla nowych klientów obejmuje oddzielne warunki niż standardowa pożyczka 30-dniowa.
+- **Strona:** https://www.vivigo.pl/
+
+### InstaFin
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** INSTAFIN Sp. z o.o. (KRS 0001155038)
+- **Kwota:** 1 100-5 000 zł (0%) / do 9 000 zł (kolejna)
+- **Okres spłaty:** do 30 dni
+- **Przykład kosztów:** Standardowy przykład: 1 000 zł / 30 dni, koszt 120,12 zł, RRSO 297,54%. Pierwsza pożyczka 1 100-5 000 zł dostępna z RRSO 0%.
+- **Uwagi:** Wniosek składany bezpośrednio bez zewnętrznego pośrednika. Pakiet Chroń PESEL (100 zł) jest opcjonalny i nie wpływa na decyzję.
+- **Strona:** https://instafin.pl/
+
+### MiLoan
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Miloan Polska Sp. z o.o. (KRS 0000613477)
+- **Kwota:** do 3 000 zł (0%) / do 7 000 zł (kolejna)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Standardowy przykład: 3 000 zł / 30 dni, łącznie 3 360,30 zł, RRSO 297,46%. Pierwsza pożyczka do 3 000 zł z RRSO 0% przy terminowej spłacie.
+- **Uwagi:** Wymagany minimalny wiek 21 lat. Oferta kartowa MiLoan Card jest odrębnym produktem.
+- **Strona:** https://miloan.pl/
+
+### easyPLN
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka i ratalna
+- **Podmiot / operator:** Fintopia Technology Sp. z o.o. (KRS 0001024410)
+- **Kwota:** do 30 000 zł
+- **Okres spłaty:** 30 dni lub raty
+- **Uwagi:** Pożyczki online udzielane przez Fintopia Technology Sp. z o.o. Wcześniejsza promocja RRSO 0% została wycofana - aktualnie pożyczka jest płatna.
+- **Strona:** https://easypln.pl/
+
+### Minicredit
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Minicredit Sp. z o.o. (KRS 0000371165, RIP000616)
+- **Kwota:** 500-9 000 zł (wg kalkulatora)
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Instytucja pożyczkowa z wpisem w Rejestrze Instytucji Pożyczkowych KNF. Bieżące koszty i limity podaje formularz informacyjny.
+- **Strona:** https://minicredit.pl/
+
+### Creditu
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** FinGO Capital S.A. (KRS 0000663247, RIP000090)
+- **Kwota:** 1 000-3 000 zł (wg kalkulatora)
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Marka obsługiwana przez FinGO Capital S.A. wpisaną do Rejestru Instytucji Pożyczkowych KNF. Ostateczny koszt określa umowa po ocenie zdolności.
+- **Strona:** https://creditu.pl/
+
+## Pośrednicy i platformy wielomarkowe (11)
+
+### Pożyczka Plus
+
+- **Rola:** Pośrednik (Aventus Group)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Pośrednik: Aventus Group Sp. z o.o. (partnerzy m.in. Arena Finance, TUSUMI)
+- **Kwota:** 500-20 000 zł (promo 0%: 2 100-8 000 zł)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Dla nowych klientów 2 100-8 000 zł / 30 dni z RRSO 0%. Kolejna pożyczka: 8 000 zł / 30 dni, do spłaty 8 960,91 zł, RRSO 297,52%.
+- **Uwagi:** Platforma pośrednictwa Aventus Group. Nazwa prawnego pożyczkodawcy (np. Arena Finance Sp. z o.o., KRS 0000617270) widnieje w formularzu umowy.
+- **Strona:** https://pozyczkaplus.pl/
+
+### Smart Pożyczka
+
+- **Rola:** Pośrednik (Aventus Group)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Pośrednik: Aventus Group Sp. z o.o. (partner m.in. LTU Finance)
+- **Kwota:** 500-20 000 zł (promo 0%: 2 100-8 000 zł)
+- **Okres spłaty:** 65 dni (promo) / 30 dni (kolejna)
+- **Przykład kosztów:** Dla nowych klientów 2 100-8 000 zł / 65 dni z RRSO 0%. Kolejna pożyczka: 8 000 zł / 30 dni, koszt 960,91 zł, RRSO 297,52%.
+- **Uwagi:** Aventus Group obsługuje profil klienta i przekazuje wniosek do instytucji pożyczkowych (np. LTU Finance Sp. z o.o., KRS 0000611492, RIP000405).
+- **Strona:** https://smartpozyczka.pl/
+
+### Wandoo
+
+- **Rola:** Pośrednik (Wandoo Finance)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Wandoo Finance Sp. z o.o. (KRS 0000629774, RPK017716)
+- **Kwota:** 500-5 000 zł
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Pośrednik kredytowy reprezentujący kilka instytucji pożyczkowych. Nie liczyć Wandoo i Avinto jako dwóch niezależnych pożyczkodawców.
+- **Strona:** https://wandoo.pl/
+
+### Avinto
+
+- **Rola:** Pośrednik (Wandoo Finance)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Wandoo Finance Sp. z o.o. (KRS 0000629774, RPK017716)
+- **Kwota:** 500-5 000 zł
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Serwis działa w tym samym modelu pośrednictwa co Wandoo. Finalnego kredytodawcę wskazuje konkretny formularz informacyjny.
+- **Strona:** https://avinto.pl/
+
+### Szybka Gotówka
+
+- **Rola:** Pośrednik / marka wielopodmiotowa
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Szybka Gotówka Sp. z o.o. (współpraca: Ranto Sp. z o.o., Kasa Boom Sp. z o.o.) (KRS 0000461830)
+- **Kwota:** 500-20 000 zł (wg dopasowania)
+- **Okres spłaty:** 7-65 dni
+- **Uwagi:** W procesie udzielania pożyczek występują podmioty powiązane, m.in. Ranto Sp. z o.o. (KRS 0001027071) i Kasa Boom Sp. z o.o. (KRS 0000810432).
+- **Strona:** https://szybkagotowka.pl/
+
+### Freezl
+
+- **Rola:** Pośrednik / platforma
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Ranto Sp. z o.o. (KRS 0001027071)
+- **Kwota:** 400-15 000 zł
+- **Okres spłaty:** 7, 30 lub 65 dni
+- **Uwagi:** Platforma obsługiwana przez Ranto Sp. z o.o., współpracująca z instytucjami pożyczkowymi przy dopasowaniu oferty.
+- **Strona:** https://freezl.pl/
+
+### Ekspres Pożyczka
+
+- **Rola:** Pośrednik umocowany
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Argentum Capital Sp. z o.o. (KRS 0000337492, RIP000110)
+- **Kwota:** 500-8 000 zł (wg oferty partnera)
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Spółka działa jako pośrednik umocowany do zawierania umów w imieniu partnerów (np. DigitalFin Sp. z o.o.).
+- **Strona:** https://eksprespozyczka.pl/
+
+### Lendero
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Platforma pośrednictwa (powiązania operacyjne z Aventus Group)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Bezpłatny pośrednik przekazujący jeden wniosek do wybranych instytucji pożyczkowych.
+- **Strona:** https://lendero.pl/
+
+### OnlineGotowka
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Kopula Solutions Sp. z o.o. (KRS 0001079451)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Platforma pośrednictwa pożyczkowego - umowa pożyczki zawierana jest z instytucją finansową wybraną po analizie wniosku.
+- **Strona:** https://onlinegotowka.pl/
+
+### Cashtogo (CASH2GO)
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Serwis pośrednictwa współpracujący z sieciami partnerskimi
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Platforma przekierowująca wnioski pożyczkowe do podmiotów zewnętrznych. Sprawdź regulamin i zgody marketingowe przed wysłaniem formularza.
+- **Strona:** https://cashtogo.pl/
+
+### OnlinePożyczka.pl
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Serwis pośrednictwa pożyczkowego
+- **Kwota:** do 1 000 zł (wybrane oferty partnerów)
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Jeden formularz przekazywany do wielu partnerów; ostateczne parametry określa kredytodawca.
+- **Strona:** https://onlinepozyczka.pl/
+
+## Agregatory i porównywarki (4)
+
+### Youmoney.pl
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Findao Sp. z o.o. (KRS 0000978068, RPK043128)
+- **Kwota:** 100-10 000 zł (zakres partnerów)
+- **Okres spłaty:** 15-60 dni
+- **Uwagi:** Porównywarka pożyczek krótkoterminowych obsługiwana przez Findao Sp. z o.o. (Warszawa).
+- **Strona:** https://youmoney.pl/
+
+### Crezu
+
+- **Rola:** Agregator / wyszukiwarka
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Platforma automatycznego dopasowania ofert
+- **Kwota:** 100-10 000 zł (zakres partnerów)
+- **Okres spłaty:** 15-60 dni
+- **Uwagi:** Darmowa wyszukiwarka pożyczek; nie gwarantuje własnej oferty 0% ani konkretnego pożyczkodawcy.
+- **Strona:** https://crezu.pl/
+
+### Credy
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Traffic Control OÜ (Tallinn, Estonia; nr 11501857)
+- **Kwota:** 500-3 000 zł (zakres partnerów)
+- **Okres spłaty:** 1-31 dni
+- **Uwagi:** Międzynarodowa porównywarka pożyczek online; umowa jest zawierana wyłącznie z zewnętrznym partnerem.
+- **Strona:** https://credy.pl/
+
+### Zaimoo
+
+- **Rola:** Agregator / pośrednik
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Agregator ofert pozabankowych
+- **Kwota:** do 5 000 zł (zakres partnerów)
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Przekazuje wniosek do zewnętrznych partnerów. Nie gwarantuje stałych parametrów ani oferty 0%.
+- **Strona:** https://zaimoo.pl/
+
+## FAQ: chwilówki od ręki
+
+### Czy "chwilówka od ręki" zawsze oznacza pieniądze na koncie w 15 minut?
+
+Nie. Szybka decyzja automatyczna może zapaść w kilka minut, ale czas dotarcia przelewu na rachunek zależy od kilku czynników technicznych i proceduralnych.
+
+#### Od czego zależy realny czas wypłaty
+
+Znaczenie mają: godziny pracy działu weryfikacji, czy firma korzysta z przelewów natychmiastowych (Express Elixir / BlueCash) czy zwykłych sesji Elixir, czy posiadasz konto w tym samym banku oraz czy wniosek nie wymaga ręcznej kontroli.
+
+#### Wnioski w nocy i w weekendy
+
+W nocy oraz w dni wolne wnioski można złożyć przez internet, lecz część instytucji uruchamia wypłaty dopiero w najbliższy dzień roboczy lub realizuje szybkie przelewy wyłącznie dla wybranych banków.
+
+### Która metoda weryfikacji przyspiesza decyzję?
+
+Najszybciej działają systemy bezpiecznego logowania do banku (np. Kontomatik, TransactionLink) lub szybki przelew weryfikacyjny 0,01 zł z własnego rachunku osobistego.
+
+*Wspólne konto małżeńskie lub przelew z cudzego konta zwykle powoduje odrzucenie weryfikacji albo opóźnienie sprawy. Nigdy nie wysyłaj haseł do banku ani kodów SMS przez komunikatory czy e-mail.*
+
+### Czy bezpieczna szybka chwilówka wymaga opłat przed wypłatą?
+
+Nie. Jedyną dopuszczalną wpłatą przy starcie może być groszowy przelew weryfikacyjny (zazwyczaj 0,01 zł lub 1 zł, często zwracany), służący tylko do potwierdzenia własności konta.
+
+*Żądanie kilkuset złotych "opłaty przygotowawczej", "kaucji", "ubezpieczenia z góry" albo przelewu na prywatny rachunek przed wypłatą pożyczki to poważny sygnał ostrzegawczy. Zawsze sprawdź pełną nazwę firmy w Rejestrze Instytucji Pożyczkowych KNF.*
+
+### Czy zastrzeżony numer PESEL zablokuje szybką pożyczkę?
+
+Tak. Jeśli Twój numer PESEL jest zastrzeżony (np. w aplikacji mObywatel), instytucja pożyczkowa ma ustawowy obowiązek odmówić zawarcia umowy.
+
+*Przed złożeniem wniosku trzeba cofnąć zastrzeżenie (bezterminowo lub czasowo). Pamiętaj, że po ponownym zastrzeżeniu kolejne cofnięcie działa po przerwie - szczegóły znajdziesz w naszym poradniku PESEL.*
+
+### Czy wysyłanie wniosku do wielu firm naraz zwiększa szansę na szybką wypłatę?
+
+Nie. Złożenie kilku wniosków jednego wieczoru generuje kolejne zapytania w bazach (szczególnie w BIK), co przy ocenie automatycznej bywa traktowane jako sygnał podwyższonego ryzyka i może skutkować serią odmów.
+
+*Lepiej porównać warunki, limity i opłaty z wyprzedzeniem, a następnie złożyć jeden wniosek u wybranego bezpośredniego pożyczkodawcy.*
+
+---
+
+<!-- source: pozyczki-bez-zaswiadczen.md -->
+
+# Pożyczki bez zaświadczeń / na dowód - zestawienie ofert online (38)
+
+> Instytucje oraz platformy online, które nie wymagają dostarczania papierowego zaświadczenia o zarobkach od pracodawcy i opierają proces na danych z dowodu osobistego, oświadczeniu oraz elektronicznej weryfikacji rachunku bankowego. Brak zaświadczenia nie oznacza braku oceny zdolności kredytowej.
+
+Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozabankowe.md) ([HTML](pozyczki-pozabankowe/)).
+
+## Pożyczkodawcy bezpośredni (22)
+
+### Vivi-Raty
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Soonly Finance Sp. z o.o. (KRS 0000418977)
+- **Kwota:** 1 000-9 600 zł
+- **Okres spłaty:** 3-12 mies.
+- **Przykład kosztów:** 4 300 zł / 6 rat po 844,77 zł; łącznie 5 068,59 zł, koszt 768,59 zł, RRSO 77,8%. Wariant kalkulatora: 9 600 zł / 12 mies., łącznie 11 999,98 zł, RRSO 53,10%.
+- **Uwagi:** Pożyczka ratalna Soonly Finance (ul. Żwirki i Wigury 16c, 02-092 Warszawa; dawniej marka Zaplo). Zwrotna opłata rejestracyjna 0,01 zł.
+- **Strona:** https://www.viviraty.pl/
+
+### AlfaKredyt
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Rupi Finance Sp. z o.o. (KRS 0000768852)
+- **Kwota:** 500-5 000 zł (pierwsza) / do 8 000 zł (kolejna)
+- **Okres spłaty:** 7-30 dni
+- **Przykład kosztów:** Kalkulator: 5 000 zł / 30 dni, prowizja 540,42 zł, odsetki 59,58 zł, koszt 600,00 zł, do spłaty 5 600,00 zł, RRSO 297,03%.
+- **Uwagi:** Obecnie markę obsługuje Rupi Finance Sp. z o.o. (NIP 5272880319, al. Jana Pawła II 27, 00-867 Warszawa; tel. 22 100 66 33) - to odrębna spółka od dawnej ALFAKREDYT Sp. z o.o. (RIP000156 wykreślonej z KNF). Weryfikacja: przelew 0,01 zł lub TransactionLink.
+- **Strona:** https://www.alfakredyt.pl/
+
+### Wonga
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka i ratalna
+- **Podmiot / operator:** Wonga.pl Sp. z o.o. (KRS 0000412352)
+- **Kwota:** 100-6 000 zł (chwilówka) / do 15 000 zł (raty)
+- **Okres spłaty:** 61 dni lub 3-48 mies.
+- **Przykład kosztów:** Ratalna: 6 000 zł / 41 rat po 183 zł i ostatnia 204,83 zł, łącznie 10 407,83 zł, RRSO 73,69%. Krótkoterminowa: 1 000 zł / 61 dni, RRSO 0% dla nowych klientów.
+- **Uwagi:** Dwa odrębne produkty jednego pożyczkodawcy: pożyczka krótkoterminowa (z promocją 0% dla nowych klientów) oraz dłuższa pożyczka ratalna.
+- **Strona:** https://www.wonga.pl/
+
+### Smartney
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Smartney Grupa Oney S.A. (KRS 0000204413, RIP000610)
+- **Kwota:** 3 000-150 000 zł
+- **Okres spłaty:** 12-120 mies.
+- **Przykład kosztów:** Produkt DaSię Więcej: 105 277,78 zł / 112 mies., łącznie 203 951,62 zł, koszt 98 673,84 zł, RRSO 17,11%.
+- **Uwagi:** Segment wysokich kwot i długiego okresu spłaty. Zakres kwot i okresów pochodzi z oficjalnej karty produktu, a nie z szerszych przedziałów sieci afiliacyjnych.
+- **Strona:** https://www.smartney.pl/
+
+### SuperGrosz
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** AIQLABS Sp. z o.o. (KRS 0000551150, RIP000183)
+- **Kwota:** 1 000-30 000 zł
+- **Okres spłaty:** 4-50 mies.
+- **Przykład kosztów:** 4 500 zł / 42 mies.: z upustem za terminowość RRSO 19,61% (koszt 2 283,54 zł, łącznie 6 783,54 zł); bez upustu RRSO 31,05% (koszt 4 307,31 zł, łącznie 8 807,31 zł).
+- **Uwagi:** Kredytodawcą w formularzu jest AIQLABS Sp. z o.o. Wysokość RRSO zależy od spełnienia warunków upustu za terminową spłatę. Warianty "krótki/długi wniosek" dotyczą tego samego produktu.
+- **Strona:** https://supergrosz.pl/
+
+### Aasa Polska
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Aasa Polska S.A. (KRS 0000411939, RIP000127)
+- **Kwota:** 1 000-25 000 zł
+- **Okres spłaty:** 4-36 mies.
+- **Przykład kosztów:** Wariant Pożyczka Plus: 9 700 zł / 36 mies., łącznie 15 932,41 zł, RRSO 40,77% (obejmuje pakiet usług dodatkowych 3 350 zł).
+- **Uwagi:** Sprawdź w formularzu, czy pakiet usług dodatkowych jest opcjonalny w wybranym wariancie. Marka Ratka.pl nie jest odrębnym pożyczkodawcą.
+- **Strona:** https://www.aasa.pl/
+
+### Opena
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Paytree S.A. (KRS 0000996923, RIP000522)
+- **Kwota:** 2 000-30 000 zł
+- **Okres spłaty:** 12 lub 42 mies.
+- **Uwagi:** Pożyczka ratalna online udzielana przez Paytree S.A. z siedzibą w Gdańsku (wpis w Rejestrze Instytucji Pożyczkowych KNF). Ostateczne koszty zależą od kalkulacji w formularzu.
+- **Strona:** https://opena.pl/
+
+### KredytOK
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Jednoratalna i ratalna
+- **Podmiot / operator:** Capital Service S.A. (KRS 0000407127, RIP000123)
+- **Kwota:** 500-2 000 zł (1 rata) / 1 000-20 000 zł (raty)
+- **Okres spłaty:** 6-36 mies. (ratalna)
+- **Przykład kosztów:** Ratalna: 5 000 zł / 24 mies., RRSO 47,17%. Dla pożyczki jednoratalnej publikowane jest odrębne RRSO 120,06%.
+- **Uwagi:** Dwa osobne produkty spółki Capital Service S.A. (wpisanej również jako Mała Instytucja Płatnicza). Należy oceniać wariant jednoratalny i ratalny oddzielnie.
+- **Strona:** https://www.kredytok.pl/
+
+### Finbo
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** PrimaStar Sp. z o.o. (KRS 0000655110)
+- **Kwota:** 500-20 000 zł (promo 0%: 7 000 zł)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Standardowy przykład: 7 000 zł / 30 dni, koszt 840,90 zł, łącznie 7 840,90 zł, RRSO 297,58%. Pierwsza pożyczka 7 000 zł dostępna z RRSO 0%.
+- **Uwagi:** Prawnym kredytodawcą w umowie jest PrimaStar Sp. z o.o., a Fincapital obsługuje wniosek jako pośrednik. Promocja 0% obejmuje wyłącznie kwotę 7 000 zł.
+- **Strona:** https://www.finbo.pl/
+
+### Oros
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Talaros Sp. z o.o. (KRS 0000909985)
+- **Kwota:** 500-7 000 zł (pierwsza) / do 20 000 zł (kolejna)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Standardowy przykład: 7 000 zł / 30 dni, koszt 840,90 zł, łącznie 7 840,90 zł, RRSO 297,58%. Pierwsza pożyczka 7 000 zł dostępna z RRSO 0%.
+- **Uwagi:** Odrębna spółka pożyczkowa (Talaros Sp. z o.o.) korzystająca z obsługi pośrednika Fincapital. Darmowość w promocji 0% działa od progu 7 000 zł.
+- **Strona:** https://www.oros.pl/
+
+### Rodzinne Pożyczki
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Rodzinne Pożyczki Sp. z o.o. (KRS 0000777494, RIP000462)
+- **Kwota:** 300-3 000 zł (0%) / do 7 000 zł (kolejna)
+- **Okres spłaty:** do 61 dni (pierwsza)
+- **Przykład kosztów:** Pierwsza pożyczka: 3 000 zł / 61 dni, koszt 0 zł, do spłaty 3 000 zł, RRSO 0%. Kolejna pożyczka na 30 dni: RRSO ok. 297%.
+- **Uwagi:** Bezpośredni pożyczkodawca z Krakowa (ul. Rynek Główny 28; tel. +48 609 913 913). Weryfikacja bezpłatnie przez Kontomatik, wiek 19-71 lat.
+- **Strona:** https://rodzinnepozyczki.pl/
+
+### Kuki
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Ducatos Sp. z o.o. (KRS 0000655385)
+- **Kwota:** 500-20 000 zł (promo 0%: 7 000 zł)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Standardowy przykład: 7 000 zł / 30 dni, koszt 840,90 zł, łącznie 7 840,90 zł, RRSO 297,58%. Pierwsza pożyczka 7 000 zł dostępna z RRSO 0%.
+- **Uwagi:** Prawnym kredytodawcą jest Ducatos Sp. z o.o. Mimo wspólnego pośrednika (Fincapital) jest to odrębny podmiot prawny od Finbo i Oros.
+- **Strona:** https://www.kuki.pl/
+
+### AvaFin (dawniej Lendon)
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** AvaFin Poland Sp. z o.o. (KRS 0000453034)
+- **Kwota:** 500-15 000 zł
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** 1 000 zł / 30 dni: koszt 120,14 zł, łącznie 1 120,14 zł, RRSO 297,63%.
+- **Uwagi:** Jedna spółka udziela finansowania pod markami AvaFin oraz Extraportfel. Limit pierwszej pożyczki bywa niższy niż maksymalny limit dla powracających klientów.
+- **Strona:** https://www.avafin.pl/
+
+### Extraportfel
+
+- **Rola:** Pożyczkodawca bezpośredni (grupa)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** AvaFin Poland Sp. z o.o. (KRS 0000453034)
+- **Kwota:** 500-15 000 zł
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Marka powiązana z tym samym kredytodawcą co AvaFin (AvaFin Poland Sp. z o.o.). W analizie rynku stanowi jedną grupę kapitałową.
+- **Strona:** https://www.extraportfel.pl/
+
+### Vivigo
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Soonly Finance Sp. z o.o. (KRS 0000418977)
+- **Kwota:** 100-5 000 zł (0%) / do 9 600 zł (kolejna)
+- **Okres spłaty:** 61 dni (promo) / 30 dni (kolejna)
+- **Przykład kosztów:** Kolejna pożyczka: 6 100 zł / 30 dni, koszt 732,41 zł, łącznie 6 832,41 zł, RRSO 297,32%. Pierwsza pożyczka do 5 000 zł / 61 dni z RRSO 0%.
+- **Uwagi:** Zweryfikowany pożyczkodawca bezpośredni. Promocja 0% dla nowych klientów obejmuje oddzielne warunki niż standardowa pożyczka 30-dniowa.
+- **Strona:** https://www.vivigo.pl/
+
+### InstaFin
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** INSTAFIN Sp. z o.o. (KRS 0001155038)
+- **Kwota:** 1 100-5 000 zł (0%) / do 9 000 zł (kolejna)
+- **Okres spłaty:** do 30 dni
+- **Przykład kosztów:** Standardowy przykład: 1 000 zł / 30 dni, koszt 120,12 zł, RRSO 297,54%. Pierwsza pożyczka 1 100-5 000 zł dostępna z RRSO 0%.
+- **Uwagi:** Wniosek składany bezpośrednio bez zewnętrznego pośrednika. Pakiet Chroń PESEL (100 zł) jest opcjonalny i nie wpływa na decyzję.
+- **Strona:** https://instafin.pl/
+
+### MiLoan
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Miloan Polska Sp. z o.o. (KRS 0000613477)
+- **Kwota:** do 3 000 zł (0%) / do 7 000 zł (kolejna)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Standardowy przykład: 3 000 zł / 30 dni, łącznie 3 360,30 zł, RRSO 297,46%. Pierwsza pożyczka do 3 000 zł z RRSO 0% przy terminowej spłacie.
+- **Uwagi:** Wymagany minimalny wiek 21 lat. Oferta kartowa MiLoan Card jest odrębnym produktem.
+- **Strona:** https://miloan.pl/
+
+### Net Gotówka
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Krótka pożyczka ratalna
+- **Podmiot / operator:** Net Gotówka Sp. z o.o. (KRS 0000610459, RIP000295)
+- **Kwota:** 3 000-4 000 zł
+- **Okres spłaty:** 4 mies.
+- **Przykład kosztów:** 4 000 zł / 4 mies.: koszt 721,28 zł (oprocentowanie nominalne 14,5%, prowizja 10% + 10% rocznie), łącznie 4 721,28 zł, RRSO 69,74%.
+- **Uwagi:** W harmonogramie spłaty kapitał jest zwracany w ostatniej racie, a wcześniejsze raty obejmują odsetki i prowizję - nie jest to standardowa rata równa.
+- **Strona:** https://netgotowka.pl/
+
+### easyPLN
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka i ratalna
+- **Podmiot / operator:** Fintopia Technology Sp. z o.o. (KRS 0001024410)
+- **Kwota:** do 30 000 zł
+- **Okres spłaty:** 30 dni lub raty
+- **Uwagi:** Pożyczki online udzielane przez Fintopia Technology Sp. z o.o. Wcześniejsza promocja RRSO 0% została wycofana - aktualnie pożyczka jest płatna.
+- **Strona:** https://easypln.pl/
+
+### Minicredit
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Minicredit Sp. z o.o. (KRS 0000371165, RIP000616)
+- **Kwota:** 500-9 000 zł (wg kalkulatora)
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Instytucja pożyczkowa z wpisem w Rejestrze Instytucji Pożyczkowych KNF. Bieżące koszty i limity podaje formularz informacyjny.
+- **Strona:** https://minicredit.pl/
+
+### Creditu
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** FinGO Capital S.A. (KRS 0000663247, RIP000090)
+- **Kwota:** 1 000-3 000 zł (wg kalkulatora)
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Marka obsługiwana przez FinGO Capital S.A. wpisaną do Rejestru Instytucji Pożyczkowych KNF. Ostateczny koszt określa umowa po ocenie zdolności.
+- **Strona:** https://creditu.pl/
+
+### Ekassa
+
+- **Rola:** Pożyczkodawca / platforma
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Ekassa Sp. z o.o. (KRS 0000637673)
+- **Kwota:** 1 000-30 000 zł
+- **Okres spłaty:** 12-36 mies.
+- **Uwagi:** Oferuje pożyczki ratalne online dla konsumentów i JDG. Przed zawarciem umowy należy sprawdzić nazwę kredytodawcy w konkretnym formularzu informacyjnym.
+- **Strona:** https://ekassa.pl/
+
+## Pośrednicy i platformy wielomarkowe (10)
+
+### Pożyczka Plus
+
+- **Rola:** Pośrednik (Aventus Group)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Pośrednik: Aventus Group Sp. z o.o. (partnerzy m.in. Arena Finance, TUSUMI)
+- **Kwota:** 500-20 000 zł (promo 0%: 2 100-8 000 zł)
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** Dla nowych klientów 2 100-8 000 zł / 30 dni z RRSO 0%. Kolejna pożyczka: 8 000 zł / 30 dni, do spłaty 8 960,91 zł, RRSO 297,52%.
+- **Uwagi:** Platforma pośrednictwa Aventus Group. Nazwa prawnego pożyczkodawcy (np. Arena Finance Sp. z o.o., KRS 0000617270) widnieje w formularzu umowy.
+- **Strona:** https://pozyczkaplus.pl/
+
+### Smart Pożyczka
+
+- **Rola:** Pośrednik (Aventus Group)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Pośrednik: Aventus Group Sp. z o.o. (partner m.in. LTU Finance)
+- **Kwota:** 500-20 000 zł (promo 0%: 2 100-8 000 zł)
+- **Okres spłaty:** 65 dni (promo) / 30 dni (kolejna)
+- **Przykład kosztów:** Dla nowych klientów 2 100-8 000 zł / 65 dni z RRSO 0%. Kolejna pożyczka: 8 000 zł / 30 dni, koszt 960,91 zł, RRSO 297,52%.
+- **Uwagi:** Aventus Group obsługuje profil klienta i przekazuje wniosek do instytucji pożyczkowych (np. LTU Finance Sp. z o.o., KRS 0000611492, RIP000405).
+- **Strona:** https://smartpozyczka.pl/
+
+### Wandoo
+
+- **Rola:** Pośrednik (Wandoo Finance)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Wandoo Finance Sp. z o.o. (KRS 0000629774, RPK017716)
+- **Kwota:** 500-5 000 zł
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Pośrednik kredytowy reprezentujący kilka instytucji pożyczkowych. Nie liczyć Wandoo i Avinto jako dwóch niezależnych pożyczkodawców.
+- **Strona:** https://wandoo.pl/
+
+### Avinto
+
+- **Rola:** Pośrednik (Wandoo Finance)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Wandoo Finance Sp. z o.o. (KRS 0000629774, RPK017716)
+- **Kwota:** 500-5 000 zł
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Serwis działa w tym samym modelu pośrednictwa co Wandoo. Finalnego kredytodawcę wskazuje konkretny formularz informacyjny.
+- **Strona:** https://avinto.pl/
+
+### Szybka Gotówka
+
+- **Rola:** Pośrednik / marka wielopodmiotowa
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Szybka Gotówka Sp. z o.o. (współpraca: Ranto Sp. z o.o., Kasa Boom Sp. z o.o.) (KRS 0000461830)
+- **Kwota:** 500-20 000 zł (wg dopasowania)
+- **Okres spłaty:** 7-65 dni
+- **Uwagi:** W procesie udzielania pożyczek występują podmioty powiązane, m.in. Ranto Sp. z o.o. (KRS 0001027071) i Kasa Boom Sp. z o.o. (KRS 0000810432).
+- **Strona:** https://szybkagotowka.pl/
+
+### Freezl
+
+- **Rola:** Pośrednik / platforma
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Ranto Sp. z o.o. (KRS 0001027071)
+- **Kwota:** 400-15 000 zł
+- **Okres spłaty:** 7, 30 lub 65 dni
+- **Uwagi:** Platforma obsługiwana przez Ranto Sp. z o.o., współpracująca z instytucjami pożyczkowymi przy dopasowaniu oferty.
+- **Strona:** https://freezl.pl/
+
+### Ekspres Pożyczka
+
+- **Rola:** Pośrednik umocowany
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Argentum Capital Sp. z o.o. (KRS 0000337492, RIP000110)
+- **Kwota:** 500-8 000 zł (wg oferty partnera)
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Spółka działa jako pośrednik umocowany do zawierania umów w imieniu partnerów (np. DigitalFin Sp. z o.o.).
+- **Strona:** https://eksprespozyczka.pl/
+
+### Ratka.pl
+
+- **Rola:** Pośrednik (kieruje do Aasa)
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Pośrednictwo do oferty Aasa Polska S.A.
+- **Kwota:** 1 000-25 000 zł (oferta Aasa)
+- **Okres spłaty:** 4-36 mies.
+- **Uwagi:** Serwis przekazuje wniosek do Aasa Polska S.A. - nie stanowi odrębnego pożyczkodawcy.
+- **Strona:** https://ratka.pl/
+
+### OnlineGotowka
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Kopula Solutions Sp. z o.o. (KRS 0001079451)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Platforma pośrednictwa pożyczkowego - umowa pożyczki zawierana jest z instytucją finansową wybraną po analizie wniosku.
+- **Strona:** https://onlinegotowka.pl/
+
+### OnlinePożyczka.pl
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Serwis pośrednictwa pożyczkowego
+- **Kwota:** do 1 000 zł (wybrane oferty partnerów)
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Jeden formularz przekazywany do wielu partnerów; ostateczne parametry określa kredytodawca.
+- **Strona:** https://onlinepozyczka.pl/
+
+## Agregatory i porównywarki (6)
+
+### Loando.pl
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Loando Direct Sp. z o.o. (KRS 0000624003, RPK018024)
+- **Kwota:** 1 000-150 000 zł (oferty partnerów)
+- **Okres spłaty:** 12-120 mies.
+- **Uwagi:** Główna porównywarka i platforma pośrednictwa grupy Loando Direct. Nie jest bezpośrednim pożyczkodawcą.
+- **Strona:** https://loando.pl/
+
+### Youmoney.pl
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Findao Sp. z o.o. (KRS 0000978068, RPK043128)
+- **Kwota:** 100-10 000 zł (zakres partnerów)
+- **Okres spłaty:** 15-60 dni
+- **Uwagi:** Porównywarka pożyczek krótkoterminowych obsługiwana przez Findao Sp. z o.o. (Warszawa).
+- **Strona:** https://youmoney.pl/
+
+### Crezu
+
+- **Rola:** Agregator / wyszukiwarka
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Platforma automatycznego dopasowania ofert
+- **Kwota:** 100-10 000 zł (zakres partnerów)
+- **Okres spłaty:** 15-60 dni
+- **Uwagi:** Darmowa wyszukiwarka pożyczek; nie gwarantuje własnej oferty 0% ani konkretnego pożyczkodawcy.
+- **Strona:** https://crezu.pl/
+
+### Credy
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Traffic Control OÜ (Tallinn, Estonia; nr 11501857)
+- **Kwota:** 500-3 000 zł (zakres partnerów)
+- **Okres spłaty:** 1-31 dni
+- **Uwagi:** Międzynarodowa porównywarka pożyczek online; umowa jest zawierana wyłącznie z zewnętrznym partnerem.
+- **Strona:** https://credy.pl/
+
+### Payto
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Hype Marketing Sp. z o.o. (KRS 0000803099)
+- **Kwota:** 100-80 000 zł (zakres wyszukiwarki)
+- **Okres spłaty:** 1-120 mies.
+- **Uwagi:** Porównywarka (NIP 5252800642, Plac Bankowy 2, 00-095 Warszawa). Nie udziela własnych pożyczek; hasło "od 0%" dotyczy wybranych ofert partnerów.
+- **Strona:** https://payto.pl/
+
+### HajsOnline
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Findao Sp. z o.o. (KRS 0000978068, RPK043128)
+- **Kwota:** 100-25 000 zł (zakres suwaka)
+- **Okres spłaty:** 3-36 mies. (oferty od 61 dni)
+- **Uwagi:** Porównywarka i serwis przekazujący zapytania obsługiwany przez Findao Sp. z o.o. (Aleja Jana Pawła II 27, 00-867 Warszawa). Nie podejmuje decyzji kredytowych ani nie udziela pożyczek.
+- **Strona:** https://hajsonline.pl/
+
+## FAQ: pożyczki bez zaświadczeń / na dowód
+
+### Co oznacza pożyczka bez zaświadczeń i czy wystarczy sam dowód osobisty?
+
+Oznacza to, że na etapie wniosku nie musisz przynosić papierowego zaświadczenia o zarobkach podpisanego przez pracodawcę. Sam dowód osobisty służy do potwierdzenia tożsamości, ale nie zastępuje oceny finansowej.
+
+*Zazwyczaj potrzebujesz również aktywnego konta bankowego na własne nazwisko, numeru telefonu, adresu e-mail oraz podania realnego źródła i wysokości dochodu w oświadczeniu.*
+
+### Czy bez zaświadczenia od pracodawcy firma nadal sprawdza zdolność i BIK/KRD?
+
+Tak. Polskie przepisy wymagają od instytucji pożyczkowych zbadania zdolności kredytowej przed udzieleniem pożyczki konsumenckiej.
+
+*W praktyce firmy sprawdzają rejestry (BIK, KRD, BIG InfoMonitor, ERIF) oraz zestawiają deklarowane dochody z istniejącymi zobowiązaniami i wydatkami. Brak papierowego dokumentu nie gwarantuje pozytywnej decyzji.*
+
+### Jakie źródła dochodu są zwykle akceptowane bez etatu?
+
+Wiele firm pozabankowych dopuszcza nie tylko umowę o pracę, lecz także inne regularne i wiarygodne wpływy.
+
+*Najczęściej akceptowane źródła to: umowa zlecenie lub o dzieło, emerytura, renta, jednoosobowa działalność gospodarcza (JDG), a w części firm również stypendium, alimenty lub dochody z najmu. Zakres zawsze zależy od polityki konkretnego pożyczkodawcy.*
+
+### Jak weryfikowany jest dochód, skoro nie wysyłam zaświadczenia z pracy?
+
+Najczęściej wykorzystywane są dwie drogi elektroniczne, które nie wymagają kontaktu z działem kadr pracodawcy.
+
+#### Oświadczenie i weryfikacja konta bankowego
+
+Systemy typu Kontomatik lub TransactionLink pozwalają po Twojej zgodzie jednorazowo odczytać historię regularnych wpływów i wydatków z konta (bez przekazywania hasła pożyczkodawcy).
+
+#### Wyciąg PDF jako opcja zastępcza
+
+Część firm w razie niejasności lub wyższej kwoty poprosi o pobrany z banku wyciąg za ostatnie 3 miesiące. Zwykle nikt nie dzwoni do pracodawcy w celu weryfikacji pożyczki online.
+
+### Czy można wziąć pożyczkę na dowód, mając zastrzeżony PESEL?
+
+Nie. Przy aktywnym zastrzeżeniu PESEL firma pożyczkowa nie może legalnie zawrzeć umowy pożyczki.
+
+*Cofnięcie zastrzeżenia odbywa się w kilka sekund w aplikacji mObywatel lub na gov.pl. Po zawarciu lub odrzuceniu wniosku warto ponownie zastrzec PESEL, aby chronić się przed wyłudzeniem.*
+
+### Jak sprawdzić legalność firmy i jakie prawa chronią Cię po podpisaniu umowy?
+
+Przed przesłaniem danych z dowodu sprawdź pełną nazwę prawną spółki (nie tylko logo) w publicznym Rejestrze Instytucji Pożyczkowych KNF i upewnij się, że strona jest szyfrowana (https).
+
+*Przy każdej pożyczce konsumenckiej przysługuje Ci 14 dni na odstąpienie od umowy bez podania przyczyny oraz prawo do wcześniejszej spłaty z proporcjonalnym zwrotem części prowizji i innych kosztów.*
+
+---
+
+<!-- source: pozyczki-na-raty.md -->
+
+# Pożyczki na raty online - porównanie ofert pozabankowych (44)
+
+> Oferty pozabankowe rozkładane na comiesięczne raty (oraz podmioty oferujące zarówno chwilówki, jak i pożyczki ratalne). Zwróć uwagę na strukturę harmonogramu - przy niektórych produktach kapitał spłacany jest dopiero w ostatniej racie.
+
+Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozabankowe.md) ([HTML](pozyczki-pozabankowe/)).
+
+## Pożyczkodawcy bezpośredni (13)
+
+### Vivi-Raty
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Soonly Finance Sp. z o.o. (KRS 0000418977)
+- **Kwota:** 1 000-9 600 zł
+- **Okres spłaty:** 3-12 mies.
+- **Przykład kosztów:** 4 300 zł / 6 rat po 844,77 zł; łącznie 5 068,59 zł, koszt 768,59 zł, RRSO 77,8%. Wariant kalkulatora: 9 600 zł / 12 mies., łącznie 11 999,98 zł, RRSO 53,10%.
+- **Uwagi:** Pożyczka ratalna Soonly Finance (ul. Żwirki i Wigury 16c, 02-092 Warszawa; dawniej marka Zaplo). Zwrotna opłata rejestracyjna 0,01 zł.
+- **Strona:** https://www.viviraty.pl/
+
+### Provident Polska (naCoDzień)
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Provident Polska S.A. (KRS 0000009389, RIP000055)
+- **Kwota:** 1 000-30 000 zł
+- **Okres spłaty:** 12, 18, 24, 36, 44 lub 48 mies.
+- **Przykład kosztów:** 9 300 zł / 24 mies.: 23 raty po 499,79 zł i ostatnia 499,69 zł; łącznie 11 994,86 zł, koszt 2 694,86 zł, RRSO 29%.
+- **Uwagi:** Klasyczna pożyczka ratalna online i z opcją doradcy. Ostateczne warunki zależą od oceny zdolności kredytowej i wybranego kanału.
+- **Strona:** https://www.provident.pl/
+
+### Wonga
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka i ratalna
+- **Podmiot / operator:** Wonga.pl Sp. z o.o. (KRS 0000412352)
+- **Kwota:** 100-6 000 zł (chwilówka) / do 15 000 zł (raty)
+- **Okres spłaty:** 61 dni lub 3-48 mies.
+- **Przykład kosztów:** Ratalna: 6 000 zł / 41 rat po 183 zł i ostatnia 204,83 zł, łącznie 10 407,83 zł, RRSO 73,69%. Krótkoterminowa: 1 000 zł / 61 dni, RRSO 0% dla nowych klientów.
+- **Uwagi:** Dwa odrębne produkty jednego pożyczkodawcy: pożyczka krótkoterminowa (z promocją 0% dla nowych klientów) oraz dłuższa pożyczka ratalna.
+- **Strona:** https://www.wonga.pl/
+
+### Smartney
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Smartney Grupa Oney S.A. (KRS 0000204413, RIP000610)
+- **Kwota:** 3 000-150 000 zł
+- **Okres spłaty:** 12-120 mies.
+- **Przykład kosztów:** Produkt DaSię Więcej: 105 277,78 zł / 112 mies., łącznie 203 951,62 zł, koszt 98 673,84 zł, RRSO 17,11%.
+- **Uwagi:** Segment wysokich kwot i długiego okresu spłaty. Zakres kwot i okresów pochodzi z oficjalnej karty produktu, a nie z szerszych przedziałów sieci afiliacyjnych.
+- **Strona:** https://www.smartney.pl/
+
+### SuperGrosz
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** AIQLABS Sp. z o.o. (KRS 0000551150, RIP000183)
+- **Kwota:** 1 000-30 000 zł
+- **Okres spłaty:** 4-50 mies.
+- **Przykład kosztów:** 4 500 zł / 42 mies.: z upustem za terminowość RRSO 19,61% (koszt 2 283,54 zł, łącznie 6 783,54 zł); bez upustu RRSO 31,05% (koszt 4 307,31 zł, łącznie 8 807,31 zł).
+- **Uwagi:** Kredytodawcą w formularzu jest AIQLABS Sp. z o.o. Wysokość RRSO zależy od spełnienia warunków upustu za terminową spłatę. Warianty "krótki/długi wniosek" dotyczą tego samego produktu.
+- **Strona:** https://supergrosz.pl/
+
+### Aasa Polska
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Aasa Polska S.A. (KRS 0000411939, RIP000127)
+- **Kwota:** 1 000-25 000 zł
+- **Okres spłaty:** 4-36 mies.
+- **Przykład kosztów:** Wariant Pożyczka Plus: 9 700 zł / 36 mies., łącznie 15 932,41 zł, RRSO 40,77% (obejmuje pakiet usług dodatkowych 3 350 zł).
+- **Uwagi:** Sprawdź w formularzu, czy pakiet usług dodatkowych jest opcjonalny w wybranym wariancie. Marka Ratka.pl nie jest odrębnym pożyczkodawcą.
+- **Strona:** https://www.aasa.pl/
+
+### Opena
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Paytree S.A. (KRS 0000996923, RIP000522)
+- **Kwota:** 2 000-30 000 zł
+- **Okres spłaty:** 12 lub 42 mies.
+- **Uwagi:** Pożyczka ratalna online udzielana przez Paytree S.A. z siedzibą w Gdańsku (wpis w Rejestrze Instytucji Pożyczkowych KNF). Ostateczne koszty zależą od kalkulacji w formularzu.
+- **Strona:** https://opena.pl/
+
+### KredytOK
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Jednoratalna i ratalna
+- **Podmiot / operator:** Capital Service S.A. (KRS 0000407127, RIP000123)
+- **Kwota:** 500-2 000 zł (1 rata) / 1 000-20 000 zł (raty)
+- **Okres spłaty:** 6-36 mies. (ratalna)
+- **Przykład kosztów:** Ratalna: 5 000 zł / 24 mies., RRSO 47,17%. Dla pożyczki jednoratalnej publikowane jest odrębne RRSO 120,06%.
+- **Uwagi:** Dwa osobne produkty spółki Capital Service S.A. (wpisanej również jako Mała Instytucja Płatnicza). Należy oceniać wariant jednoratalny i ratalny oddzielnie.
+- **Strona:** https://www.kredytok.pl/
+
+### Feniko
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Jednoratalna i krótkie raty
+- **Podmiot / operator:** Feniko Finanse Sp. z o.o. (KRS 0000752082)
+- **Kwota:** 300-7 000 zł (promo 0%: 300-3 000 zł wg regulaminu)
+- **Okres spłaty:** do 2 mies. / 61 dni (promo)
+- **Uwagi:** W części podstron pojawia się promocja do 5 000 zł, natomiast regulamin promocji określa limit 300-3 000 zł na 61 dni. Wymagany stały udokumentowany dochód.
+- **Strona:** https://feniko.pl/
+
+### Net Gotówka
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Krótka pożyczka ratalna
+- **Podmiot / operator:** Net Gotówka Sp. z o.o. (KRS 0000610459, RIP000295)
+- **Kwota:** 3 000-4 000 zł
+- **Okres spłaty:** 4 mies.
+- **Przykład kosztów:** 4 000 zł / 4 mies.: koszt 721,28 zł (oprocentowanie nominalne 14,5%, prowizja 10% + 10% rocznie), łącznie 4 721,28 zł, RRSO 69,74%.
+- **Uwagi:** W harmonogramie spłaty kapitał jest zwracany w ostatniej racie, a wcześniejsze raty obejmują odsetki i prowizję - nie jest to standardowa rata równa.
+- **Strona:** https://netgotowka.pl/
+
+### ProfiMo
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Prometeusz Finanse Sp. z o.o. (KRS 0000229344)
+- **Kwota:** Przykład: 2 600 zł (zakres wg formularza)
+- **Okres spłaty:** Przykład: 18 mies.
+- **Przykład kosztów:** 2 600 zł / 18 mies.: prowizja 650 zł, odsetki 308,60 zł, łącznie 3 558,60 zł, RRSO 51,73%.
+- **Uwagi:** Pożyczkodawca z siedzibą w Kielcach. Pełny bieżący zakres kwot i okresów określa formularz informacyjny w kalkulatorze.
+- **Strona:** https://profimo.pl/
+
+### easyPLN
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka i ratalna
+- **Podmiot / operator:** Fintopia Technology Sp. z o.o. (KRS 0001024410)
+- **Kwota:** do 30 000 zł
+- **Okres spłaty:** 30 dni lub raty
+- **Uwagi:** Pożyczki online udzielane przez Fintopia Technology Sp. z o.o. Wcześniejsza promocja RRSO 0% została wycofana - aktualnie pożyczka jest płatna.
+- **Strona:** https://easypln.pl/
+
+### Ekassa
+
+- **Rola:** Pożyczkodawca / platforma
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Ekassa Sp. z o.o. (KRS 0000637673)
+- **Kwota:** 1 000-30 000 zł
+- **Okres spłaty:** 12-36 mies.
+- **Uwagi:** Oferuje pożyczki ratalne online dla konsumentów i JDG. Przed zawarciem umowy należy sprawdzić nazwę kredytodawcy w konkretnym formularzu informacyjnym.
+- **Strona:** https://ekassa.pl/
+
+## Pośrednicy i platformy wielomarkowe (21)
+
+### PoCash
+
+- **Rola:** Pośrednik
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Argentum Capital Sp. z o.o. (KRS 0000337492, RIP000110)
+- **Kwota:** 1 000-8 000 zł (wg oferty partnera)
+- **Okres spłaty:** 2-4 mies.
+- **Uwagi:** Serwis pośrednictwa należący do Argentum Capital Sp. z o.o. Parametry zależą od przypisanego kredytodawcy.
+- **Strona:** https://pocash.pl/
+
+### Ratka.pl
+
+- **Rola:** Pośrednik (kieruje do Aasa)
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Pośrednictwo do oferty Aasa Polska S.A.
+- **Kwota:** 1 000-25 000 zł (oferta Aasa)
+- **Okres spłaty:** 4-36 mies.
+- **Uwagi:** Serwis przekazuje wniosek do Aasa Polska S.A. - nie stanowi odrębnego pożyczkodawcy.
+- **Strona:** https://ratka.pl/
+
+### PożyczkaOK
+
+- **Rola:** Pośrednik (Loando Direct)
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Loando Direct Sp. z o.o. (KRS 0000624003, RPK018024)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Raty (zależnie od partnera)
+- **Uwagi:** Kanał pośrednictwa grupy Loando Direct. Parametry i umowa zawsze pochodzą od dobranego pożyczkodawcy.
+- **Strona:** https://pozyczkaok.pl/
+
+### Askredyt
+
+- **Rola:** Pośrednik (Loando Direct)
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Loando Direct Sp. z o.o. (KRS 0000624003, RPK018024)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Raty (zależnie od partnera)
+- **Uwagi:** Serwis pozyskujący wnioski i kierujący je do zewnętrznych instytucji finansowych. Nie udziela własnych pożyczek.
+- **Strona:** https://askredyt.pl/
+
+### Cashmey
+
+- **Rola:** Pośrednik (Loando Direct)
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Loando Direct Sp. z o.o. (KRS 0000624003, RPK018024)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Raty (zależnie od partnera)
+- **Uwagi:** Kanał pośrednictwa powiązany z Loando Direct Sp. z o.o. Warunki określa docelowa instytucja finansowa.
+- **Strona:** https://cashmey.pl/
+
+### DuoCash
+
+- **Rola:** Pośrednik (Loando Direct)
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Loando Direct Sp. z o.o. (KRS 0000624003, RPK018024)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Raty (zależnie od partnera)
+- **Uwagi:** Marka pośrednictwa w grupie Loando Direct. Nie stanowi odrębnej instytucji pożyczkowej.
+- **Strona:** https://duocash.pl/
+
+### MoneyPlanet
+
+- **Rola:** Pośrednik (Loando Direct)
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Loando Direct Sp. z o.o. (KRS 0000624003, RPK018024)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Serwis pośrednictwa zarządzany przez Loando Direct Sp. z o.o. (rejestr pośredników KNF).
+- **Strona:** https://moneyplanet.pl/
+
+### PanKredyt
+
+- **Rola:** Pośrednik (Loando Direct)
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Loando Direct Sp. z o.o. (KRS 0000624003, RPK018024)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Raty (zależnie od partnera)
+- **Uwagi:** Pośrednik przekazujący wniosek do partnerów finansowych współpracujących z Loando Direct.
+- **Strona:** https://pankredyt.pl/
+
+### Ofin (OfinPożyczka)
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** MoneyBeat Sp. z o.o. (KRS 0000577778)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Platforma pośrednictwa kierująca wnioski do współpracujących firm pożyczkowych. Nie udziela własnych pożyczek.
+- **Strona:** https://ofin.pl/
+
+### Modna Pożyczka
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Pośrednik przekazujący wnioski do partnerów
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Warunki umowy, koszt całkowity i pożyczkodawcę określa wybrany partner po przesłaniu formularza.
+- **Strona:** https://modnapozyczka.pl/
+
+### Moniak
+
+- **Rola:** Pośrednik
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** LVS Brokers Sp. z o.o. (KRS 0000759418, RPK028139)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Raty (zależnie od partnera)
+- **Uwagi:** Pośrednik wpisany do rejestru pośredników kredytowych KNF. Finalne warunki ustala pożyczkodawca.
+- **Strona:** https://moniak.pl/
+
+### Akcepto
+
+- **Rola:** Pośrednik
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Finperial Sp. z o.o. (KRS 0001141345)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Raty (zależnie od partnera)
+- **Uwagi:** Serwis pośrednictwa finansowego - umowa pożyczki zawierana jest bezpośrednio z dopasowaną instytucją.
+- **Strona:** https://akcepto.pl/
+
+### RataPro
+
+- **Rola:** Pośrednik
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Serwis pośrednictwa (współpraca z partnerami finansowymi)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Raty (zależnie od partnera)
+- **Uwagi:** Nie należy przypisywać serwisowi własnego przykładu reprezentatywnego - koszt określa wybrany kredytodawca.
+- **Strona:** https://ratapro.pl/
+
+### Ratina
+
+- **Rola:** Pośrednik
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Ratina Sp. z o.o. (KRS 0001260003)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Raty (zależnie od partnera)
+- **Uwagi:** Pośrednik finansowy przekazujący wnioski do instytucji pożyczkowych i bankowych.
+- **Strona:** https://ratina.pl/
+
+### Poozyczka
+
+- **Rola:** Pośrednik
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Finelf Performance Sp. z o.o. (KRS 0000762240, RPK027982)
+- **Kwota:** 100-100 000 zł (zakres partnerów)
+- **Okres spłaty:** 1-120 mies. (zależnie od partnera)
+- **Uwagi:** Pośrednik kredytowy wpisany do rejestru KNF. Prezentowane kwoty obejmują szeroką sieć partnerów.
+- **Strona:** https://poozyczka.pl/
+
+### Funeda
+
+- **Rola:** Pośrednik
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Serwis doboru ofert pożyczek ratalnych
+- **Kwota:** 100-100 000 zł (zakres partnerów)
+- **Okres spłaty:** do 120 rat (zależnie od partnera)
+- **Uwagi:** Platforma przekierowująca wniosek do zewnętrznych pożyczkodawców. Nazwa kredytodawcy pojawia się w konkretnej ofercie.
+- **Strona:** https://funeda.pl/
+
+### Mutum
+
+- **Rola:** Pośrednik
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Serwis pośrednictwa pożyczkowego
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Raty (zależnie od partnera)
+- **Uwagi:** Przed podpisaniem umowy należy sprawdzić nazwę prawnego kredytodawcy i formularz informacyjny.
+- **Strona:** https://mutum.pl/
+
+### ŁatwaPożyczka
+
+- **Rola:** Pośrednik
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Serwis pośrednictwa pożyczkowego
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Raty (zależnie od partnera)
+- **Uwagi:** Portal zbierający wnioski i kierujący je do współpracujących firm pożyczkowych.
+- **Strona:** https://latwapozyczka.pl/
+
+### Ratado
+
+- **Rola:** Pośrednik
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Serwis pośrednictwa pożyczkowego
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Raty (zależnie od partnera)
+- **Uwagi:** Platforma pośrednictwa - nie udziela własnych pożyczek gotówkowych.
+- **Strona:** https://ratado.pl/
+
+### SuperKasa
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Odrębny serwis pośrednictwa (nie łączyć z SuperGrosz)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Mimo zbliżonej nazwy jest to odrębny serwis od SuperGrosz (AIQLABS Sp. z o.o.).
+- **Strona:** https://superkasa.pl/
+
+### Wygodna pożyczka
+
+- **Rola:** Pośrednik
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Serwis pośrednictwa ofertowego
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Umowa i rzeczywiste koszty wynikają zawsze z oferty dobranego pożyczkodawcy.
+- **Strona:** https://wygodnapozyczka.pl/
+
+## Agregatory i porównywarki (10)
+
+### Loando.pl
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Loando Direct Sp. z o.o. (KRS 0000624003, RPK018024)
+- **Kwota:** 1 000-150 000 zł (oferty partnerów)
+- **Okres spłaty:** 12-120 mies.
+- **Uwagi:** Główna porównywarka i platforma pośrednictwa grupy Loando Direct. Nie jest bezpośrednim pożyczkodawcą.
+- **Strona:** https://loando.pl/
+
+### Tarata.pl
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Findao Sp. z o.o. (KRS 0000978068, RPK043128)
+- **Kwota:** 100-60 000 zł (zakres partnerów)
+- **Okres spłaty:** 3-36 mies.
+- **Uwagi:** Serwis porównujący i pośredniczący wpisany do rejestru pośredników kredytowych KNF.
+- **Strona:** https://tarata.pl/
+
+### CreditYES
+
+- **Rola:** Agregator / portal ofertowy
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** DoAff SIA (Ryga, Łotwa; nr 40203426084)
+- **Kwota:** 100-10 000 zł (zakres partnerów)
+- **Okres spłaty:** 2-6 mies.
+- **Uwagi:** Zagraniczny portal agregujący wnioski i kierujący je do partnerskich instytucji pożyczkowych.
+- **Strona:** https://credityes.pl/
+
+### SmartCredit.pl
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Platforma porównująca oferty pożyczkowe i kredytowe
+- **Kwota:** 500-150 000 zł (zakres partnerów)
+- **Okres spłaty:** 12-120 mies.
+- **Uwagi:** Porównywarka ofert finansowych - nie udziela własnych pożyczek pozabankowych.
+- **Strona:** https://smartcredit.pl/
+
+### SolCredit
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Platforma porównawcza kierująca do partnerów
+- **Kwota:** 1 000-30 000 zł (zakres partnerów)
+- **Okres spłaty:** 91-120 dni
+- **Uwagi:** Porównywarka pozabankowa bez własnego RRSO - ostateczny koszt określa partner.
+- **Strona:** https://solcredit.pl/
+
+### Scorector
+
+- **Rola:** Portal scoringowo-ofertowy
+- **Produkt:** Scoring i oferty
+- **Podmiot / operator:** Portal analityczno-ofertowy (dobór produktów partnerów)
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Koncentruje się na ocenie profilu finansowego oraz przekierowaniach do partnerskich ofert pożyczkowych.
+- **Strona:** https://scorector.pl/
+
+### FinRada
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Portal porównujący oferty pożyczkowe
+- **Kwota:** Wg oferty partnera
+- **Okres spłaty:** Zależnie od partnera
+- **Uwagi:** Zestawienie ofert partnerów zewnętrznych - nie posiada statusu bezpośredniej instytucji pożyczkowej.
+- **Strona:** https://finrada.pl/
+
+### Payto
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Hype Marketing Sp. z o.o. (KRS 0000803099)
+- **Kwota:** 100-80 000 zł (zakres wyszukiwarki)
+- **Okres spłaty:** 1-120 mies.
+- **Uwagi:** Porównywarka (NIP 5252800642, Plac Bankowy 2, 00-095 Warszawa). Nie udziela własnych pożyczek; hasło "od 0%" dotyczy wybranych ofert partnerów.
+- **Strona:** https://payto.pl/
+
+### HajsOnline
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Findao Sp. z o.o. (KRS 0000978068, RPK043128)
+- **Kwota:** 100-25 000 zł (zakres suwaka)
+- **Okres spłaty:** 3-36 mies. (oferty od 61 dni)
+- **Uwagi:** Porównywarka i serwis przekazujący zapytania obsługiwany przez Findao Sp. z o.o. (Aleja Jana Pawła II 27, 00-867 Warszawa). Nie podejmuje decyzji kredytowych ani nie udziela pożyczek.
+- **Strona:** https://hajsonline.pl/
+
+### Miniratka
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** MarkOnline Sp. z o.o. (KRS 0000632902)
+- **Kwota:** 500-150 000 zł (zakres suwaka)
+- **Okres spłaty:** 2-48 mies. (stopka: 61 dni - 36 mies.)
+- **Uwagi:** Porównywarka ofert pożyczkowych (NIP 5252673149, ul. Prosta 70, 00-838 Warszawa; tel. +48 732 108 777). Nie udziela pożyczek i nie zawiera umów w imieniu kredytodawców.
+- **Strona:** https://miniratka.pl/
+
+## FAQ: pożyczki na raty
+
+### Czym pożyczka na raty różni się od chwilówki i kiedy lepiej ją wybrać?
+
+W chwilówce oddajesz cały dług jednorazowo (np. po 30 dniach), a w pożyczce ratalnej dzielisz spłatę na kilka lub kilkadziesiąt mniejszych rat miesięcznych.
+
+*Jeśli wiesz, że wydatek przekracza kwotę, którą bezpiecznie odłożysz z jednej wypłaty, nie bierz chwilówki "na przeczekanie". Pożyczka ratalna z realnie dopasowaną ratą jest znacznie bezpieczniejsza dla domowego budżetu.*
+
+### Dlaczego niższa miesięczna rata nie zawsze oznacza tańszą pożyczkę?
+
+Ratę można sztucznie obniżyć, wydłużając okres spłaty. W zamian płacisz jednak odsetki i inne opłaty zależne od czasu znacznie dłużej, więc całkowita kwota do zapłaty rośnie.
+
+*Dwie oferty porównuj wyłącznie dla tej samej kwoty i tego samego okresu (np. 10 000 zł na 24 miesiące), zestawiając całkowitą kwotę do spłaty, RRSO oraz czy ostatnia rata nie jest ratą balonową.*
+
+### Czy ubezpieczenie lub pakiet usług dodatkowych w pożyczce ratalnej są obowiązkowe?
+
+Nie zawsze. W części ofert pakiety medyczne, ubezpieczenie lub płatne usługi dodatkowe są opcjonalne, ale mogą być domyślnie zaznaczone w kalkulatorze.
+
+*Przed podpisaniem umowy sprawdź formularz informacyjny w dwóch wariantach: z pakietem dodatkowym i bez niego. Zwróć też uwagę na upusty za terminową spłatę - czasem niższe RRSO działa tylko przy braku najmniejszego opóźnienia.*
+
+### Czy mogę spłacić pożyczkę ratalną wcześniej i odzyskać część prowizji?
+
+Tak. Ustawa o kredycie konsumenckim daje prawo do wcześniejszej całkowitej lub częściowej spłaty w dowolnym momencie.
+
+*Przy całkowitej wcześniejszej spłacie pożyczkodawca ma obowiązek proporcjonalnie obniżyć całkowity koszt pożyczki, w tym zwrócić część pobranej prowizji za niewykorzystany okres.*
+
+### Czy pożyczka pozabankowa na raty wpływa na późniejszy kredyt w banku?
+
+Tak. Aktywne raty w firmie pozabankowej obniżają dostępną zdolność kredytową, a samo zobowiązanie często jest raportowane do BIK.
+
+*Warto z wyprzedzeniem rozważyć, czy potrzebną kwotę uda się uzyskać w banku (kredyt gotówkowy zwykle ma niższy koszt całkowity). W serwisie możesz samodzielnie wyliczyć bezpieczny margines w kalkulatorze zdolności i kalkulatorze rat.*
+
+### Jak odróżnić bezpośredniego pożyczkodawcę ratalnego od pośrednika?
+
+Pożyczkodawca bezpośredni wpisany jest do Rejestru Instytucji Pożyczkowych KNF i sam finansuje umowę. Pośrednik lub porównywarka przekazuje formularz do jednej lub kilku zewnętrznych firm.
+
+*Zanim zaakceptujesz umowę przez pośrednika, sprawdź pełną nazwę prawną kredytodawcy wskazaną w formularzu informacyjnym oraz faktyczny koszt wyliczony dla Twojego wniosku (a nie wyłącznie ogólny przykład ze strony głównej).*
+
+---
+
+<!-- source: pozyczki-dlugoterminowe.md -->
+
+# Pożyczki długoterminowe - oferty pozabankowe na 36-120 miesięcy (17)
+
+> Wyłącznie oferty pozabankowe oraz platformy pośrednictwa, które udostępniają spłatę rozłożoną co najmniej na 36 miesięcy (aż do 48-120 miesięcy). Krótkie produkty ratalne do 18 miesięcy celowo nie znajdują się na tej liście.
+
+Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozabankowe.md) ([HTML](pozyczki-pozabankowe/)).
+
+## Pożyczkodawcy bezpośredni (8)
+
+### Provident Polska (naCoDzień)
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Provident Polska S.A. (KRS 0000009389, RIP000055)
+- **Kwota:** 1 000-30 000 zł
+- **Okres spłaty:** 12, 18, 24, 36, 44 lub 48 mies.
+- **Przykład kosztów:** 9 300 zł / 24 mies.: 23 raty po 499,79 zł i ostatnia 499,69 zł; łącznie 11 994,86 zł, koszt 2 694,86 zł, RRSO 29%.
+- **Uwagi:** Klasyczna pożyczka ratalna online i z opcją doradcy. Ostateczne warunki zależą od oceny zdolności kredytowej i wybranego kanału.
+- **Strona:** https://www.provident.pl/
+
+### Wonga
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka i ratalna
+- **Podmiot / operator:** Wonga.pl Sp. z o.o. (KRS 0000412352)
+- **Kwota:** 100-6 000 zł (chwilówka) / do 15 000 zł (raty)
+- **Okres spłaty:** 61 dni lub 3-48 mies.
+- **Przykład kosztów:** Ratalna: 6 000 zł / 41 rat po 183 zł i ostatnia 204,83 zł, łącznie 10 407,83 zł, RRSO 73,69%. Krótkoterminowa: 1 000 zł / 61 dni, RRSO 0% dla nowych klientów.
+- **Uwagi:** Dwa odrębne produkty jednego pożyczkodawcy: pożyczka krótkoterminowa (z promocją 0% dla nowych klientów) oraz dłuższa pożyczka ratalna.
+- **Strona:** https://www.wonga.pl/
+
+### Smartney
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Smartney Grupa Oney S.A. (KRS 0000204413, RIP000610)
+- **Kwota:** 3 000-150 000 zł
+- **Okres spłaty:** 12-120 mies.
+- **Przykład kosztów:** Produkt DaSię Więcej: 105 277,78 zł / 112 mies., łącznie 203 951,62 zł, koszt 98 673,84 zł, RRSO 17,11%.
+- **Uwagi:** Segment wysokich kwot i długiego okresu spłaty. Zakres kwot i okresów pochodzi z oficjalnej karty produktu, a nie z szerszych przedziałów sieci afiliacyjnych.
+- **Strona:** https://www.smartney.pl/
+
+### SuperGrosz
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** AIQLABS Sp. z o.o. (KRS 0000551150, RIP000183)
+- **Kwota:** 1 000-30 000 zł
+- **Okres spłaty:** 4-50 mies.
+- **Przykład kosztów:** 4 500 zł / 42 mies.: z upustem za terminowość RRSO 19,61% (koszt 2 283,54 zł, łącznie 6 783,54 zł); bez upustu RRSO 31,05% (koszt 4 307,31 zł, łącznie 8 807,31 zł).
+- **Uwagi:** Kredytodawcą w formularzu jest AIQLABS Sp. z o.o. Wysokość RRSO zależy od spełnienia warunków upustu za terminową spłatę. Warianty "krótki/długi wniosek" dotyczą tego samego produktu.
+- **Strona:** https://supergrosz.pl/
+
+### Aasa Polska
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Aasa Polska S.A. (KRS 0000411939, RIP000127)
+- **Kwota:** 1 000-25 000 zł
+- **Okres spłaty:** 4-36 mies.
+- **Przykład kosztów:** Wariant Pożyczka Plus: 9 700 zł / 36 mies., łącznie 15 932,41 zł, RRSO 40,77% (obejmuje pakiet usług dodatkowych 3 350 zł).
+- **Uwagi:** Sprawdź w formularzu, czy pakiet usług dodatkowych jest opcjonalny w wybranym wariancie. Marka Ratka.pl nie jest odrębnym pożyczkodawcą.
+- **Strona:** https://www.aasa.pl/
+
+### Opena
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Paytree S.A. (KRS 0000996923, RIP000522)
+- **Kwota:** 2 000-30 000 zł
+- **Okres spłaty:** 12 lub 42 mies.
+- **Uwagi:** Pożyczka ratalna online udzielana przez Paytree S.A. z siedzibą w Gdańsku (wpis w Rejestrze Instytucji Pożyczkowych KNF). Ostateczne koszty zależą od kalkulacji w formularzu.
+- **Strona:** https://opena.pl/
+
+### KredytOK
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Jednoratalna i ratalna
+- **Podmiot / operator:** Capital Service S.A. (KRS 0000407127, RIP000123)
+- **Kwota:** 500-2 000 zł (1 rata) / 1 000-20 000 zł (raty)
+- **Okres spłaty:** 6-36 mies. (ratalna)
+- **Przykład kosztów:** Ratalna: 5 000 zł / 24 mies., RRSO 47,17%. Dla pożyczki jednoratalnej publikowane jest odrębne RRSO 120,06%.
+- **Uwagi:** Dwa osobne produkty spółki Capital Service S.A. (wpisanej również jako Mała Instytucja Płatnicza). Należy oceniać wariant jednoratalny i ratalny oddzielnie.
+- **Strona:** https://www.kredytok.pl/
+
+### Ekassa
+
+- **Rola:** Pożyczkodawca / platforma
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Ekassa Sp. z o.o. (KRS 0000637673)
+- **Kwota:** 1 000-30 000 zł
+- **Okres spłaty:** 12-36 mies.
+- **Uwagi:** Oferuje pożyczki ratalne online dla konsumentów i JDG. Przed zawarciem umowy należy sprawdzić nazwę kredytodawcy w konkretnym formularzu informacyjnym.
+- **Strona:** https://ekassa.pl/
+
+## Pośrednicy i platformy wielomarkowe (3)
+
+### Ratka.pl
+
+- **Rola:** Pośrednik (kieruje do Aasa)
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Pośrednictwo do oferty Aasa Polska S.A.
+- **Kwota:** 1 000-25 000 zł (oferta Aasa)
+- **Okres spłaty:** 4-36 mies.
+- **Uwagi:** Serwis przekazuje wniosek do Aasa Polska S.A. - nie stanowi odrębnego pożyczkodawcy.
+- **Strona:** https://ratka.pl/
+
+### Poozyczka
+
+- **Rola:** Pośrednik
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Finelf Performance Sp. z o.o. (KRS 0000762240, RPK027982)
+- **Kwota:** 100-100 000 zł (zakres partnerów)
+- **Okres spłaty:** 1-120 mies. (zależnie od partnera)
+- **Uwagi:** Pośrednik kredytowy wpisany do rejestru KNF. Prezentowane kwoty obejmują szeroką sieć partnerów.
+- **Strona:** https://poozyczka.pl/
+
+### Funeda
+
+- **Rola:** Pośrednik
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Serwis doboru ofert pożyczek ratalnych
+- **Kwota:** 100-100 000 zł (zakres partnerów)
+- **Okres spłaty:** do 120 rat (zależnie od partnera)
+- **Uwagi:** Platforma przekierowująca wniosek do zewnętrznych pożyczkodawców. Nazwa kredytodawcy pojawia się w konkretnej ofercie.
+- **Strona:** https://funeda.pl/
+
+## Agregatory i porównywarki (6)
+
+### Loando.pl
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Loando Direct Sp. z o.o. (KRS 0000624003, RPK018024)
+- **Kwota:** 1 000-150 000 zł (oferty partnerów)
+- **Okres spłaty:** 12-120 mies.
+- **Uwagi:** Główna porównywarka i platforma pośrednictwa grupy Loando Direct. Nie jest bezpośrednim pożyczkodawcą.
+- **Strona:** https://loando.pl/
+
+### Tarata.pl
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Findao Sp. z o.o. (KRS 0000978068, RPK043128)
+- **Kwota:** 100-60 000 zł (zakres partnerów)
+- **Okres spłaty:** 3-36 mies.
+- **Uwagi:** Serwis porównujący i pośredniczący wpisany do rejestru pośredników kredytowych KNF.
+- **Strona:** https://tarata.pl/
+
+### SmartCredit.pl
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** Platforma porównująca oferty pożyczkowe i kredytowe
+- **Kwota:** 500-150 000 zł (zakres partnerów)
+- **Okres spłaty:** 12-120 mies.
+- **Uwagi:** Porównywarka ofert finansowych - nie udziela własnych pożyczek pozabankowych.
+- **Strona:** https://smartcredit.pl/
+
+### Payto
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Hype Marketing Sp. z o.o. (KRS 0000803099)
+- **Kwota:** 100-80 000 zł (zakres wyszukiwarki)
+- **Okres spłaty:** 1-120 mies.
+- **Uwagi:** Porównywarka (NIP 5252800642, Plac Bankowy 2, 00-095 Warszawa). Nie udziela własnych pożyczek; hasło "od 0%" dotyczy wybranych ofert partnerów.
+- **Strona:** https://payto.pl/
+
+### HajsOnline
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Chwilówki i raty
+- **Podmiot / operator:** Findao Sp. z o.o. (KRS 0000978068, RPK043128)
+- **Kwota:** 100-25 000 zł (zakres suwaka)
+- **Okres spłaty:** 3-36 mies. (oferty od 61 dni)
+- **Uwagi:** Porównywarka i serwis przekazujący zapytania obsługiwany przez Findao Sp. z o.o. (Aleja Jana Pawła II 27, 00-867 Warszawa). Nie podejmuje decyzji kredytowych ani nie udziela pożyczek.
+- **Strona:** https://hajsonline.pl/
+
+### Miniratka
+
+- **Rola:** Agregator / porównywarka
+- **Produkt:** Pożyczka ratalna
+- **Podmiot / operator:** MarkOnline Sp. z o.o. (KRS 0000632902)
+- **Kwota:** 500-150 000 zł (zakres suwaka)
+- **Okres spłaty:** 2-48 mies. (stopka: 61 dni - 36 mies.)
+- **Uwagi:** Porównywarka ofert pożyczkowych (NIP 5252673149, ul. Prosta 70, 00-838 Warszawa; tel. +48 732 108 777). Nie udziela pożyczek i nie zawiera umów w imieniu kredytodawców.
+- **Strona:** https://miniratka.pl/
+
+## FAQ: pożyczki długoterminowe
+
+### Czym jest pozabankowa pożyczka długoterminowa?
+
+To pożyczka ratalna z okresem spłaty liczonym w latach (zwykle od 36 do 48, 60, a w wybranych ofertach nawet 120 miesięcy) i wyższym maksymalnym limitem kwotowym niż w chwilówkach.
+
+*Pamiętaj, że reklamowane kwoty rzędu 100 000-150 000 zł to górne limity programu dla klientów z bardzo dobrą zdolnością, a nie standardowa kwota przyznawana w każdym wniosku.*
+
+### Kiedy przed pożyczką długoterminową warto najpierw sprawdzić kredyt w banku?
+
+Zawsze, gdy posiadasz stały, udokumentowany dochód (etat, emerytura, dłuższa działalność) oraz poprawną historię w BIK.
+
+*Przy umowie na 3-5 lat lub dłużej nawet niewielka różnica w prowizji i RRSO przekłada się na tysiące złotych różnicy w całkowitej kwocie do spłaty. Kredyt bankowy z reguły jest tańszą opcją w długim horyzoncie.*
+
+### Jak długość okresu spłaty wpływa na całkowity koszt pożyczki?
+
+Wydłużenie umowy z 24 do 48 lub 60 miesięcy obniża miesięczną ratę, ale powoduje, że odsetki naliczane są przez dwukrotnie dłuższy czas.
+
+*W naszym kalkulatorze rat oraz kalkulatorze pożyczki gotówkowej możesz w kilka sekund zestawić dwa warianty okresu spłaty dla tej samej kwoty i sprawdzić dokładną różnicę w złotówkach.*
+
+### Czy wieloletnią pożyczkę można nadpłacać albo spłacić wcześniej?
+
+Tak. Przy umowach konsumenckich (zawartych przez osoby prywatne) wcześniejsza spłata i nadpłata są prawem ustawowym.
+
+*Po każdej większej nadpłacie lub wcześniejszym zamknięciu umowy spada koszt odsetek, a przy pełnej spłacie pożyczkodawca musi proporcjonalnie rozliczyć i zwrócić część pobranej prowizji za skrócony okres.*
+
+### Na jakie zapisy uważać przy długoterminowej umowie pozabankowej?
+
+Wieloletnie zobowiązanie wymaga dokładnego przeczytania warunków poza samą wysokością pierwszej raty.
+
+#### Oprocentowanie stałe czy zmienne oraz upusty
+
+Sprawdź, czy rata może wzrosnąć przy zmianie stóp procentowych oraz czy niskie RRSO w reklamie wymaga spełnienia specjalnego warunku (np. terminowej płatności bez jednego dnia spóźnienia lub wykupienia ubezpieczenia).
+
+#### Prowizja potrącana z wypłaty
+
+Upewnij się, czy prowizja jest doliczana do kwoty do spłaty, czy potrącana z przelewanych pieniędzy (wtedy na konto wpływa niższa kwota netto niż kwota wpisana w umowie).
+
+### Co zrobić, gdy w trakcie kilkuletniej spłaty pogorszy się sytuacja finansowa?
+
+Im szybciej zareagujesz (najlepiej jeszcze przed dniem płatności raty), tym większa szansa na uzgodnienie nowego harmonogramu bez kosztów windykacji.
+
+*Poproś pisemnie o czasowe zmniejszenie raty lub wakacje kredytowe. Pamiętaj, że pożyczkodawca może wypowiedzieć umowę po serii zaległości i zażądać spłaty całości naraz - nie czekaj na pismo z sądu i w razie potrzeby skorzystaj z bezpłatnej pomocy Rzecznika Finansowego lub punktów nieodpłatnej pomocy prawnej.*
+
+---
+
 <!-- source: pozyczki-dla-firm.md -->
 
 # Pożyczki pozabankowe dla firm (B2B) - katalog ofert (33)
@@ -2304,7 +4433,7 @@ Sprawdź definicję kwoty zadłużenia, naliczanie odsetek, ratę balonową, prz
 
 **Kalkulatory[Raport BIK](../darmowy-raport-bik/)[PESEL](../pesel-zastrzez-cofnij/)[Jak to działa](../jak-to-dziala/)[FAQ](../#faq)[Kontakt](../kontakt/)[Darmowe chwilówki 0%](../)[Pożyczki pozabankowe](../pozyczki-pozabankowe/)[Pożyczki dla firm](../pozyczki-dla-firm/)Darmowy Raport BIK (kopia danych RODO)Standardowy komercyjny Raport BIK kosztuje zwykle 59 zł**. Zgodnie z art. 15 RODO możesz jednak raz na 6 miesięcy otrzymać bezpłatną kopię swoich danych zgromadzonych w BIK (0 zł).
 
-[Załóż bezpłatne konto w BIK](https://nowekonto.bik.pl/register/confirm-identity-method-selection/)Przejście na nowekonto.bik.pl
+[Załóż bezpłatne konto w BIK](https://nowekonto.bik.pl/register/confirm-identity-method-selection/)[Przejdź do wzoru wniosku](#bik-wzor-wniosku)Przejście na nowekonto.bik.pl
 
 ## [Bezpłatna kopia danych (RODO)](#bik-kopia-rodo)
 

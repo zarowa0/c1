@@ -1,6 +1,6 @@
 # KosztPożyczek
 
-> Informacyjny serwis porównujący oferty pożyczek pozabankowych online w Polsce, w tym zestawienie 12 pierwszych pożyczek 0%, katalog firm pozabankowych (bezpośredni, pośrednicy i agregatory), katalog pożyczek dla firm (33 ofert), podkategorię pożyczek dla firm pod zastaw (21 ofert), 13 kalkulatorów finansowych, poradniki BIK/PESEL oraz FAQ 11 firm (110 pytań).
+> Informacyjny serwis porównujący oferty pożyczek pozabankowych online w Polsce, w tym zestawienie 12 pierwszych pożyczek 0%, katalog firm pozabankowych (bezpośredni, pośrednicy i agregatory) wraz z 5 podkategoriami (chwilówki, chwilówki od ręki, bez zaświadczeń / na dowód, pożyczki na raty, długoterminowe), katalog pożyczek dla firm (33 ofert), podkategorię pożyczek dla firm pod zastaw (21 ofert), 13 kalkulatorów finansowych, poradniki BIK/PESEL oraz FAQ 11 firm (110 pytań).
 
 Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad finansowych. Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Linki partnerskie udostępniają: aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o..
 
@@ -9,6 +9,11 @@ Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad f
 - [Porównanie 12 pierwszych pożyczek 0% (Markdown)](index.md): tabela, parametry, koszty, rozbieżności regulaminów i FAQ ogólne
 - [Porównanie 12 pierwszych pożyczek 0% (HTML)](./): wersja dla użytkowników z filtrowaniem i sortowaniem
 - [Pożyczki pozabankowe - katalog firm, pośredników i agregatorów (Markdown)](pozyczki-pozabankowe.md) | [HTML](pozyczki-pozabankowe/)
+- [Chwilówki - 49 ofert (Markdown)](chwilowki.md) | [HTML](chwilowki/): Zestawienie chwilówek online w Polsce: bezpośredni pożyczkodawcy, pośrednicy i agregatory, ustawowe limity kosztów MPKK oraz FAQ przed zaciągnięciem pożyczki.
+- [Chwilówki od ręki - 29 ofert (Markdown)](chwilowki-od-reki.md) | [HTML](chwilowki-od-reki/): Zestawienie szybkich chwilówek online z automatyczną weryfikacją (bez papierowych zaświadczeń). Sprawdź, od czego zależy realny czas przelewu i jak uniknąć pułapek.
+- [Bez zaświadczeń / na dowód - 38 ofert (Markdown)](pozyczki-bez-zaswiadczen.md) | [HTML](pozyczki-bez-zaswiadczen/): Porównanie firm pożyczkowych online bez wymogu papierowego zaświadczenia od pracodawcy. Dowiedz się, jak weryfikowany jest dochód, jakie źródła są akceptowane i co z BIK.
+- [Pożyczki na raty - 44 ofert (Markdown)](pozyczki-na-raty.md) | [HTML](pozyczki-na-raty/): Porównanie pożyczek ratalnych online (bezpośredni pożyczkodawcy, pośrednicy i porównywarki). Sprawdź, jak porównywać ratę, RRSO, ubezpieczenie i wcześniejszą spłatę.
+- [Pożyczki długoterminowe - 17 ofert (Markdown)](pozyczki-dlugoterminowe.md) | [HTML](pozyczki-dlugoterminowe/): Zestawienie pozabankowych pożyczek długoterminowych z okresem spłaty od 36 do nawet 120 miesięcy. Porównanie kosztów, nadpłat, zabezpieczeń oraz alternatyw bankowych.
 - [Pożyczki pozabankowe dla firm (B2B) - 33 ofert (Markdown)](pozyczki-dla-firm.md) | [HTML](pozyczki-dla-firm/)
 - [Pożyczki dla firm pod zastaw - 21 ofert, słowniczek i FAQ (Markdown)](pozyczki-dla-firm-pod-zastaw.md) | [HTML](pozyczki-dla-firm-pod-zastaw/)
 - [Darmowy Raport BIK (kopia danych RODO) i wzór wniosku (Markdown)](darmowy-raport-bik.md) | [HTML](darmowy-raport-bik/)
@@ -17,7 +22,7 @@ Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad f
 - [Jak to działa (Markdown)](jak-to-dziala.md) | [HTML](jak-to-dziala/)
 - [FAQ marek - 11 firm, 110 pytań (Markdown)](faq-marek.md) | [HTML](faq-marek/)
 - [Regulaminy / dokumenty (25) (Markdown)](zrodla.md) | [HTML](zrodla/)
-- [Pełny korpus tekstu (llms-full.txt)](llms-full.txt): wszystkie 27 podstron połączonych w jednym pliku tekstowym
+- [Pełny korpus tekstu (llms-full.txt)](llms-full.txt): wszystkie 32 podstron połączonych w jednym pliku tekstowym
 - [Regulamin serwisu (Markdown)](regulamin.md) | [HTML](regulamin/)
 - [Polityka prywatności (RODO) i dane administratora (Markdown)](polityka-prywatnosci.md) | [HTML](polityka-prywatnosci/)
 - [Polityka cookies (Markdown)](polityka-cookies.md) | [HTML](polityka-cookies/)

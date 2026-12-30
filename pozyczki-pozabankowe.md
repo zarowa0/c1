@@ -2,6 +2,13 @@
 
 > Zestawienie wyłącznie rynku pożyczek pozabankowych w Polsce z podziałem na bezpośrednich pożyczkodawców, pośredników oraz agregatory ofert.
 
+Podkategorie pożyczek pozabankowych:
+- [Chwilówki (49 ofert)](chwilowki.md) ([HTML](chwilowki/))
+- [Chwilówki od ręki (29 ofert)](chwilowki-od-reki.md) ([HTML](chwilowki-od-reki/))
+- [Bez zaświadczeń / na dowód (38 ofert)](pozyczki-bez-zaswiadczen.md) ([HTML](pozyczki-bez-zaswiadczen/))
+- [Pożyczki na raty (44 ofert)](pozyczki-na-raty.md) ([HTML](pozyczki-na-raty/))
+- [Pożyczki długoterminowe (17 ofert)](pozyczki-dlugoterminowe.md) ([HTML](pozyczki-dlugoterminowe/))
+
 ## Pożyczkodawcy bezpośredni (26)
 
 ### Vivi-Raty
@@ -42,7 +49,7 @@
 ### Provident naChwile
 
 - **Rola:** Pożyczkodawca bezpośredni
-- **Produkt:** Krótkoterminowa (1 rata)
+- **Produkt:** Chwilówka (1 rata)
 - **Podmiot / operator:** Provident Polska S.A. (KRS 0000009389, RIP000055)
 - **Kwota:** 500-6 000 zł
 - **Okres spłaty:** 61 dni (1 rata)
