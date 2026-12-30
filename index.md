@@ -497,6 +497,7 @@ Wykluczono m.in. Creditstar (0% odsetek, ale występują prowizja i koszty całk
 - [Bez zaświadczeń / na dowód - 38 ofert](pozyczki-bez-zaswiadczen.md) ([HTML](pozyczki-bez-zaswiadczen/))
 - [Pożyczki na raty - 44 ofert](pozyczki-na-raty.md) ([HTML](pozyczki-na-raty/))
 - [Pożyczki długoterminowe - 17 ofert](pozyczki-dlugoterminowe.md) ([HTML](pozyczki-dlugoterminowe/))
+- [BEZ BAZ - 28 ofert](pozyczki-bez-baz.md) ([HTML](pozyczki-bez-baz/))
 - [Pożyczki pozabankowe dla firm (B2B) - 33 ofert](pozyczki-dla-firm.md) ([HTML](pozyczki-dla-firm/))
 - [Pożyczki dla firm pod zastaw - 21 ofert i FAQ](pozyczki-dla-firm-pod-zastaw.md) ([HTML](pozyczki-dla-firm-pod-zastaw/))
 - [Kalkulatory finansowe (13 narzędzi)](kalkulatory.md) ([HTML](kalkulatory/))
