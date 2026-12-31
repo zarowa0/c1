@@ -1,168 +1,193 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://twoja-domena.pl/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/pozyczki-pozabankowe/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kredyty-na-dowod/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/chwilowki/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kredyty-online/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/chwilowki-od-reki/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kredyty-bez-konta/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/pozyczki-bez-zaswiadczen/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/pozyczki-skok/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/pozyczki-na-raty/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/darmowe-pozyczki-0/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/pozyczki-dlugoterminowe/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/pozyczki-pozabankowe/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/pozyczki-bez-baz/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/chwilowki/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/pozyczki-dla-firm/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/chwilowki-od-reki/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/pozyczki-dla-firm-pod-zastaw/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/pozyczki-bez-zaswiadczen/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/pozyczki-na-raty/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/zdolnosc-kredytowa/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/pozyczki-dlugoterminowe/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pokredyt.net/pozyczki-bez-baz/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pokredyt.net/pozyczki-pozabankowe-dla-firm/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pokredyt.net/pozyczki-dla-firm-pod-zastaw/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pokredyt.net/kalkulatory/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pokredyt.net/kalkulatory/zdolnosc-kredytowa/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/kalkulator-rat/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kalkulatory/kalkulator-rat/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/kalkulator-pozyczki-gotowkowej/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kalkulatory/kalkulator-pozyczki-gotowkowej/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/kalkulator-chwilowek/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kalkulatory/kalkulator-chwilowek/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/kalkulator-pozyczki-prywatnej/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kalkulatory/kalkulator-pozyczki-prywatnej/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/kalkulator-pozyczki-leasingowej/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kalkulatory/kalkulator-pozyczki-leasingowej/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/kalkulator-pozyczki-hipotecznej/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kalkulatory/kalkulator-pozyczki-hipotecznej/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/kalkulator-pozyczki-pod-zastaw/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kalkulatory/kalkulator-pozyczki-pod-zastaw/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/kalkulator-inwestycji-na-kredyt/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kalkulatory/kalkulator-inwestycji-na-kredyt/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/kalkulator-odsetek/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kalkulatory/kalkulator-odsetek/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/koszty-braku-splaty/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kalkulatory/koszty-braku-splaty/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/koszty-sadowe/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kalkulatory/koszty-sadowe/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kalkulatory/kalkulator-przedterminowej-splaty/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kalkulatory/kalkulator-przedterminowej-splaty/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/darmowy-raport-bik/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/darmowy-raport-bik/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/pesel-zastrzez-cofnij/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/pesel-zastrzez-cofnij/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/jak-to-dziala/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/jak-to-dziala/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/faq-marek/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/faq-marek/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/zrodla/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/zrodla/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/regulamin/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/regulamin/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/polityka-prywatnosci/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/polityka-prywatnosci/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/polityka-cookies/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/polityka-cookies/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://twoja-domena.pl/kontakt/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://pokredyt.net/kontakt/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.5</priority>
   </url>
 </urlset>

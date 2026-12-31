@@ -424,7 +424,7 @@ Pierwsza pożyczka promocyjna w MiLoan sięga do 3 000 zł na 30 dni z RRSO 0%. 
 
 ### Kto może ubiegać się o pożyczkę w MiLoan?
 
-Wymagane są wiek 21-75 lat, polskie obywatelstwo i stałe zamieszkanie w Polsce, osobisty rachunek bankowy, aktywny telefon oraz rejestracja. MiLoan sprawdza zdolność kredytową, bazy informacji gospodarczej oraz BIK.
+Wymagane są wiek 21-75 lat, polskie obywatelstwo i stałe zamieszkanie w Polsce, osobisty rachunek bankowy, aktywny telefon oraz rejestracja. MiLoan sprawdza zdolność kredytową, bazy informacji gospodarczej oraz BIK (możesz sprawdzić swój wpis przez [darmowy zestaw danych z BIK i wzór wniosku](/darmowy-raport-bik)).
 
 ### Jaki jest telefon i e-mail do MiLoan?
 
@@ -440,7 +440,7 @@ Tak, możliwa jest wcześniejsza spłata w dowolnym momencie. Zaloguj się do pr
 
 ### Czy MiLoan sprawdza BIK?
 
-Tak. Sprawdzane są BIK oraz bazy ERIF, BIG InfoMonitor, KRD i platforma wymiany informacji pożyczkowej. Negatywne dane mogą wpłynąć na decyzję; nie oznacza to, że każdy przypadek jest oceniany identycznie.
+Tak. Sprawdzane są [BIK (zobacz darmowy zestaw danych i wzór wniosku)](/darmowy-raport-bik) oraz bazy ERIF, BIG InfoMonitor, KRD i platforma wymiany informacji pożyczkowej. Negatywne dane mogą wpłynąć na decyzję; nie oznacza to, że każdy przypadek jest oceniany identycznie.
 
 ### Czy można mieć kilka aktywnych pożyczek w MiLoan?
 
@@ -573,7 +573,7 @@ Refinansowanie nie jest darmowym przesunięciem terminu. Przed podpisaniem nowej
 
 ### Czy Smart Pożyczka sprawdza BIK?
 
-Sprawdzane są m.in. KRD, KBIG, CRIF i ERIF oraz historia zobowiązań u pożyczkodawcy. Ostateczne zasady oceny i zakres sprawdzanych rejestrów zależą od podmiotu udzielającego pożyczki.
+Sprawdzane są m.in. KRD, KBIG, CRIF i ERIF oraz historia zobowiązań u pożyczkodawcy. Ostateczne zasady oceny i zakres sprawdzanych rejestrów zależą od podmiotu udzielającego pożyczki. Swoją historię kredytową sprawdzisz bezpłatnie: [darmowy zestaw danych z BIK i wzór wniosku](/darmowy-raport-bik).
 
 ### Co zrobić, gdy nie mogę spłacić Smart Pożyczka?
 
@@ -626,7 +626,7 @@ Przed złożeniem wniosku sprawdź suwak, formularz informacyjny oraz regulamin 
 
 ### Jakie dokumenty i dochód są potrzebne w Feniko?
 
-Wymagane są ważny dowód osobisty, dane z dokumentu, numer PESEL, własne konto bankowe oraz udokumentowany dochód (m.in. umowa o pracę, zlecenie, dzieło, emerytura lub renta). Ostateczna lista wymagań może zależeć od oceny wniosku.
+Wymagane są ważny dowód osobisty, dane z dokumentu, numer [PESEL (upewnij się, że nie jest zastrzeżony - instrukcja cofania blokady)](/pesel-zastrzez-cofnij), własne konto bankowe oraz udokumentowany dochód (m.in. umowa o pracę, zlecenie, dzieło, emerytura lub renta). Ostateczna lista wymagań może zależeć od oceny wniosku.
 
 ### Gdzie znajdę umowę i numer rachunku do spłaty Feniko?
 
@@ -687,7 +687,7 @@ Adres do reklamacji i kontaktu elektronicznego to info@instafin.pl. Jeżeli otrz
 
 ### Czy InstaFin sprawdza BIK i inne zobowiązania?
 
-Każdy wniosek jest oceniany indywidualnie. Negatywny wpis w BIK nie oznacza automatycznej odmowy, ale sprawdzane są zdolność kredytowa i inne informacje. Samo posiadanie kredytu w innej instytucji nie musi automatycznie wykluczać wniosku.
+Każdy wniosek jest oceniany indywidualnie. Negatywny wpis w [BIK (darmowy zestaw danych i wzór wniosku)](/darmowy-raport-bik) nie oznacza automatycznej odmowy, ale sprawdzane są zdolność kredytowa i inne informacje. Samo posiadanie kredytu w innej instytucji nie musi automatycznie wykluczać wniosku.
 
 ### Jak szybko InstaFin wydaje decyzję i wypłaca pieniądze?
 

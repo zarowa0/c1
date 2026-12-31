@@ -1,14 +1,4 @@
-[Przejdź do treści głównej](#main-content)
-
-[KosztPożyczek](../)
-
-**Kalkulatory[Raport BIK](../darmowy-raport-bik/)[PESEL](../pesel-zastrzez-cofnij/)[Jak to działa](../jak-to-dziala/)[FAQ](../jak-to-dziala/#faq)[Kontakt](../kontakt/)[Darmowe chwilówki 0%](../)[Pożyczki pozabankowe](../pozyczki-pozabankowe/)[Pożyczki dla firm](../pozyczki-dla-firm/)PESEL - zastrzeż lub cofnij zastrzeżenieUsługa Rejestru Zastrzeżeń PESEL w mObywatelu jest całkowicie bezpłatna i chroni przed wyłudzeniem pożyczki, kredytu lub duplikatu karty SIM na Twoje dane.[Otwórz Zastrzeż PESEL w mObywatel](https://www.mobywatel.gov.pl/twoje-dane/rzp-pesel)Oficjalny serwis mobywatel.gov.pl[Przed złożeniem wniosku o pożyczkę](#pesel-przed-wnioskiem)Twój numer PESEL nie może być zastrzeżony**. Banki oraz firmy pożyczkowe mają obowiązek sprawdzić Rejestr Zastrzeżeń PESEL przed zawarciem umowy. Jeżeli PESEL jest zastrzeżony, wniosek zostanie automatycznie odrzucony.
-
-Cofnięcie zastrzeżenia dla kredytów i pożyczek działa natychmiast (nie obowiązuje tu 12-godzinna karencja). Pamiętaj jednak, że po cofnięciu kolejne ponowne zastrzeżenie można włączyć po upływie 30 minut.
-
-## [Kiedy PESEL powinien być zastrzeżony](#pesel-kiedy-zastrzec)
-
-- Na co dzień - zawsze wtedy, gdy nie składasz wniosku o kredyt, pożyczkę, raty ani akt notarialny.
+- [Przejdź do treści głównej](#main-content)[PoKredyt.NET](../)**Kalkulatory[Raport BIK](../darmowy-raport-bik/)[PESEL](../pesel-zastrzez-cofnij/)[Jak to działa](../jak-to-dziala/)[FAQ](../jak-to-dziala/#faq)[Kontakt](../kontakt/)[Pożyczki bankowe (23)](../)[Pożyczki SKOK (9)](../pozyczki-skok/)[Darmowe pożyczki 0% (12)](../darmowe-pozyczki-0/)[Pożyczki pozabankowe (77)](../pozyczki-pozabankowe/)PESEL - zastrzeż lub cofnij zastrzeżenieUsługa Rejestru Zastrzeżeń PESEL w mObywatelu jest całkowicie bezpłatna i chroni przed wyłudzeniem pożyczki, kredytu lub duplikatu karty SIM na Twoje dane.[Otwórz Zastrzeż PESEL w mObywatel](https://www.mobywatel.gov.pl/twoje-dane/rzp-pesel)Oficjalny serwis mobywatel.gov.pl[Przed złożeniem wniosku o pożyczkę](#pesel-przed-wnioskiem)Twój numer PESEL nie może być zastrzeżony**. Banki oraz firmy pożyczkowe mają obowiązek sprawdzić Rejestr Zastrzeżeń PESEL przed zawarciem umowy. Jeżeli PESEL jest zastrzeżony, wniosek zostanie automatycznie odrzucony.Cofnięcie zastrzeżenia dla kredytów i pożyczek działa natychmiast (nie obowiązuje tu 12-godzinna karencja). Pamiętaj jednak, że po cofnięciu kolejne ponowne zastrzeżenie można włączyć po upływie 30 minut. ## [Kiedy PESEL powinien być zastrzeżony](#pesel-kiedy-zastrzec) Na co dzień - zawsze wtedy, gdy nie składasz wniosku o kredyt, pożyczkę, raty ani akt notarialny.
 - Natychmiast po zawarciu umowy i wypłacie pożyczki.
 - Po zgubieniu lub kradzieży dowodu osobistego albo telefonu.
 - Po wycieku danych osobowych lub podejrzeniu phishingu.
@@ -39,16 +29,19 @@ Jeśli przyjdziesz do kasy banku lub placówki pocztowej wypłacić gotówkę pr
 - Umów o pracę, biletów lotniczych i rezerwacji noclegów.
 - Korzystania z już istniejących kont bankowych i kredytów.
 
-[KosztPożyczek](../)
+[PoKredyt.NET](../)
 
-Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek, nie pośredniczy w zawieraniu umów kredytowych i nie stanowi doradztwa finansowego. Ostateczne parametry zobowiązania określa zawsze zewnętrzny pożyczkodawca.
+Serwis ma wyłącznie charakter informacyjny i poglądowy. Obejmuje zestawienia pożyczek i kredytów gotówkowych: bankowych (w tym banków spółdzielczych), w kasach SKOK oraz pozabankowych dla osób prywatnych i firm. Nie udziela pożyczek, nie pośredniczy w zawieraniu umów i nie stanowi doradztwa finansowego. Ostateczne warunki określa zawsze wybrana instytucja finansowa.
 
-Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
+Ostrzeżenie: zaciąganie kredytów i pożyczek wiąże się z ryzykiem dodatkowych kosztów w przypadku nieterminowej spłaty lub niespełnienia warunków promocji.
 
 ## [Sekcje serwisu](#stopka-sekcje)
 
+- [Pożyczki bankowe](../)
+- [Pożyczki SKOK](../pozyczki-skok/)
+- [Darmowe pożyczki 0%](../darmowe-pozyczki-0/)
 - [Pożyczki pozabankowe](../pozyczki-pozabankowe/)
-- [Pożyczki dla firm](../pozyczki-dla-firm/)
+- [Pożyczki dla firm](../pozyczki-pozabankowe-dla-firm/)
 - [Kalkulatory (13)](../kalkulatory/)
 - [Darmowy Raport BIK](../darmowy-raport-bik/)
 - [PESEL - zastrzeż / cofnij](../pesel-zastrzez-cofnij/)
@@ -64,4 +57,4 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [Polityka cookies](../polityka-cookies/)
 - [Kontakt](../kontakt/)
 
-© 2026 KosztPożyczek
+© 2026 PoKredyt.NET

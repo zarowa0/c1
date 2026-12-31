@@ -13,6 +13,9 @@ AddType "text/plain; charset=UTF-8" .txt
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # Przekierowanie 301 ze starego adresu pozyczek dla firm
+  RewriteRule ^pozyczki-dla-firm/?$ /pozyczki-pozabankowe-dla-firm/ [R=301,L]
+
   # Negocjacja Accept: text/markdown (addytywna i odwracalna - nigdy nie dotyczy Googlebot ani ludzi)
   RewriteCond %{HTTP_USER_AGENT} !Googlebot [NC]
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
@@ -20,7 +23,7 @@ AddType "text/plain; charset=UTF-8" .txt
 
   RewriteCond %{HTTP_USER_AGENT} !Googlebot [NC]
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
-  RewriteRule ^(pozyczki-pozabankowe|chwilowki-od-reki|chwilowki|pozyczki-bez-zaswiadczen|pozyczki-bez-baz|pozyczki-na-raty|pozyczki-dlugoterminowe|pozyczki-dla-firm-pod-zastaw|pozyczki-dla-firm|darmowy-raport-bik|pesel-zastrzez-cofnij|kalkulatory|jak-to-dziala|faq-marek|zrodla|regulamin|polityka-prywatnosci|polityka-cookies|kontakt)/?$ $1.md [L,T=text/markdown;charset=UTF-8]
+  RewriteRule ^(kredyty-na-dowod|kredyty-online|kredyty-bez-konta|pozyczki-skok|darmowe-pozyczki-0|pozyczki-pozabankowe|chwilowki-od-reki|chwilowki|pozyczki-bez-zaswiadczen|pozyczki-bez-baz|pozyczki-na-raty|pozyczki-dlugoterminowe|pozyczki-dla-firm-pod-zastaw|pozyczki-pozabankowe-dla-firm|darmowy-raport-bik|pesel-zastrzez-cofnij|kalkulatory|jak-to-dziala|faq-marek|zrodla|regulamin|polityka-prywatnosci|polityka-cookies|kontakt)/?$ $1.md [L,T=text/markdown;charset=UTF-8]
 
   RewriteCond %{HTTP_USER_AGENT} !Googlebot [NC]
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]

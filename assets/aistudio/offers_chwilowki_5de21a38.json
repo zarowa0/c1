@@ -1,0 +1,622 @@
+[
+  {
+    "id": "6",
+    "name": "SzybkaGotowka.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 0.5575,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "152,00 PLN"
+    },
+    "okres": "7 - 65 dni",
+    "kwota": "500 - 20000 PLN",
+    "epc_7d": "0.28"
+  },
+  {
+    "id": "18",
+    "name": "Smartpozyczka.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 1.3128,
+    "model": "CPS/CPA",
+    "rates": {
+      "wniosek": "0,00 PLN",
+      "CPS": "188,00 PLN",
+      "CPA": "25,00 PLN"
+    },
+    "okres": "30 - 65 dni",
+    "kwota": "500 - 20000 PLN",
+    "epc_7d": "0.23"
+  },
+  {
+    "id": "20",
+    "name": "Pozyczkaplus.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 0.9101,
+    "model": "CPS/CPA",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "188,00 PLN",
+      "CPA": "25,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "500 - 20000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "28",
+    "name": "Wonga - chwilówka",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 1.3821,
+    "model": "CPS",
+    "rates": {
+      "CPS": "230,00 PLN"
+    },
+    "okres": "61 - 61 dni",
+    "kwota": "500 - 8000 PLN",
+    "epc_7d": "0.02"
+  },
+  {
+    "id": "95",
+    "name": "Extraportfel.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 0.3509,
+    "model": "CPS",
+    "rates": {
+      "wniosek": "0,00 PLN",
+      "CPS": "60,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "500 - 15000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "105",
+    "name": "AvaFin",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 0.415,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "88,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "500 - 15000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "158",
+    "name": "Feniko",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 5.1003,
+    "model": "CPS/CPS2",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "88,00 PLN",
+      "CPS2": "68,00 PLN"
+    },
+    "okres": "7 - 61 dni",
+    "kwota": "300 - 7000 PLN",
+    "epc_7d": "2.11"
+  },
+  {
+    "id": "170",
+    "name": "Freezl.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 1.0008,
+    "model": "CPS",
+    "rates": {
+      "wniosek": "0,00 PLN",
+      "CPS": "80,00 PLN"
+    },
+    "okres": "7 - 65 dni",
+    "kwota": "400 - 15000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "198",
+    "name": "Wandoo.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 1.3363,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "248,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "500 - 5000 PLN",
+    "epc_7d": "0.11"
+  },
+  {
+    "id": "317",
+    "name": "Credy",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 0.0157,
+    "model": "CPL",
+    "rates": {
+      "wniosek": "0,00 PLN",
+      "CPL": "20,00 PLN"
+    },
+    "okres": "1 - 31 dni",
+    "kwota": "500 - 3000 PLN",
+    "epc_7d": "0.38"
+  },
+  {
+    "id": "339",
+    "name": "Miloan",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 2.9566,
+    "model": "CPS",
+    "rates": {
+      "wniosek": "0,00 PLN",
+      "CPS": "130,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "500 - 5000 PLN",
+    "epc_7d": "0.18"
+  },
+  {
+    "id": "343",
+    "name": "SuperKasa",
+    "category": "Pożyczka na raty",
+    "country": "pl",
+    "only_us": true,
+    "live_tracking": true,
+    "popularity": 0.8764,
+    "model": "CPS",
+    "rates": {
+      "wniosek": "0,00 PLN",
+      "CPS": "120,00 PLN",
+      "CPS Bonus": "120,00 PLN"
+    },
+    "okres": "1 - 60 miesięcy",
+    "kwota": "500 - 20000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "359",
+    "name": "Kuki.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 2.7018,
+    "model": "CPS",
+    "rates": {
+      "wniosek": "0,00 PLN",
+      "CPS": "92,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "500 - 20000 PLN",
+    "epc_7d": "0.01"
+  },
+  {
+    "id": "717",
+    "name": "Ofinpozyczka.pl",
+    "category": "Pożyczka na raty Pożyczka na raty",
+    "country": "pl",
+    "only_us": true,
+    "live_tracking": true,
+    "popularity": 0.7315,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek ratalka": "0,00 PLN",
+      "CPS%": "5,00%",
+      "CPS Bonus": "80,00 PLN"
+    },
+    "okres": "1 - 60 miesięcy",
+    "kwota": "1000 - 60000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "721",
+    "name": "Finbo",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 1.2812,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "92,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "500 - 20000 PLN",
+    "epc_7d": "0.09"
+  },
+  {
+    "id": "1198",
+    "name": "Moneyplanet",
+    "category": "Pożyczka na raty",
+    "country": "pl",
+    "only_us": true,
+    "live_tracking": true,
+    "popularity": 1.3221,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS%": "5,00%",
+      "CPS% Bonus": "5,00%"
+    },
+    "okres": "1 - 60 miesięcy",
+    "kwota": "500 - 20000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "1384",
+    "name": "Wygodna pożyczka",
+    "category": "Pożyczka na raty",
+    "country": "pl",
+    "only_us": true,
+    "live_tracking": true,
+    "popularity": 0.359,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "50,00 PLN",
+      "CPS Bonus": "80,00 PLN"
+    },
+    "okres": "1 - 60 miesięcy",
+    "kwota": "500 - 20000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "1512",
+    "name": "OnlineGotowka",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 0.2768,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "152,00 PLN"
+    },
+    "okres": "7 - 65 dni",
+    "kwota": "700 - 15000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "1593",
+    "name": "Netcredit.pl - karta kredytowa",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 2.3874,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "120,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "500 - 10000 PLN",
+    "epc_7d": "0.17"
+  },
+  {
+    "id": "1602",
+    "name": "Oros.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 1.913,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "92,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "500 - 20000 PLN",
+    "epc_7d": "0.09"
+  },
+  {
+    "id": "1624",
+    "name": "eksprespozyczka.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": true,
+    "live_tracking": true,
+    "popularity": 1.055,
+    "model": "CPS",
+    "rates": {
+      "rejestracja konta": "0,00 PLN",
+      "CPS": "120,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "500 - 8000 PLN",
+    "epc_7d": "0.18"
+  },
+  {
+    "id": "1656",
+    "name": "Crezu.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 1.0631,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "180,00 PLN"
+    },
+    "okres": "15 - 60 dni",
+    "kwota": "100 - 5000 PLN",
+    "epc_7d": "0.21"
+  },
+  {
+    "id": "1686",
+    "name": "Minicredit.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 1.2188,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "145,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "500 - 9000 PLN",
+    "epc_7d": "0.45"
+  },
+  {
+    "id": "1785",
+    "name": "Youmoney.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 0.2961,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "105,00 PLN"
+    },
+    "okres": "15 - 60 dni",
+    "kwota": "100 - 10000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "1831",
+    "name": "Avinto.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 1.1845,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "200,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "500 - 5000 PLN",
+    "epc_7d": "0.11"
+  },
+  {
+    "id": "1835",
+    "name": "Creditu.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 0.837,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "117,60 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "1000 - 3000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "1882",
+    "name": "Halvo - karta kredytowa",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 1.7173,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "120,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "5000 - 10000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "1973",
+    "name": "Kredu.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": true,
+    "live_tracking": true,
+    "popularity": 1.5372,
+    "model": "CPS%",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS%": "5,00%",
+      "CPS Bonus": "80,00 PLN"
+    },
+    "okres": "30 - 30 dni",
+    "kwota": "100 - 5000 PLN",
+    "epc_7d": "0.12"
+  },
+  {
+    "id": "2017",
+    "name": "Solcredit.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 1.9965,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "192,00 PLN"
+    },
+    "okres": "3 - 30 dni",
+    "kwota": "100 - 30000 PLN",
+    "epc_7d": "0.21"
+  },
+  {
+    "id": "2025",
+    "name": "Lendero.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": false,
+    "popularity": 0.35,
+    "model": "CPS",
+    "rates": {
+      "wniosek": "0,00 PLN",
+      "CPA": "25,00 PLN",
+      "CPS": "188,00 PLN"
+    },
+    "okres": "30 - 61 dni",
+    "kwota": "300 - 6000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "2054",
+    "name": "easyPLN",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": false,
+    "popularity": 0.6201,
+    "model": "CPS",
+    "rates": {
+      "złożony wniosek": "0,00 PLN",
+      "CPS": "169,00 PLN"
+    },
+    "okres": "1 - ?? dni",
+    "kwota": "0 - ?? ??",
+    "epc_7d": "0.09"
+  },
+  {
+    "id": "2061",
+    "name": "Binixo",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": false,
+    "popularity": 0.091,
+    "model": "CPL",
+    "rates": {
+      "wysłany wniosek": "0,00 EUR",
+      "CPL": "2,00 EUR"
+    },
+    "okres": "1 - ?? dni",
+    "kwota": "0 - ?? ??",
+    "epc_7d": "1.15"
+  },
+  {
+    "id": "2097",
+    "name": "Cashtero",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": false,
+    "popularity": 0.0229,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "190,00 PLN"
+    },
+    "okres": "1 - ?? dni",
+    "kwota": "0 - ?? ??",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "2119",
+    "name": "Chwilowkionline24.pl",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 0.1175,
+    "model": "CPL",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPL": "20,00 PLN"
+    },
+    "okres": "61 - 90 dni",
+    "kwota": "50 - 2000 PLN",
+    "epc_7d": "1.52"
+  },
+  {
+    "id": "2170",
+    "name": "FinRada",
+    "category": "Chwilówka",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": true,
+    "popularity": 0.0566,
+    "model": "CPS",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPS": "160,00 PLN"
+    },
+    "okres": "1 - 120 dni",
+    "kwota": "100 - 150000 PLN",
+    "epc_7d": "0.00"
+  },
+  {
+    "id": "2313",
+    "name": "Cashtogo",
+    "category": "",
+    "country": "pl",
+    "only_us": false,
+    "live_tracking": false,
+    "popularity": 0.0876,
+    "model": "CPL",
+    "rates": {
+      "wysłany wniosek": "0,00 PLN",
+      "CPL": "20,00 PLN"
+    },
+    "okres": "1 - ?? miesięcy",
+    "kwota": "0 - ?? ??",
+    "epc_7d": "0.58"
+  }
+]

@@ -2,7 +2,7 @@
 
 > Podkategoria zestawienia B2B obejmująca oferty pożyczek dla firm z opcją zabezpieczenia nieruchomością (hipoteka) lub innym majątkiem.
 
-Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 ofert)](pozyczki-dla-firm.md) ([HTML](pozyczki-dla-firm/)).
+Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 ofert)](pozyczki-pozabankowe-dla-firm.md) ([HTML](pozyczki-pozabankowe-dla-firm/)).
 
 ## Bezpośredni finansujący (18)
 
@@ -15,7 +15,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 ofert)](pozycz
 - Zabezpieczenie: Bez hipoteki (Rozwój); hipoteka 70-90% LTV (CORE 70%, RENT MAX 75%, PRIME 90%); celowa wypłata do ZUS/US
 - Kto może wnioskować: JDG, sp. z o.o., S.A.; Rozwój: min. 6 mies. i 200 000 zł obrotu/sumy bilansowej; Hipoteka: nieruchomość mieszkalna lub komercyjna.
 - Uwagi: Cztery osobne produkty w jednej ofercie: pożyczka na rozwój (bez hipoteki), finansowanie pod nieruchomość (do 4 mln zł), pożyczka pomostowa na ZUS i podatki (środki trafiają bezpośrednio do urzędu) oraz faktoring/finansowanie kontraktów. Sprawdź zawsze warunki konkretnego wariantu w umowie.
-- Strona: https://www.pavenow.io/en/finansowanie/pozyczki-pavenow?utm_source=veryfin.pl&utm_medium=referral&utm_campaign=ranking
+- Strona: https://www.pavenow.io/en/finansowanie/pozyczki-pavenow
 
 ### NovaLend
 - Podmiot: NovaLend
@@ -26,7 +26,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 ofert)](pozycz
 - Zabezpieczenie: Dobierane indywidualnie (poręczenie, weksel, cesja, zastaw na majątku firmy)
 - Kto może wnioskować: JDG i spółki; min. 3 mies. działalności i obroty od 10 000 zł miesięcznie.
 - Uwagi: Weryfikacja obejmuje BIK, BIG InfoMonitor, KRD, ERIF, CEIDG/KRS oraz analizę rachunku Kontomatik. Decyzja do 24 h.
-- Strona: https://tracking.aff44.com/aff_c?offer_id=1971&aff_id=2570&aff_sub=2&source=net2
+- Strona: https://tracking.aff44.com/aff_c?offer_id=1971&aff_id=2570&aff_sub=2&source=pokredyt
 
 ### Noviti Finance
 - Podmiot: Noviti Finance
@@ -48,7 +48,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 ofert)](pozycz
 - Zabezpieczenie: Bez zabezpieczeń w Start/Rozwój; hipoteka do 70% LTV w wariancie hipotecznym
 - Kto może wnioskować: Pożyczka na start dostępna od 1. dnia JDG; Rozwój >12 mies.; Linia >24 mies.; Hipoteka od 1. dnia.
 - Uwagi: Cztery osobne produkty o różnych wymaganiach stażu i zabezpieczeń - nie łącz limitu 500 tys. zł z warunkami wariantu bez zabezpieczeń.
-- Strona: https://tracking.aff44.com/aff_c?offer_id=1986&aff_id=2570&aff_sub=2&source=net2
+- Strona: https://tracking.aff44.com/aff_c?offer_id=1986&aff_id=2570&aff_sub=2&source=pokredyt
 
 ### Horyzont Capital
 - Podmiot: Horyzont Capital
@@ -70,7 +70,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 ofert)](pozycz
 - Zabezpieczenie: Hipoteka do 70% LTV (mieszkanie, dom, lokal użytkowy, działka)
 - Kto może wnioskować: Firmy działające od min. 6 mies. po ocenie sytuacji i zabezpieczenia.
 - Uwagi: Hasło "0% odsetek" nie oznacza darmowej pożyczki - głównym kosztem jest prowizja. Zawsze ustal koszt ewentualnej prolongaty przed balonową spłatą.
-- Strona: https://tracking.aff44.com/aff_c?offer_id=1354&aff_id=2570&aff_sub=2&source=net2
+- Strona: https://tracking.aff44.com/aff_c?offer_id=1354&aff_id=2570&aff_sub=2&source=pokredyt
 
 ### Payflow Finanse
 - Podmiot: Payflow Finanse
@@ -273,7 +273,7 @@ Tak. Ponieważ JDG nie jest odrębną od właściciela osobą prawną, przedsię
 Może, jeśli dany finansujący obsługuje spółki i spełnione są warunki oceny. Konieczne jest sprawdzenie reprezentacji w KRS i umowie spółki oraz uzyskanie wymaganych uchwał lub zgód korporacyjnych. Jeśli zabezpieczenie ustanawia wspólnik lub osoba trzecia, dokumenty powinny jasno oddzielać ich rolę od długu spółki.
 
 ### Czy zabezpieczenie wystarczy, aby dostać finansowanie bez badania firmy?
-Nie należy tego zakładać. Odpowiedzialna ocena obejmuje także źródło spłaty, przepływy pieniężne, zadłużenie, cel finansowania i ryzyka prawne. Hasła reklamowe "bez zdolności" lub "bez BIK" nie oznaczają braku jakiejkolwiek weryfikacji.
+Nie należy tego zakładać. Odpowiedzialna ocena obejmuje także źródło spłaty, przepływy pieniężne, zadłużenie, cel finansowania i ryzyka prawne. Hasła reklamowe "bez zdolności" lub "bez BIK" nie oznaczają braku jakiejkolwiek weryfikacji. Przed złożeniem wniosku warto sprawdzić [darmowy zestaw danych z BIK (kopię RODO) oraz gotowy wzór wniosku](darmowy-raport-bik.md).
 
 ### Czy środki muszą być przeznaczone na działalność gospodarczą?
 W finansowaniu firmowym zazwyczaj wymagany jest cel gospodarczy, ale dokładny zakres wynika z konkretnej umowy. Niektóre produkty pozwalają na dowolny cel biznesowy, inne ograniczają go np. do zakupu urządzeń, towaru, spłaty zobowiązań lub realizacji kontraktu.
@@ -342,7 +342,7 @@ Dokumenty, bazy kredytowe, zaległości ZUS/US oraz czas potrzebny na finalizacj
 Dla firmy: dane rejestrowe (NIP, REGON, KRS/CEIDG), dokumenty księgowe lub sprawozdania, wyciągi bankowe, informacje o zobowiązaniach i cel finansowania. Dla nieruchomości: numer księgi wieczystej, dokument nabycia, wypis/wyrys z ewidencji gruntów, polisę ubezpieczeniową, ewentualne umowy najmu oraz aktualne saldo istniejących hipotek.
 
 ### Czy pożyczkodawca sprawdza BIK, KRD lub inne bazy?
-Część ofert deklaruje brak standardowego sprawdzenia wybranej bazy, ale nadal może analizować wyciągi bankowe, rejestry publiczne, postępowania sądowe, dokumenty księgowe lub inne bazy dłużników. Zapytaj wprost, jakie rejestry są weryfikowane.
+Część ofert deklaruje brak standardowego sprawdzenia wybranej bazy, ale nadal może analizować wyciągi bankowe, rejestry publiczne, postępowania sądowe, dokumenty księgowe lub inne bazy dłużników. Zapytaj wprost, jakie rejestry są weryfikowane - swoją historię prywatną w BIK sprawdzisz bezpłatnie dzięki [instrukcji i gotowemu wzorowi wniosku o darmowy raport BIK](darmowy-raport-bik.md).
 
 ### Czy zaległości wobec ZUS/US albo krótki staż firmy wykluczają finansowanie?
 Nie ma jednej zasady rynkowej. Część podmiotów dopuszcza zaległości (np. przy konsolidacji lub spłacie z pożyczki) oraz krótką historię działalności, o ile zabezpieczenie i plan spłaty są wiarygodne.

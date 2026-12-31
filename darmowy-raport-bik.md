@@ -1,16 +1,4 @@
-[Przejdź do treści głównej](#main-content)
-
-[KosztPożyczek](../)
-
-**Kalkulatory[Raport BIK](../darmowy-raport-bik/)[PESEL](../pesel-zastrzez-cofnij/)[Jak to działa](../jak-to-dziala/)[FAQ](../jak-to-dziala/#faq)[Kontakt](../kontakt/)[Darmowe chwilówki 0%](../)[Pożyczki pozabankowe](../pozyczki-pozabankowe/)[Pożyczki dla firm](../pozyczki-dla-firm/)Darmowy Raport BIK (kopia danych RODO)Standardowy komercyjny Raport BIK kosztuje zwykle 59 zł**. Zgodnie z art. 15 RODO możesz jednak raz na 6 miesięcy otrzymać bezpłatną kopię swoich danych zgromadzonych w BIK (0 zł).
-
-[Załóż bezpłatne konto w BIK](https://nowekonto.bik.pl/register/confirm-identity-method-selection/)[Przejdź do wzoru wniosku](#bik-wzor-wniosku)Przejście na nowekonto.bik.pl
-
-## [Bezpłatna kopia danych (RODO)](#bik-kopia-rodo)
-
-0,00 zł
-
-- Dostępna bezpłatnie co 6 miesięcy (art. 15 RODO).
+- [Przejdź do treści głównej](#main-content)[PoKredyt.NET](../)**Kalkulatory[Raport BIK](../darmowy-raport-bik/)[PESEL](../pesel-zastrzez-cofnij/)[Jak to działa](../jak-to-dziala/)[FAQ](../jak-to-dziala/#faq)[Kontakt](../kontakt/)[Pożyczki bankowe (23)](../)[Pożyczki SKOK (9)](../pozyczki-skok/)[Darmowe pożyczki 0% (12)](../darmowe-pozyczki-0/)[Pożyczki pozabankowe (77)](../pozyczki-pozabankowe/)Darmowy Raport BIK (kopia danych RODO)Standardowy komercyjny Raport BIK kosztuje zwykle 59 zł**. Zgodnie z art. 15 RODO możesz jednak raz na 6 miesięcy otrzymać bezpłatną kopię swoich danych zgromadzonych w BIK (0 zł).[Załóż bezpłatne konto w BIK](https://nowekonto.bik.pl/register/confirm-identity-method-selection/)[Przejdź do wzoru wniosku](#bik-wzor-wniosku)Przejście na nowekonto.bik.pl ## [Bezpłatna kopia danych (RODO)](#bik-kopia-rodo) 0,00 złDostępna bezpłatnie co 6 miesięcy (art. 15 RODO).
 - Zawiera aktywne i zamknięte kredyty, opóźnienia, zapytania i zgody.
 - Czas oczekiwania: ustawowo do 30 dni (zwykle w formie pliku PDF).
 - Nie zawiera oceny punktowej (scoringu) ani danych z BIG InfoMonitor.
@@ -54,16 +42,19 @@ Adres do korespondencji / e-mail konta BIK: [WPISZ E-MAIL]
 
 Wskazówka: jeśli w pobranej kopii zauważysz błędny zapis (np. spłacone zobowiązanie widnieje jako aktywne), skontaktuj się bezpośrednio z bankiem lub firmą pożyczkową, która przekazała dane do BIK - tylko ona może je skorygować.
 
-[KosztPożyczek](../)
+[PoKredyt.NET](../)
 
-Serwis ma wyłącznie charakter informacyjny i poglądowy. Nie udziela pożyczek, nie pośredniczy w zawieraniu umów kredytowych i nie stanowi doradztwa finansowego. Ostateczne parametry zobowiązania określa zawsze zewnętrzny pożyczkodawca.
+Serwis ma wyłącznie charakter informacyjny i poglądowy. Obejmuje zestawienia pożyczek i kredytów gotówkowych: bankowych (w tym banków spółdzielczych), w kasach SKOK oraz pozabankowych dla osób prywatnych i firm. Nie udziela pożyczek, nie pośredniczy w zawieraniu umów i nie stanowi doradztwa finansowego. Ostateczne warunki określa zawsze wybrana instytucja finansowa.
 
-Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże się z ryzykiem wysokich kosztów w przypadku nieterminowej spłaty.
+Ostrzeżenie: zaciąganie kredytów i pożyczek wiąże się z ryzykiem dodatkowych kosztów w przypadku nieterminowej spłaty lub niespełnienia warunków promocji.
 
 ## [Sekcje serwisu](#stopka-sekcje)
 
+- [Pożyczki bankowe](../)
+- [Pożyczki SKOK](../pozyczki-skok/)
+- [Darmowe pożyczki 0%](../darmowe-pozyczki-0/)
 - [Pożyczki pozabankowe](../pozyczki-pozabankowe/)
-- [Pożyczki dla firm](../pozyczki-dla-firm/)
+- [Pożyczki dla firm](../pozyczki-pozabankowe-dla-firm/)
 - [Kalkulatory (13)](../kalkulatory/)
 - [Darmowy Raport BIK](../darmowy-raport-bik/)
 - [PESEL - zastrzeż / cofnij](../pesel-zastrzez-cofnij/)
@@ -79,4 +70,4 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [Polityka cookies](../polityka-cookies/)
 - [Kontakt](../kontakt/)
 
-© 2026 KosztPożyczek
+© 2026 PoKredyt.NET

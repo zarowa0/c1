@@ -2,7 +2,7 @@
 
 ## [Baner zgody na pliki cookies nie jest wymagany](#cookies-baner)
 
-Serwis **KosztPożyczek** **nie zapisuje analitycznych, reklamowych ani śledzących plików cookies** w przeglądarce użytkownika, nie używa pikseli marketingowych ani narzędzi do profilowania zachowań. Z tego względu wyświetlanie banera zgody na pliki cookies nie jest obecnie wymagane przepisami prawa.
+Serwis **PoKredyt.NET** **nie zapisuje analitycznych, reklamowych ani śledzących plików cookies** w przeglądarce użytkownika, nie używa pikseli marketingowych ani narzędzi do profilowania zachowań. Z tego względu wyświetlanie banera zgody na pliki cookies nie jest obecnie wymagane przepisami prawa.
 
 ## [1. Jakie dane techniczne są wykorzystywane?](#cookies-dane-techniczne)
 
@@ -10,7 +10,7 @@ Filtrowanie oraz sortowanie zestawienia działają wyłącznie w pamięci bież�
 
 ## [2. Zewnętrzne strony po kliknięciu linku partnerskiego](#cookies-linki-zewnetrzne)
 
-Kliknięcie przycisku "Strona pożyczki" przenosi użytkownika poza serwis KosztPożyczek - do witryny zewnętrznej instytucji pożyczkowej lub sieci afiliacyjnej. Strony docelowe mogą stosować własne pliki cookies i mechanizmy analityczne. Ich zasady opisane są w politykach prywatności oraz cookies tych podmiotów.
+Kliknięcie przycisku "Strona oferty" lub "Strona pożyczki" przenosi użytkownika poza serwis PoKredyt.NET - do witryny zewnętrznego banku, SKOK-u, instytucji pożyczkowej lub sieci afiliacyjnej. Strony docelowe mogą stosować własne pliki cookies i mechanizmy analityczne. Ich zasady opisane są w politykach prywatności oraz cookies tych podmiotów.
 
 ## [3. Zmiany w przyszłości i ustawienia przeglądarki](#cookies-zmiany)
 

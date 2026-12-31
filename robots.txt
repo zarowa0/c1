@@ -1,4 +1,4 @@
-# KosztPożyczek - polityka dostępu dla robotów wyszukiwarek i crawlerów AI
+# PoKredyt.NET - polityka dostępu dla robotów wyszukiwarek i crawlerów AI
 # Tradycyjne roboty (w tym Googlebot) otrzymują pełny statyczny HTML.
 # Dla crawlerów AI dostępne są czyste lustra Markdown (*.md), llms.txt oraz llms-full.txt.
 
@@ -26,6 +26,6 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://twoja-domena.pl/sitemap.xml
-# AI index: https://twoja-domena.pl/llms.txt
-# Full text corpus: https://twoja-domena.pl/llms-full.txt
+Sitemap: https://pokredyt.net/sitemap.xml
+# AI index: https://pokredyt.net/llms.txt
+# Full text corpus: https://pokredyt.net/llms-full.txt
