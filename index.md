@@ -1,6 +1,6 @@
 # Pierwsza pożyczka 0% - porównanie 12 chwilówek i kosztów
 
-> KosztPożyczek - zestawienie informacyjne krótkoterminowych pożyczek 0% w Polsce. Zweryfikowano: 25.12.2026.
+> KosztPożyczek - zestawienie informacyjne krótkoterminowych pożyczek 0%. Zweryfikowano: 25.12.2026.
 
 Darmowa pożyczka (promocja "pierwsza pożyczka za darmo", RRSO 0%) to krótkoterminowa pożyczka pozabankowa dla nowych klientów, w której oddajesz dokładnie tyle, ile pożyczyłeś - bez odsetek i prowizji.
 
@@ -33,7 +33,6 @@ Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansow
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Finbo | Pośrednik + prawny pożyczkodawca PrimaStar | tylko 7 000 zł | 30 dni | 0,01 zł | 18-78 lat | Nie wskazano wymogu dokumentu | 20 000 zł |
 | Oros | Pożyczkodawca z pośrednictwem Fincapital | tylko 7 000 zł | 30 dni | 0,01 zł | 18-78 lat | Nie wskazano wymogu dokumentu | 20 000 zł |
-| Rodzinne Pożyczki | Pożyczkodawca bezpośredni | 300-3 000 zł | 61 dni | 0 zł | 19-71 lat | Nie wskazano wymogu dokumentu | 7 000 zł |
 | InstaFin | Pożyczkodawca bezpośredni | 1 100-5 000 zł | do 30 dni | 0 zł | 20-75 lat | Nie wskazano wymogu dokumentu | 9 000 zł |
 | Vivigo | Pożyczkodawca bezpośredni | 100-5 000 zł | 61 dni | 0,01 zł | od 18 lat | Nie wskazano wymogu dokumentu | 9 600 zł |
 | Pożyczka Plus | Pożyczkodawca + pośrednik obsługujący profil/wniosek | 2 100-8 000 zł | 30 dni | 0 zł | od 18 lat | Nie wskazano wymogu dokumentu | 20 000 zł |
@@ -41,6 +40,7 @@ Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansow
 | MiLoan | Pożyczkodawca bezpośredni | do 3 000 zł | 30 dni | 0 zł | od 21 lat | Nie wskazano wymogu dokumentu | 5 000 zł |
 | Smart Pożyczka | Pożyczkodawca + obsługa przez pośrednika | 2 100-8 000 zł | 65 dni | 0 zł | od 18 lat | Nie wskazano wymogu dokumentu | 20 000 zł |
 | Feniko | Pożyczkodawca bezpośredni | 300-3 000 zł | 61 dni | 0 zł | od 18 lat | Tak / może wymagać | 7 000 zł |
+| Rodzinne Pożyczki | Pożyczkodawca bezpośredni | 300-3 000 zł | 61 dni | 0 zł | 19-71 lat | Nie wskazano wymogu dokumentu | 7 000 zł |
 | Wonga | Pożyczkodawca bezpośredni | 100-6 000 zł | 61 dni | 0,10 zł | od 18 lat | Nie wskazano wymogu dokumentu | 9 600 zł |
 | Provident naChwile | Pożyczkodawca bezpośredni | 500-6 000 zł | 61 dni | 0 zł | od 18 lat | Tak / może wymagać | - |
 
@@ -70,7 +70,7 @@ Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansow
 - **Czas wypłaty:** Wypłata nawet w 15 minut od decyzji
 - **Spłata:** Przelew na konto wskazane w panelu
 - **Uwaga:** Darmowa promocja w praktyce tylko przy 7000 zł; Fincapital jest pośrednikiem, a pożyczkodawcą w dokumentach jest PrimaStar.
-- **Strona pożyczki:** https://www.finbo.pl/
+- **Strona pożyczki:** https://tracking.aff44.com/aff_c?offer_id=721&aff_id=2570&aff_sub=2&source=net2
 - **Źródło / regulamin:** https://www.finbo.pl/docs/Regulamin_Promocji_Pierwsza_Promocyjna_Pożyczka.pdf
 
 ### Oros - Pierwsza pożyczka promocyjna
@@ -97,8 +97,194 @@ Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansow
 - **Czas wypłaty:** Po decyzji; godzina zależy od sesji bankowych
 - **Spłata:** Przelew na rachunek / konto do spłaty
 - **Uwaga:** Darmowość nie obejmuje małych kwot: promocja 0% wymaga co najmniej 7 000 zł, a pierwsza pożyczka jest limitowana do 7 000 zł.
-- **Strona pożyczki:** https://www.oros.pl/pozyczka
+- **Strona pożyczki:** https://tracking.aff44.com/aff_c?offer_id=1602&aff_id=2570&aff_sub=2&source=net2
 - **Źródło / regulamin:** https://www.oros.pl/pytania-i-odpowiedzi
+
+### InstaFin - Pierwsza pożyczka promocyjna
+
+- **Model:** Pożyczkodawca bezpośredni
+- **Pożyczkodawca / podmiot prawny:** INSTAFIN Sp. z o.o. (KRS 0001155038)
+- **Operator / wniosek:** Wniosek przez serwis InstaFin (bez zewnętrznego pośrednika)
+- **Status oferty:** Aktywna od 01.09.2026; do odwołania
+- **Kwota promocyjna 0%:** 1 100-5 000 zł
+- **Okres spłaty:** do 30 dni (limit maksymalny)
+- **RRSO w promocji:** 0%
+- **Przykład 0%:** 5 000 zł na 30 dni, do spłaty 5 000 zł (koszt 0 zł)
+- **Opłata weryfikacyjna:** 0 zł (0 zł - logowanie do banku (opcjonalnie: Chroń PESEL 100 zł))
+- **Usługi opcjonalne:** Pakiet Chroń PESEL 100 zł - opcjonalny, nie jest kosztem pożyczki; zakup nie wpływa na decyzję
+- **Warunek 0%:** Pierwsza pożyczka w serwisie, wcześniej bez pożyczki promocyjnej; kwota wypłacona 1100-5000 zł; spłata najpóźniej w dniu wskazanym w umowie
+- **Konsekwencje opóźnienia:** Rabat 100% prowizji i odsetek jest anulowany; wracają standardowe koszty oraz mogą dojść odsetki za opóźnienie
+- **Przykład standardowy (poza promocją / kolejna):** 1000 / 30 dni, koszt 120,12 zł, RRSO 297,54% (przykład reprezentatywny z 05.03.2026)
+- **Kolejna pożyczka:** do 9 000 zł (RRSO: 297,54% (przykład reprezentatywny dla 1 000 zł / 30 dni))
+- **Wiek:** 20-75 lat
+- **Metoda weryfikacji:** Aktywna bankowość / potwierdzenie rachunku; wniosek online
+- **Dokumenty / dochód:** Bez standardowego zaświadczenia; deklaracja dochodu i pozytywna ocena
+- **Bazy / rejestry:** BIK oraz bazy informacji gospodarczej
+- **Godziny / obsługa:** Wniosek 24/7; obsługa klienta Pn-Pt 8:00-17:00
+- **Czas wypłaty:** Po pozytywnej decyzji przelew ekspresowy; czas zależny od banku
+- **Spłata:** Przelew na rachunek zgodnie z umową
+- **Uwaga:** Aktualny regulamin promocji obejmuje darmowy zakres 1 100-5 000 zł na maksymalnie 30 dni.
+- **Strona pożyczki:** https://tracking.aff44.com/aff_c?offer_id=2191&aff_id=2570&aff_sub=2&source=net2
+- **Źródło / regulamin:** https://instafin.pl/wp-content/uploads/2026/09/Regulamin-Promocji-Pierwsza-Pozyczka-Promocyjna-01.09.2026.pdf
+
+### Vivigo - Pierwsza pożyczka za darmo
+
+- **Model:** Pożyczkodawca bezpośredni
+- **Pożyczkodawca / podmiot prawny:** Soonly Finance Sp. z o.o. (KRS 0000418977)
+- **Operator / wniosek:** Brak - serwis pożyczkodawcy
+- **Status oferty:** Aktywna (przykład reprezentatywny z 01.10.2026)
+- **Kwota promocyjna 0%:** 100-5 000 zł
+- **Okres spłaty:** 61
+- **RRSO w promocji:** 0%
+- **Przykład 0%:** 5 000 zł na 61 dni, do spłaty 5 000 zł (koszt 0 zł)
+- **Opłata weryfikacyjna:** 0,01 zł (0,01 zł zwykły przelew lub 1 zł Autopay (opłata jest zwracana))
+- **Usługi opcjonalne:** Opłata rejestracyjna: 0,01 zł zwykłym przelewem lub 1 zł przez Autopay (opłata jest zwracana)
+- **Warunek 0%:** Pierwsza pożyczka dla nowego klienta; kwota do 5000 zł; okres 61 dni; terminowa spłata; pozytywna ocena zdolności kredytowej
+- **Konsekwencje opóźnienia:** Utrata warunków promocyjnych; koszty i odsetki naliczane zgodnie z umową
+- **Przykład standardowy (poza promocją / kolejna):** 6100 / 30 dni, koszt 732,41 zł, RRSO 297,32%; 6100 zł/30 dni, do spłaty 6832,41 zł
+- **Kolejna pożyczka:** do 9 600 zł (RRSO: 297,32%; przykład 6100 zł/30 dni: koszt 732,41 zł, do spłaty 6832,41 zł (stan 01.10.2026))
+- **Wiek:** od 18 lat
+- **Metoda weryfikacji:** Jednorazowy przelew weryfikacyjny 0,01 zł lub 1 zł przez Autopay (opłata jest zwracana)
+- **Dokumenty / dochód:** Bez zaświadczeń; dane o dochodzie i źródle dochodu w formularzu
+- **Bazy / rejestry:** BIK oraz ocena zdolności kredytowej
+- **Godziny / obsługa:** Wnioski online 24/7; Obsługa: dni robocze 8-22, soboty 9-17, niedziele handlowe 10-18
+- **Czas wypłaty:** Przykłady wskazują szybki przelew; czas indywidualny
+- **Spłata:** Przelew bankowy / panel klienta
+- **Uwaga:** Wnioski online można składać całodobowo; biuro obsługi klienta pracuje w wyznaczonych godzinach.
+- **Strona pożyczki:** https://doafftracking.tech/vivigo.pl/xyz/53807?d_pref=net2
+- **Źródło / regulamin:** https://www.vivigo.pl/pozyczka/gotowkowa
+
+### Pożyczka Plus - Pierwsza pożyczka za darmo
+
+- **Model:** Pożyczkodawca + pośrednik obsługujący profil/wniosek
+- **Pożyczkodawca / podmiot prawny:** Arena Finance Sp. z o.o. (KRS 0000617270; RIP000407)
+- **Operator / wniosek:** Aventus Group Sp. z o.o.
+- **Status oferty:** Aktywna
+- **Kwota promocyjna 0%:** 2 100-8 000 zł
+- **Okres spłaty:** 30
+- **RRSO w promocji:** 0%
+- **Przykład 0%:** 8 000 zł na 30 dni, do spłaty 8 000 zł (koszt 0 zł)
+- **Opłata weryfikacyjna:** 0 zł (0 zł - logowanie do banku (Kontomatik))
+- **Usługi opcjonalne:** Brak dodatkowych opłat; wymagane konto osobiste i weryfikacja
+- **Warunek 0%:** Pierwsza pożyczka nowego klienta, kwota objęta promocją 2100-8000 zł, 30 dni, pozytywna ocena zdolności kredytowej i terminowa spłata
+- **Konsekwencje opóźnienia:** Promocja może zostać anulowana; pożyczka wraca do standardowych kosztów, możliwe odsetki za opóźnienie
+- **Przykład standardowy (poza promocją / kolejna):** 8000 / 30 dni, koszt 960,91 zł, RRSO 297,52%; 8000 zł/30 dni, do spłaty 8960,91 zł
+- **Kolejna pożyczka:** do 20 000 zł (RRSO: 297,52%; przykład 8000 zł/30 dni: do spłaty 8960,91 zł)
+- **Wiek:** od 18 lat
+- **Metoda weryfikacji:** Weryfikacja danych; szczegółowa metoda zależna od procesu
+- **Dokumenty / dochód:** Dokumenty dochodowe mogą być wymagane przy określonej kwocie
+- **Bazy / rejestry:** BIK i bazy informacji gospodarczej
+- **Godziny / obsługa:** Wniosek online; szybka decyzja i wypłata po akceptacji
+- **Czas wypłaty:** Jednorazowo po 30 dniach
+- **Spłata:** Przelew na rachunek wskazany w umowie
+- **Uwaga:** Darmowy zakres wynosi 2 100-8 000 zł na 30 dni.
+- **Strona pożyczki:** https://tracking.aff44.com/aff_c?offer_id=20&aff_id=2570&aff_sub=2&source=net2
+- **Źródło / regulamin:** https://admin.pozyczkaplus.pl/images/Dokumenty/Regulamin_Promocji_za_0_PLUS.pdf
+
+### Kuki - Pierwsza promocyjna pożyczka
+
+- **Model:** Pośrednik + prawny pożyczkodawca Ducatos
+- **Pożyczkodawca / podmiot prawny:** Ducatos Sp. z o.o. (KRS 0000655385)
+- **Operator / wniosek:** Fincapital Sp. z o.o. (KRS 0000653383)
+- **Status oferty:** Aktywna
+- **Kwota promocyjna 0%:** tylko 7 000 zł
+- **Okres spłaty:** 30
+- **RRSO w promocji:** 0%
+- **Przykład 0%:** 7 000 zł na 30 dni, do spłaty 7 000 zł (koszt 0 zł)
+- **Opłata weryfikacyjna:** 0,01 zł (0,01 zł opłata rejestracyjna z konta osobistego)
+- **Usługi opcjonalne:** Opłata rejestracyjna 0,01 zł z własnego rachunku bankowego
+- **Warunek 0%:** Brak wcześniejszej pożyczki w Kuki; kwota co najmniej 7000 zł; pierwsza pożyczka max. 7000 zł; terminowa spłata; pozytywna ocena zdolności
+- **Konsekwencje opóźnienia:** Promocja zostaje anulowana; przy 7000 zł/30 dni przykład standardowy: 840,90 zł kosztu kredytu, 7840,90 zł do spłaty, poza ewentualnymi kosztami opóźnienia
+- **Przykład standardowy (poza promocją / kolejna):** 7000 / 30 dni, koszt 840,90 zł, RRSO 297,58%; 7000 zł/30 dni, do spłaty 7840,90 zł
+- **Kolejna pożyczka:** do 20 000 zł (RRSO: 297,58%; przykład 7000 zł/30 dni: koszt 840,90 zł, do spłaty 7840,90 zł)
+- **Wiek:** 18-78 lat
+- **Metoda weryfikacji:** Przelew rejestracyjny 0,01 zł z osobistego rachunku
+- **Dokumenty / dochód:** Oświadczenie o dochodach i zdolności kredytowej
+- **Bazy / rejestry:** Ocena zdolności kredytowej i weryfikacja rejestrów
+- **Godziny / obsługa:** Rejestracja 24h; wypłata nawet 24/7, decyzja zależna od weryfikacji
+- **Czas wypłaty:** Jednorazowo po 30 dniach
+- **Spłata:** Przelew na konto spłaty wskazane w panelu
+- **Uwaga:** Darmowa promocja działa tylko przy 7000 zł (próg min. 7000 zł i maks. pierwsza kwota 7000 zł). Fincapital jest pośrednikiem, nie pożyczkodawcą.
+- **Strona pożyczki:** https://tracking.aff44.com/aff_c?offer_id=359&aff_id=2570&aff_sub=2&source=net2
+- **Źródło / regulamin:** https://www.kuki.pl/docs/Regulamin_Promocji_Pierwsza_Promocyjna_Pożyczka.pdf
+
+### MiLoan - Pierwsza darmowa chwilówka
+
+- **Model:** Pożyczkodawca bezpośredni
+- **Pożyczkodawca / podmiot prawny:** MILOAN POLSKA Sp. z o.o. (KRS 0000613477)
+- **Operator / wniosek:** Brak - bezpośredni kredytodawca
+- **Status oferty:** Aktywna
+- **Kwota promocyjna 0%:** do 3 000 zł
+- **Okres spłaty:** 30
+- **RRSO w promocji:** 0%
+- **Przykład 0%:** 3 000 zł na 30 dni, do spłaty 3 000 zł (koszt 0 zł)
+- **Opłata weryfikacyjna:** 0 zł (0 zł - logowanie do banku (alternatywnie przelew 0,01 zł / 1 zł))
+- **Usługi opcjonalne:** Weryfikacja przez otwartą bankowość (Kontomatik / TransactionLink) lub przelew symboliczny
+- **Warunek 0%:** Pierwsza pożyczka dla nowego klienta; max. 3000 zł; spłata w 30 dni; min. 21 lat; dowód, własny rachunek, telefon, e-mail; pozytywna zdolność
+- **Konsekwencje opóźnienia:** Promocja może zostać anulowana nawet przy jednodniowym opóźnieniu; koszty i odsetki zgodnie z umową
+- **Kolejna pożyczka:** do 5 000 zł
+- **Wiek:** od 21 lat
+- **Metoda weryfikacji:** Otwarta bankowość (Kontomatik / TransactionLink) lub przelew weryfikacyjny z własnego konta
+- **Dokumenty / dochód:** Bez dokumentów dochodowych i wyciągów; dochód/źródło dochodu podawane we wniosku
+- **Bazy / rejestry:** BIK, ERIF, BIG InfoMonitor, KRD oraz platformy wymiany informacji pożyczkowej
+- **Godziny / obsługa:** Obsługa Pn-Pt 8:00-19:00; wniosek przez internet
+- **Czas wypłaty:** Decyzja nawet w kilkanaście minut; przelew do 7 dni roboczych zgodnie z formularzem informacyjnym
+- **Spłata:** Przelew na rachunek MILOAN POLSKA / panel klienta
+- **Uwaga:** Pierwsza pożyczka do 3 000 zł na 30 dni (wiek 21-75 lat). MiLoan Card to odrębny produkt kartowy.
+- **Strona pożyczki:** https://tracking.aff44.com/aff_c?offer_id=339&aff_id=2570&aff_sub=2&source=net2
+- **Źródło / regulamin:** https://miloan.pl/info
+
+### Smart Pożyczka - Pierwsza pożyczka za darmo
+
+- **Model:** Pożyczkodawca + obsługa przez pośrednika
+- **Pożyczkodawca / podmiot prawny:** LTU Finance Sp. z o.o. (KRS 0000611492; RIP000405)
+- **Operator / wniosek:** Aventus Group Sp. z o.o. obsługuje profil klienta i przesyła wniosek
+- **Status oferty:** Aktywna od 01.10.2026; do odwołania
+- **Kwota promocyjna 0%:** 2 100-8 000 zł
+- **Okres spłaty:** 65
+- **RRSO w promocji:** 0%
+- **Przykład 0%:** 8 000 zł na 65 dni, do spłaty 8 000 zł (koszt 0 zł)
+- **Opłata weryfikacyjna:** 0 zł (0 zł - logowanie do banku (Kontomatik; alternatywnie przelew 0,01 zł))
+- **Usługi opcjonalne:** Weryfikacja przez Kontomatik bez opłaty rejestracyjnej (opcjonalnie przelew 0,01 zł)
+- **Warunek 0%:** Pierwsza pożyczka promocyjna, wypłacona kwota 2100-8000 zł, maks. 65 dni, terminowa spłata; pozytywna ocena zdolności; brak niespłaconych zobowiązań wobec pożyczkodawcy i zaległości >6 miesięcy w innych zobowiązaniach; PESEL nie może być zastrzeżony
+- **Konsekwencje opóźnienia:** Promocja ulega anulowaniu; naliczane są koszty określone w umowie i odsetki za opóźnienie
+- **Przykład standardowy (poza promocją / kolejna):** 8000 / 30 dni, koszt 960,91 zł, RRSO 297,52% (przykład kolejnej pożyczki, 8000 zł/30 dni)
+- **Kolejna pożyczka:** do 20 000 zł (RRSO: 297,52% w przykładzie kolejnej pożyczki 8000 zł/30 dni na stronie)
+- **Wiek:** od 18 lat
+- **Metoda weryfikacji:** Kontomatik / natychmiastowa weryfikacja bankowa
+- **Dokumenty / dochód:** Dane dochodowe z oświadczenia; przy niewystarczających danych może być wymagane potwierdzenie dokumentami
+- **Bazy / rejestry:** Weryfikacja przez zaufanych dostawców i rejestry; dokładna lista w tym regulaminie niepełna
+- **Godziny / obsługa:** Wniosek online; serwis i rejestracja elektroniczna
+- **Czas wypłaty:** Szybka wypłata po akceptacji; brak gwarantowanego SLA w źródle
+- **Spłata:** Jednorazowo po 65 dniach
+- **Uwaga:** Zakres 2100-8000 zł i 65 dni potwierdzony; operator/pośrednik Aventus Group, prawny pożyczkodawca LTU Finance.
+- **Strona pożyczki:** https://tracking.aff44.com/aff_c?offer_id=18&aff_id=2570&aff_sub=2&source=net2
+- **Źródło / regulamin:** https://admin.smartpozyczka.pl/images/Dokumenty/Pierwsza_Pozyczka_Za_Darmo_SMART_LTU.pdf
+
+### Feniko - Pierwsza pożyczka jednoratalna
+
+- **Model:** Pożyczkodawca bezpośredni
+- **Pożyczkodawca / podmiot prawny:** Feniko Finanse Sp. z o.o. (KRS 0000752082)
+- **Operator / wniosek:** Sprzedaż przez stronę Feniko / kanał telefoniczny
+- **Status oferty:** Aktywna w ofercie online
+- **Kwota promocyjna 0%:** 300-3 000 zł
+- **Okres spłaty:** 61
+- **RRSO w promocji:** 0%
+- **Przykład 0%:** 3 000 zł na 61 dni, do spłaty 3 000 zł (koszt 0 zł)
+- **Opłata weryfikacyjna:** 0 zł (0 zł - logowanie do banku (Kontomatik))
+- **Warunek 0%:** Nowy pożyczkobiorca, pierwsza umowa; kwota 300-3000 zł (wielokrotność 100 zł), dokładnie 61 dni; pozytywna ocena zdolności kredytowej; dochód nieobciążony egzekucją
+- **Konsekwencje opóźnienia:** Warunki promocyjne mogą zostać anulowane; do zapłaty wracają koszty z umowy oraz odsetki za opóźnienie
+- **Kolejna pożyczka:** do 7 000 zł
+- **Wiek:** od 18 lat
+- **Metoda weryfikacji:** Weryfikacja danych/rachunku; online lub telefon
+- **Dokumenty / dochód:** Udokumentowany stały dochód (np. umowa o pracę, zlecenie, dzieło, emerytura lub renta)
+- **Bazy / rejestry:** BIK, KRD, ERIF, CRIF, KBIG
+- **Godziny / obsługa:** Wniosek online lub telefoniczny
+- **Czas wypłaty:** Wypłata nawet w kilkanaście minut po decyzji
+- **Spłata:** Jednorazowo po 61 dniach
+- **Uwaga:** Dedykowana strona promocji i regulamin wskazują zakres 300-3 000 zł na 61 dni; na części podstron pojawiają się inne limity (do 5 000 zł) - wiążącą kwotę pokazuje formularz umowy.
+- **Strona pożyczki:** https://tracking.aff44.com/aff_c?offer_id=158&aff_id=2570&aff_sub=2&source=net2
+- **Źródło / regulamin:** https://feniko.pl/build/documents/regulamin_promocji_masz_az_tyle.pdf
 
 ### Rodzinne Pożyczki - Pierwsza pożyczka za darmo
 
@@ -127,192 +313,6 @@ Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansow
 - **Strona pożyczki:** https://rodzinnepozyczki.pl/
 - **Źródło / regulamin:** https://rodzinnepozyczki.pl/
 
-### InstaFin - Pierwsza pożyczka promocyjna
-
-- **Model:** Pożyczkodawca bezpośredni
-- **Pożyczkodawca / podmiot prawny:** INSTAFIN Sp. z o.o. (KRS 0001155038)
-- **Operator / wniosek:** Wniosek przez serwis InstaFin (bez zewnętrznego pośrednika)
-- **Status oferty:** Aktywna od 01.09.2026; do odwołania
-- **Kwota promocyjna 0%:** 1 100-5 000 zł
-- **Okres spłaty:** do 30 dni (limit maksymalny)
-- **RRSO w promocji:** 0%
-- **Przykład 0%:** 5 000 zł na 30 dni, do spłaty 5 000 zł (koszt 0 zł)
-- **Opłata weryfikacyjna:** 0 zł (0 zł - logowanie do banku (opcjonalnie: Chroń PESEL 100 zł))
-- **Usługi opcjonalne:** Pakiet Chroń PESEL 100 zł - opcjonalny, nie jest kosztem pożyczki; zakup nie wpływa na decyzję
-- **Warunek 0%:** Pierwsza pożyczka w serwisie, wcześniej bez pożyczki promocyjnej; kwota wypłacona 1100-5000 zł; spłata najpóźniej w dniu wskazanym w umowie
-- **Konsekwencje opóźnienia:** Rabat 100% prowizji i odsetek jest anulowany; wracają standardowe koszty oraz mogą dojść odsetki za opóźnienie
-- **Przykład standardowy (poza promocją / kolejna):** 1000 / 30 dni, koszt 120,12 zł, RRSO 297,54% (przykład reprezentatywny z 05.03.2026)
-- **Kolejna pożyczka:** do 9 000 zł (RRSO: 297,54% (przykład reprezentatywny dla 1 000 zł / 30 dni))
-- **Wiek:** 20-75 lat
-- **Metoda weryfikacji:** Aktywna bankowość / potwierdzenie rachunku; wniosek online
-- **Dokumenty / dochód:** Bez standardowego zaświadczenia; deklaracja dochodu i pozytywna ocena
-- **Bazy / rejestry:** BIK oraz bazy informacji gospodarczej
-- **Godziny / obsługa:** Wniosek 24/7; obsługa klienta Pn-Pt 8:00-17:00
-- **Czas wypłaty:** Po pozytywnej decyzji przelew ekspresowy; czas zależny od banku
-- **Spłata:** Przelew na rachunek zgodnie z umową
-- **Uwaga:** Aktualny regulamin promocji obejmuje darmowy zakres 1 100-5 000 zł na maksymalnie 30 dni.
-- **Strona pożyczki:** https://instafin.pl/
-- **Źródło / regulamin:** https://instafin.pl/wp-content/uploads/2026/09/Regulamin-Promocji-Pierwsza-Pozyczka-Promocyjna-01.09.2026.pdf
-
-### Vivigo - Pierwsza pożyczka za darmo
-
-- **Model:** Pożyczkodawca bezpośredni
-- **Pożyczkodawca / podmiot prawny:** Soonly Finance Sp. z o.o. (KRS 0000418977)
-- **Operator / wniosek:** Brak - serwis pożyczkodawcy
-- **Status oferty:** Aktywna (przykład reprezentatywny z 01.10.2026)
-- **Kwota promocyjna 0%:** 100-5 000 zł
-- **Okres spłaty:** 61
-- **RRSO w promocji:** 0%
-- **Przykład 0%:** 5 000 zł na 61 dni, do spłaty 5 000 zł (koszt 0 zł)
-- **Opłata weryfikacyjna:** 0,01 zł (0,01 zł zwykły przelew lub 1 zł Autopay (opłata jest zwracana))
-- **Usługi opcjonalne:** Opłata rejestracyjna: 0,01 zł zwykłym przelewem lub 1 zł przez Autopay (opłata jest zwracana)
-- **Warunek 0%:** Pierwsza pożyczka dla nowego klienta; kwota do 5000 zł; okres 61 dni; terminowa spłata; pozytywna ocena zdolności kredytowej
-- **Konsekwencje opóźnienia:** Utrata warunków promocyjnych; koszty i odsetki naliczane zgodnie z umową
-- **Przykład standardowy (poza promocją / kolejna):** 6100 / 30 dni, koszt 732,41 zł, RRSO 297,32%; 6100 zł/30 dni, do spłaty 6832,41 zł
-- **Kolejna pożyczka:** do 9 600 zł (RRSO: 297,32%; przykład 6100 zł/30 dni: koszt 732,41 zł, do spłaty 6832,41 zł (stan 01.10.2026))
-- **Wiek:** od 18 lat
-- **Metoda weryfikacji:** Jednorazowy przelew weryfikacyjny 0,01 zł lub 1 zł przez Autopay (opłata jest zwracana)
-- **Dokumenty / dochód:** Bez zaświadczeń; dane o dochodzie i źródle dochodu w formularzu
-- **Bazy / rejestry:** BIK oraz ocena zdolności kredytowej
-- **Godziny / obsługa:** Wnioski online 24/7; Obsługa: dni robocze 8-22, soboty 9-17, niedziele handlowe 10-18
-- **Czas wypłaty:** Przykłady wskazują szybki przelew; czas indywidualny
-- **Spłata:** Przelew bankowy / panel klienta
-- **Uwaga:** Wnioski online można składać całodobowo; biuro obsługi klienta pracuje w wyznaczonych godzinach.
-- **Strona pożyczki:** https://www.vivigo.pl/pozyczka/pierwsza-pozyczka-za-darmo
-- **Źródło / regulamin:** https://www.vivigo.pl/pozyczka/gotowkowa
-
-### Pożyczka Plus - Pierwsza pożyczka za darmo
-
-- **Model:** Pożyczkodawca + pośrednik obsługujący profil/wniosek
-- **Pożyczkodawca / podmiot prawny:** Arena Finance Sp. z o.o. (KRS 0000617270; RIP000407)
-- **Operator / wniosek:** Aventus Group Sp. z o.o.
-- **Status oferty:** Aktywna
-- **Kwota promocyjna 0%:** 2 100-8 000 zł
-- **Okres spłaty:** 30
-- **RRSO w promocji:** 0%
-- **Przykład 0%:** 8 000 zł na 30 dni, do spłaty 8 000 zł (koszt 0 zł)
-- **Opłata weryfikacyjna:** 0 zł (0 zł - logowanie do banku (Kontomatik))
-- **Usługi opcjonalne:** Brak dodatkowych opłat; wymagane konto osobiste i weryfikacja
-- **Warunek 0%:** Pierwsza pożyczka nowego klienta, kwota objęta promocją 2100-8000 zł, 30 dni, pozytywna ocena zdolności kredytowej i terminowa spłata
-- **Konsekwencje opóźnienia:** Promocja może zostać anulowana; pożyczka wraca do standardowych kosztów, możliwe odsetki za opóźnienie
-- **Przykład standardowy (poza promocją / kolejna):** 8000 / 30 dni, koszt 960,91 zł, RRSO 297,52%; 8000 zł/30 dni, do spłaty 8960,91 zł
-- **Kolejna pożyczka:** do 20 000 zł (RRSO: 297,52%; przykład 8000 zł/30 dni: do spłaty 8960,91 zł)
-- **Wiek:** od 18 lat
-- **Metoda weryfikacji:** Weryfikacja danych; szczegółowa metoda zależna od procesu
-- **Dokumenty / dochód:** Dokumenty dochodowe mogą być wymagane przy określonej kwocie
-- **Bazy / rejestry:** BIK i bazy informacji gospodarczej
-- **Godziny / obsługa:** Wniosek online; szybka decyzja i wypłata po akceptacji
-- **Czas wypłaty:** Jednorazowo po 30 dniach
-- **Spłata:** Przelew na rachunek wskazany w umowie
-- **Uwaga:** Darmowy zakres wynosi 2 100-8 000 zł na 30 dni.
-- **Strona pożyczki:** https://pozyczkaplus.pl/pozyczki-przez-internet/pierwsza-pozyczka-za-darmo/
-- **Źródło / regulamin:** https://admin.pozyczkaplus.pl/images/Dokumenty/Regulamin_Promocji_za_0_PLUS.pdf
-
-### Kuki - Pierwsza promocyjna pożyczka
-
-- **Model:** Pośrednik + prawny pożyczkodawca Ducatos
-- **Pożyczkodawca / podmiot prawny:** Ducatos Sp. z o.o. (KRS 0000655385)
-- **Operator / wniosek:** Fincapital Sp. z o.o. (KRS 0000653383)
-- **Status oferty:** Aktywna
-- **Kwota promocyjna 0%:** tylko 7 000 zł
-- **Okres spłaty:** 30
-- **RRSO w promocji:** 0%
-- **Przykład 0%:** 7 000 zł na 30 dni, do spłaty 7 000 zł (koszt 0 zł)
-- **Opłata weryfikacyjna:** 0,01 zł (0,01 zł opłata rejestracyjna z konta osobistego)
-- **Usługi opcjonalne:** Opłata rejestracyjna 0,01 zł z własnego rachunku bankowego
-- **Warunek 0%:** Brak wcześniejszej pożyczki w Kuki; kwota co najmniej 7000 zł; pierwsza pożyczka max. 7000 zł; terminowa spłata; pozytywna ocena zdolności
-- **Konsekwencje opóźnienia:** Promocja zostaje anulowana; przy 7000 zł/30 dni przykład standardowy: 840,90 zł kosztu kredytu, 7840,90 zł do spłaty, poza ewentualnymi kosztami opóźnienia
-- **Przykład standardowy (poza promocją / kolejna):** 7000 / 30 dni, koszt 840,90 zł, RRSO 297,58%; 7000 zł/30 dni, do spłaty 7840,90 zł
-- **Kolejna pożyczka:** do 20 000 zł (RRSO: 297,58%; przykład 7000 zł/30 dni: koszt 840,90 zł, do spłaty 7840,90 zł)
-- **Wiek:** 18-78 lat
-- **Metoda weryfikacji:** Przelew rejestracyjny 0,01 zł z osobistego rachunku
-- **Dokumenty / dochód:** Oświadczenie o dochodach i zdolności kredytowej
-- **Bazy / rejestry:** Ocena zdolności kredytowej i weryfikacja rejestrów
-- **Godziny / obsługa:** Rejestracja 24h; wypłata nawet 24/7, decyzja zależna od weryfikacji
-- **Czas wypłaty:** Jednorazowo po 30 dniach
-- **Spłata:** Przelew na konto spłaty wskazane w panelu
-- **Uwaga:** Darmowa promocja działa tylko przy 7000 zł (próg min. 7000 zł i maks. pierwsza kwota 7000 zł). Fincapital jest pośrednikiem, nie pożyczkodawcą.
-- **Strona pożyczki:** https://www.kuki.pl/
-- **Źródło / regulamin:** https://www.kuki.pl/docs/Regulamin_Promocji_Pierwsza_Promocyjna_Pożyczka.pdf
-
-### MiLoan - Pierwsza darmowa chwilówka
-
-- **Model:** Pożyczkodawca bezpośredni
-- **Pożyczkodawca / podmiot prawny:** MILOAN POLSKA Sp. z o.o. (KRS 0000613477)
-- **Operator / wniosek:** Brak - bezpośredni kredytodawca
-- **Status oferty:** Aktywna
-- **Kwota promocyjna 0%:** do 3 000 zł
-- **Okres spłaty:** 30
-- **RRSO w promocji:** 0%
-- **Przykład 0%:** 3 000 zł na 30 dni, do spłaty 3 000 zł (koszt 0 zł)
-- **Opłata weryfikacyjna:** 0 zł (0 zł - logowanie do banku (alternatywnie przelew 0,01 zł / 1 zł))
-- **Usługi opcjonalne:** Weryfikacja przez otwartą bankowość (Kontomatik / TransactionLink) lub przelew symboliczny
-- **Warunek 0%:** Pierwsza pożyczka dla nowego klienta; max. 3000 zł; spłata w 30 dni; min. 21 lat; dowód, własny rachunek, telefon, e-mail; pozytywna zdolność
-- **Konsekwencje opóźnienia:** Promocja może zostać anulowana nawet przy jednodniowym opóźnieniu; koszty i odsetki zgodnie z umową
-- **Kolejna pożyczka:** do 5 000 zł
-- **Wiek:** od 21 lat
-- **Metoda weryfikacji:** Otwarta bankowość (Kontomatik / TransactionLink) lub przelew weryfikacyjny z własnego konta
-- **Dokumenty / dochód:** Bez dokumentów dochodowych i wyciągów; dochód/źródło dochodu podawane we wniosku
-- **Bazy / rejestry:** BIK, ERIF, BIG InfoMonitor, KRD oraz platformy wymiany informacji pożyczkowej
-- **Godziny / obsługa:** Obsługa Pn-Pt 8:00-19:00; wniosek przez internet
-- **Czas wypłaty:** Decyzja nawet w kilkanaście minut; przelew do 7 dni roboczych zgodnie z formularzem informacyjnym
-- **Spłata:** Przelew na rachunek MILOAN POLSKA / panel klienta
-- **Uwaga:** Pierwsza pożyczka do 3 000 zł na 30 dni (wiek 21-75 lat). MiLoan Card to odrębny produkt kartowy.
-- **Strona pożyczki:** https://miloan.pl/static/darmowe-chwilowki
-- **Źródło / regulamin:** https://miloan.pl/info
-
-### Smart Pożyczka - Pierwsza pożyczka za darmo
-
-- **Model:** Pożyczkodawca + obsługa przez pośrednika
-- **Pożyczkodawca / podmiot prawny:** LTU Finance Sp. z o.o. (KRS 0000611492; RIP000405)
-- **Operator / wniosek:** Aventus Group Sp. z o.o. obsługuje profil klienta i przesyła wniosek
-- **Status oferty:** Aktywna od 01.10.2026; do odwołania
-- **Kwota promocyjna 0%:** 2 100-8 000 zł
-- **Okres spłaty:** 65
-- **RRSO w promocji:** 0%
-- **Przykład 0%:** 8 000 zł na 65 dni, do spłaty 8 000 zł (koszt 0 zł)
-- **Opłata weryfikacyjna:** 0 zł (0 zł - logowanie do banku (Kontomatik; alternatywnie przelew 0,01 zł))
-- **Usługi opcjonalne:** Weryfikacja przez Kontomatik bez opłaty rejestracyjnej (opcjonalnie przelew 0,01 zł)
-- **Warunek 0%:** Pierwsza pożyczka promocyjna, wypłacona kwota 2100-8000 zł, maks. 65 dni, terminowa spłata; pozytywna ocena zdolności; brak niespłaconych zobowiązań wobec pożyczkodawcy i zaległości >6 miesięcy w innych zobowiązaniach; PESEL nie może być zastrzeżony
-- **Konsekwencje opóźnienia:** Promocja ulega anulowaniu; naliczane są koszty określone w umowie i odsetki za opóźnienie
-- **Przykład standardowy (poza promocją / kolejna):** 8000 / 30 dni, koszt 960,91 zł, RRSO 297,52% (przykład kolejnej pożyczki, 8000 zł/30 dni)
-- **Kolejna pożyczka:** do 20 000 zł (RRSO: 297,52% w przykładzie kolejnej pożyczki 8000 zł/30 dni na stronie)
-- **Wiek:** od 18 lat
-- **Metoda weryfikacji:** Kontomatik / natychmiastowa weryfikacja bankowa
-- **Dokumenty / dochód:** Dane dochodowe z oświadczenia; przy niewystarczających danych może być wymagane potwierdzenie dokumentami
-- **Bazy / rejestry:** Weryfikacja przez zaufanych dostawców i rejestry; dokładna lista w tym regulaminie niepełna
-- **Godziny / obsługa:** Wniosek online; serwis i rejestracja elektroniczna
-- **Czas wypłaty:** Szybka wypłata po akceptacji; brak gwarantowanego SLA w źródle
-- **Spłata:** Jednorazowo po 65 dniach
-- **Uwaga:** Zakres 2100-8000 zł i 65 dni potwierdzony; operator/pośrednik Aventus Group, prawny pożyczkodawca LTU Finance.
-- **Strona pożyczki:** https://smartpozyczka.pl/pozyczki-online/pierwsza-pozyczka-za-darmo/
-- **Źródło / regulamin:** https://admin.smartpozyczka.pl/images/Dokumenty/Pierwsza_Pozyczka_Za_Darmo_SMART_LTU.pdf
-
-### Feniko - Pierwsza pożyczka jednoratalna
-
-- **Model:** Pożyczkodawca bezpośredni
-- **Pożyczkodawca / podmiot prawny:** Feniko Finanse Sp. z o.o. (KRS 0000752082)
-- **Operator / wniosek:** Sprzedaż przez stronę Feniko / kanał telefoniczny
-- **Status oferty:** Aktywna w ofercie online
-- **Kwota promocyjna 0%:** 300-3 000 zł
-- **Okres spłaty:** 61
-- **RRSO w promocji:** 0%
-- **Przykład 0%:** 3 000 zł na 61 dni, do spłaty 3 000 zł (koszt 0 zł)
-- **Opłata weryfikacyjna:** 0 zł (0 zł - logowanie do banku (Kontomatik))
-- **Warunek 0%:** Nowy pożyczkobiorca, pierwsza umowa; kwota 300-3000 zł (wielokrotność 100 zł), dokładnie 61 dni; pozytywna ocena zdolności kredytowej; dochód nieobciążony egzekucją
-- **Konsekwencje opóźnienia:** Warunki promocyjne mogą zostać anulowane; do zapłaty wracają koszty z umowy oraz odsetki za opóźnienie
-- **Kolejna pożyczka:** do 7 000 zł
-- **Wiek:** od 18 lat
-- **Metoda weryfikacji:** Weryfikacja danych/rachunku; online lub telefon
-- **Dokumenty / dochód:** Udokumentowany stały dochód (np. umowa o pracę, zlecenie, dzieło, emerytura lub renta)
-- **Bazy / rejestry:** BIK, KRD, ERIF, CRIF, KBIG
-- **Godziny / obsługa:** Wniosek online lub telefoniczny
-- **Czas wypłaty:** Wypłata nawet w kilkanaście minut po decyzji
-- **Spłata:** Jednorazowo po 61 dniach
-- **Uwaga:** Dedykowana strona promocji i regulamin wskazują zakres 300-3 000 zł na 61 dni; na części podstron pojawiają się inne limity (do 5 000 zł) - wiążącą kwotę pokazuje formularz umowy.
-- **Strona pożyczki:** https://feniko.pl/pierwsza-pozyczka-za-darmo
-- **Źródło / regulamin:** https://feniko.pl/build/documents/regulamin_promocji_masz_az_tyle.pdf
-
 ### Wonga - Pierwsza pożyczka krótkoterminowa
 
 - **Model:** Pożyczkodawca bezpośredni
@@ -336,7 +336,7 @@ Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansow
 - **Czas wypłaty:** Szybka wypłata po akceptacji; zależy od banku
 - **Spłata:** Przelew na indywidualny rachunek wskazany w umowie
 - **Uwaga:** Potwierdzone aktualnie: 100-6000 zł / 61 dni; weryfikacja tożsamości przez bankowość lub przelew 10 gr.
-- **Strona pożyczki:** https://www.wonga.pl/okazje/
+- **Strona pożyczki:** https://tracking.aff44.com/aff_c?offer_id=28&aff_id=2570&aff_sub=2&source=net2
 - **Źródło / regulamin:** https://www.wonga.pl/pomoc
 
 ### Provident naChwile - Pożyczka krótkoterminowa naChwile
@@ -368,14 +368,14 @@ Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansow
 
 Serwisy przekazujące wniosek do podmiotów trzecich - nie gwarantują własnej pożyczki 0%.
 
-- **Modna Pożyczka** (Pośrednik) - Warunki, pożyczkodawca, kwota do wypłaty i RRSO zależne od partnera; weryfikacja zwykle przelewem 0,01 zł lub przez Kontomatik. Gwarancja własnego 0%: Nie. Uwaga: Serwis pośrednictwa - umowa i parametry ustalane są z wybranym partnerem. (https://modnapozyczka.pl/)
+- **Modna Pożyczka** (Pośrednik) - Warunki, pożyczkodawca, kwota do wypłaty i RRSO zależne od partnera; weryfikacja zwykle przelewem 0,01 zł lub przez Kontomatik. Gwarancja własnego 0%: Nie. Uwaga: Serwis pośrednictwa - umowa i parametry ustalane są z wybranym partnerem. (https://tracking.aff44.com/aff_c?offer_id=99&aff_id=2570&aff_sub=2&source=net2)
 - **OnlinePożyczka.pl** (Pośrednik) - Jedna aplikacja przekazywana do wielu partnerów; finalny kredytodawca i warunki zależą od oferty partnera Gwarancja własnego 0%: Nie. Uwaga: Weryfikować konkretną umowę i pożyczkodawcę przed porównaniem (https://onlinepozyczka.pl/)
-- **SolCredit** (Pośrednik) - Zakres 1 000-30 000 zł oraz okres 91-120 dni; koszt zależy od wybranego pożyczkodawcy. Gwarancja własnego 0%: Nie. Uwaga: Tylko lista partnerów / porównywarka, bez własnego RRSO (https://solcredit.pl/)
-- **Finpug** (Pośrednik / porównywarka) - Oferta dopasowywana automatycznie; koszty i pożyczkodawca zależą od partnera Gwarancja własnego 0%: Nie. Uwaga: Serwis pośrednictwa - parametry i koszty zależą od finalnego pożyczkodawcy. (https://finpug.pl/)
-- **Crezu** (Pośrednik) - Kwoty 100-10 000 zł na 15-60 dni; rzeczywisty zakres zależy od partnera. Gwarancja własnego 0%: Nie. Uwaga: Porównywać dopiero po uzyskaniu oferty partnera (https://crezu.pl/)
-- **Cashtero** (Pośrednik) - Zakres 100-10 000 zł na 61-90 dni; koszty zależne od partnera. Gwarancja własnego 0%: Nie. Uwaga: Serwis pośredniczy, nie udziela jednej własnej chwilówki (https://cashtero.pl/)
-- **Zaimoo** (Pośrednik / agregator) - Do 5 000 zł na 30 dni; konkretna oferta zależy od partnera. Gwarancja własnego 0%: Nie. Uwaga: Wymaga weryfikacji nazwy kredytodawcy i finalnego formularza (https://zaimoo.pl/)
-- **Payto** (Porównywarka / agregator) - Operator: Hype Marketing Sp. z o.o. (KRS 0000803099). Suwak 100-80 000 zł, 1-120 mies.; koszt i kredytodawca zależą od partnera. Gwarancja własnego 0%: Nie. Uwaga: Nie traktować hasła "od 0%" jako gwarancji darmowej chwilówki (https://payto.pl/)
+- **SolCredit** (Pośrednik) - Zakres 1 000-30 000 zł oraz okres 91-120 dni; koszt zależy od wybranego pożyczkodawcy. Gwarancja własnego 0%: Nie. Uwaga: Tylko lista partnerów / porównywarka, bez własnego RRSO (https://tracking.aff44.com/aff_c?offer_id=2017&aff_id=2570&aff_sub=2&source=net2)
+- **Finpug** (Pośrednik / porównywarka) - Oferta dopasowywana automatycznie; koszty i pożyczkodawca zależą od partnera Gwarancja własnego 0%: Nie. Uwaga: Serwis pośrednictwa - parametry i koszty zależą od finalnego pożyczkodawcy. (https://tracking.aff44.com/aff_c?offer_id=2149&aff_id=2570&aff_sub=2&source=net2)
+- **Crezu** (Pośrednik) - Kwoty 100-10 000 zł na 15-60 dni; rzeczywisty zakres zależy od partnera. Gwarancja własnego 0%: Nie. Uwaga: Porównywać dopiero po uzyskaniu oferty partnera (https://tracking.aff44.com/aff_c?offer_id=1656&aff_id=2570&aff_sub=2&source=net2)
+- **Cashtero** (Pośrednik) - Zakres 100-10 000 zł na 61-90 dni; koszty zależne od partnera. Gwarancja własnego 0%: Nie. Uwaga: Serwis pośredniczy, nie udziela jednej własnej chwilówki (https://tracking.aff44.com/aff_c?offer_id=2097&aff_id=2570&aff_sub=2&source=net2)
+- **Zaimoo** (Pośrednik / agregator) - Do 5 000 zł na 30 dni; konkretna oferta zależy od partnera. Gwarancja własnego 0%: Nie. Uwaga: Wymaga weryfikacji nazwy kredytodawcy i finalnego formularza (https://doafftracking.tech/zaimoo.pl/xyz/56896?d_pref=net2)
+- **Payto** (Porównywarka / agregator) - Operator: Hype Marketing Sp. z o.o. (KRS 0000803099). Suwak 100-80 000 zł, 1-120 mies.; koszt i kredytodawca zależą od partnera. Gwarancja własnego 0%: Nie. Uwaga: Nie traktować hasła "od 0%" jako gwarancji darmowej chwilówki (https://tmlead.pl/redirect/541_3126)
 
 ## Pozycje wykluczone z zestawienia 0% (8)
 
@@ -408,26 +408,6 @@ Serwisy przekazujące wniosek do podmiotów trzecich - nie gwarantują własnej 
 - **Odrębne produkty:** Eliminuje mylące porównania Jak porównywać: Karty kredytowe, limity odnawialne, raty oraz kredyty z 0% odsetek lecz płatną prowizją nie należą do rankingu darmowych chwilówek.
 
 ## Ogólne pytania i odpowiedzi (FAQ)
-
-### Jaki to model biznesowy? Na czym zarabiacie?
-
-Korzystanie z serwisu jest bezpłatne. Serwis utrzymuje się z prowizji z linków partnerskich prowadzących do stron pożyczkodawców, przy czym nie wpływa to na koszt ani warunki pożyczki dla użytkownika.
-
-### Czy wypłacacie pożyczkę?
-
-Nie. KosztPożyczek jest serwisem informacyjnym i porównywarką - nie udziela pożyczek, nie przyjmuje wniosków ani nie wypłaca pieniędzy. Udostępnia zestawienia ofert, kalkulatory finansowe, poradniki i wzory wniosków, a umowę zawierasz i środki otrzymujesz bezpośrednio od wybranej instytucji pożyczkowej.
-
-### Gdzie najlepiej wziąć pożyczkę?
-
-Nie ma jednej oferty najlepszej dla każdego. Warto porównać dostępne parametry, odwiedzić kilka stron pożyczkodawców i zestawić kwotę, okres spłaty, sposób weryfikacji oraz warunki umowy - dzięki temu możesz realnie zaoszczędzić na kosztach pożyczki i uniknąć niespodzianek.
-
-### Przejdę na stronę pożyczkodawcy i co dalej?
-
-Na stronie wybranego pożyczkodawcy wybierasz kwotę oraz okres spłaty, wypełniasz krótki formularz online i potwierdzasz tożsamość (najczęściej przez logowanie do banku lub symboliczny przelew weryfikacyjny). Po sprawdzeniu zdolności kredytowej otrzymujesz decyzję oraz formularz umowy do zapoznania i akceptacji, a po zatwierdzeniu środki trafiają na Twoje konto bankowe.
-
-### Czy moje dane są bezpieczne?
-
-W tym serwisie nie zakładasz konta, nie podajesz numeru PESEL ani danych bankowych i nie składasz wniosku pożyczkowego. Kalkulatory działają lokalnie w przeglądarce bez wysyłania kwot na serwer, połączenie jest szyfrowane przez HTTPS, a dane osobowe potrzebne do zawarcia umowy przekazujesz dopiero bezpośrednio wybranemu pożyczkodawcy na jego stronie.
 
 ### Kiedy pierwsza pożyczka faktycznie ma koszt 0 zł i RRSO 0%?
 

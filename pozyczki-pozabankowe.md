@@ -1,6 +1,6 @@
 # Pożyczki pozabankowe - katalog firm, pośredników i agregatorów
 
-> Zestawienie wyłącznie rynku pożyczek pozabankowych w Polsce z podziałem na bezpośrednich pożyczkodawców, pośredników oraz agregatory ofert.
+> Zestawienie wyłącznie rynku pożyczek pozabankowych z podziałem na bezpośrednich pożyczkodawców, pośredników oraz agregatory ofert.
 
 Podkategorie pożyczek pozabankowych:
 - [Chwilówki (49 ofert)](chwilowki.md) ([HTML](chwilowki/))
@@ -22,7 +22,7 @@ Podkategorie pożyczek pozabankowych:
 - **Powiązane marki:** Vivigo (krótkoterminowa), dawniej Zaplo
 - **Przykład kosztów:** 4 300 zł / 6 rat po 844,77 zł; łącznie 5 068,59 zł, koszt 768,59 zł, RRSO 77,8%. Wariant kalkulatora: 9 600 zł / 12 mies., łącznie 11 999,98 zł, RRSO 53,10%.
 - **Uwagi:** Pożyczka ratalna Soonly Finance (ul. Żwirki i Wigury 16c, 02-092 Warszawa; dawniej marka Zaplo). Zwrotna opłata rejestracyjna 0,01 zł.
-- **Strona:** https://www.viviraty.pl/
+- **Strona:** https://far.produktyfinansowe.pl/e/lead/1182?source=net2
 
 ### AlfaKredyt
 
@@ -33,7 +33,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 7-30 dni
 - **Przykład kosztów:** Kalkulator: 5 000 zł / 30 dni, prowizja 540,42 zł, odsetki 59,58 zł, koszt 600,00 zł, do spłaty 5 600,00 zł, RRSO 297,03%.
 - **Uwagi:** Obecnie markę obsługuje Rupi Finance Sp. z o.o. (NIP 5272880319, al. Jana Pawła II 27, 00-867 Warszawa; tel. 22 100 66 33) - to odrębna spółka od dawnej ALFAKREDYT Sp. z o.o. (RIP000156 wykreślonej z KNF). Weryfikacja: przelew 0,01 zł lub TransactionLink.
-- **Strona:** https://www.alfakredyt.pl/
+- **Strona:** https://doafftracking.tech/alfakredyt.pl/xyz/39929?d_pref=net2
 
 ### Provident Polska (naCoDzień)
 
@@ -45,7 +45,7 @@ Podkategorie pożyczek pozabankowych:
 - **Powiązane marki:** Provident naChwile (osobny produkt krótkoterminowy)
 - **Przykład kosztów:** 9 300 zł / 24 mies.: 23 raty po 499,79 zł i ostatnia 499,69 zł; łącznie 11 994,86 zł, koszt 2 694,86 zł, RRSO 29%.
 - **Uwagi:** Klasyczna pożyczka ratalna online i z opcją doradcy. Ostateczne warunki zależą od oceny zdolności kredytowej i wybranego kanału.
-- **Strona:** https://www.provident.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1769&aff_id=2570&aff_sub=2&source=net2
 
 ### Provident naChwile
 
@@ -68,7 +68,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 61 dni lub 3-48 mies.
 - **Przykład kosztów:** Ratalna: 6 000 zł / 41 rat po 183 zł i ostatnia 204,83 zł, łącznie 10 407,83 zł, RRSO 73,69%. Krótkoterminowa: 1 000 zł / 61 dni, RRSO 0% dla nowych klientów.
 - **Uwagi:** Dwa odrębne produkty jednego pożyczkodawcy: pożyczka krótkoterminowa (z promocją 0% dla nowych klientów) oraz dłuższa pożyczka ratalna.
-- **Strona:** https://www.wonga.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=28&aff_id=2570&aff_sub=2&source=net2
 
 ### Smartney
 
@@ -79,7 +79,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 12-120 mies.
 - **Przykład kosztów:** Produkt DaSię Więcej: 105 277,78 zł / 112 mies., łącznie 203 951,62 zł, koszt 98 673,84 zł, RRSO 17,11%.
 - **Uwagi:** Segment wysokich kwot i długiego okresu spłaty. Zakres kwot i okresów pochodzi z oficjalnej karty produktu, a nie z szerszych przedziałów sieci afiliacyjnych.
-- **Strona:** https://www.smartney.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1203&aff_id=2570&aff_sub=2&source=net2
 
 ### SuperGrosz
 
@@ -91,7 +91,7 @@ Podkategorie pożyczek pozabankowych:
 - **Obsługa / partnerzy:** Pośrednik w procesie: Infostom Sp. z o.o.
 - **Przykład kosztów:** 4 500 zł / 42 mies.: z upustem za terminowość RRSO 19,61% (koszt 2 283,54 zł, łącznie 6 783,54 zł); bez upustu RRSO 31,05% (koszt 4 307,31 zł, łącznie 8 807,31 zł).
 - **Uwagi:** Kredytodawcą w formularzu jest AIQLABS Sp. z o.o. Wysokość RRSO zależy od spełnienia warunków upustu za terminową spłatę. Warianty "krótki/długi wniosek" dotyczą tego samego produktu.
-- **Strona:** https://supergrosz.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1780&aff_id=2570&aff_sub=2&source=net2
 
 ### Aasa Polska
 
@@ -103,7 +103,7 @@ Podkategorie pożyczek pozabankowych:
 - **Powiązane marki:** Ratka.pl (pośrednik kierujący do Aasa Polska)
 - **Przykład kosztów:** Wariant Pożyczka Plus: 9 700 zł / 36 mies., łącznie 15 932,41 zł, RRSO 40,77% (obejmuje pakiet usług dodatkowych 3 350 zł).
 - **Uwagi:** Sprawdź w formularzu, czy pakiet usług dodatkowych jest opcjonalny w wybranym wariancie. Marka Ratka.pl nie jest odrębnym pożyczkodawcą.
-- **Strona:** https://www.aasa.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=665&aff_id=2570&aff_sub=2&source=net2
 
 ### Opena
 
@@ -113,7 +113,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 2 000-30 000 zł
 - **Okres spłaty:** 12 lub 42 mies.
 - **Uwagi:** Pożyczka ratalna online udzielana przez Paytree S.A. z siedzibą w Gdańsku (wpis w Rejestrze Instytucji Pożyczkowych KNF). Ostateczne koszty zależą od kalkulacji w formularzu.
-- **Strona:** https://opena.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1850&aff_id=2570&aff_sub=2&source=net2
 
 ### KredytOK
 
@@ -124,7 +124,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 6-36 mies. (ratalna)
 - **Przykład kosztów:** Ratalna: 5 000 zł / 24 mies., RRSO 47,17%. Dla pożyczki jednoratalnej publikowane jest odrębne RRSO 120,06%.
 - **Uwagi:** Dwa osobne produkty spółki Capital Service S.A. (wpisanej również jako Mała Instytucja Płatnicza). Należy oceniać wariant jednoratalny i ratalny oddzielnie.
-- **Strona:** https://www.kredytok.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1958&aff_id=2570&aff_sub=2&source=net2
 
 ### Finbo
 
@@ -137,7 +137,7 @@ Podkategorie pożyczek pozabankowych:
 - **Powiązane marki:** Wspólny pośrednik Fincapital z Kuki i Oros (odrębni kredytodawcy)
 - **Przykład kosztów:** Standardowy przykład: 7 000 zł / 30 dni, koszt 840,90 zł, łącznie 7 840,90 zł, RRSO 297,58%. Pierwsza pożyczka 7 000 zł dostępna z RRSO 0%.
 - **Uwagi:** Prawnym kredytodawcą w umowie jest PrimaStar Sp. z o.o., a Fincapital obsługuje wniosek jako pośrednik. Promocja 0% obejmuje wyłącznie kwotę 7 000 zł.
-- **Strona:** https://www.finbo.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=721&aff_id=2570&aff_sub=2&source=net2
 
 ### Oros
 
@@ -150,18 +150,7 @@ Podkategorie pożyczek pozabankowych:
 - **Powiązane marki:** Wspólny pośrednik Fincapital z Finbo i Kuki (odrębni kredytodawcy)
 - **Przykład kosztów:** Standardowy przykład: 7 000 zł / 30 dni, koszt 840,90 zł, łącznie 7 840,90 zł, RRSO 297,58%. Pierwsza pożyczka 7 000 zł dostępna z RRSO 0%.
 - **Uwagi:** Odrębna spółka pożyczkowa (Talaros Sp. z o.o.) korzystająca z obsługi pośrednika Fincapital. Darmowość w promocji 0% działa od progu 7 000 zł.
-- **Strona:** https://www.oros.pl/
-
-### Rodzinne Pożyczki
-
-- **Rola:** Pożyczkodawca bezpośredni
-- **Produkt:** Chwilówka
-- **Podmiot / operator:** Rodzinne Pożyczki Sp. z o.o. (KRS 0000777494, RIP000462)
-- **Kwota:** 300-3 000 zł (0%) / do 7 000 zł (kolejna)
-- **Okres spłaty:** do 61 dni (pierwsza)
-- **Przykład kosztów:** Pierwsza pożyczka: 3 000 zł / 61 dni, koszt 0 zł, do spłaty 3 000 zł, RRSO 0%. Kolejna pożyczka na 30 dni: RRSO ok. 297%.
-- **Uwagi:** Bezpośredni pożyczkodawca z Krakowa (ul. Rynek Główny 28; tel. +48 609 913 913). Weryfikacja bezpłatnie przez Kontomatik, wiek 19-71 lat.
-- **Strona:** https://rodzinnepozyczki.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1602&aff_id=2570&aff_sub=2&source=net2
 
 ### Kuki
 
@@ -174,7 +163,7 @@ Podkategorie pożyczek pozabankowych:
 - **Powiązane marki:** Wspólny pośrednik Fincapital z Finbo i Oros (odrębni kredytodawcy)
 - **Przykład kosztów:** Standardowy przykład: 7 000 zł / 30 dni, koszt 840,90 zł, łącznie 7 840,90 zł, RRSO 297,58%. Pierwsza pożyczka 7 000 zł dostępna z RRSO 0%.
 - **Uwagi:** Prawnym kredytodawcą jest Ducatos Sp. z o.o. Mimo wspólnego pośrednika (Fincapital) jest to odrębny podmiot prawny od Finbo i Oros.
-- **Strona:** https://www.kuki.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=359&aff_id=2570&aff_sub=2&source=net2
 
 ### AvaFin (dawniej Lendon)
 
@@ -186,7 +175,7 @@ Podkategorie pożyczek pozabankowych:
 - **Powiązane marki:** Extraportfel (ta sama spółka - nie traktować jako osobnego kredytodawcy)
 - **Przykład kosztów:** 1 000 zł / 30 dni: koszt 120,14 zł, łącznie 1 120,14 zł, RRSO 297,63%.
 - **Uwagi:** Jedna spółka udziela finansowania pod markami AvaFin oraz Extraportfel. Limit pierwszej pożyczki bywa niższy niż maksymalny limit dla powracających klientów.
-- **Strona:** https://www.avafin.pl/
+- **Strona:** https://doafftracking.tech/avafin.pl/xyz/49882?d_pref=net2
 
 ### Extraportfel
 
@@ -197,7 +186,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 30 dni
 - **Powiązane marki:** AvaFin (ten sam podmiot prawny)
 - **Uwagi:** Marka powiązana z tym samym kredytodawcą co AvaFin (AvaFin Poland Sp. z o.o.). W analizie rynku stanowi jedną grupę kapitałową.
-- **Strona:** https://www.extraportfel.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=95&aff_id=2570&aff_sub=2&source=net2
 
 ### Vivigo
 
@@ -208,7 +197,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 61 dni (promo) / 30 dni (kolejna)
 - **Przykład kosztów:** Kolejna pożyczka: 6 100 zł / 30 dni, koszt 732,41 zł, łącznie 6 832,41 zł, RRSO 297,32%. Pierwsza pożyczka do 5 000 zł / 61 dni z RRSO 0%.
 - **Uwagi:** Zweryfikowany pożyczkodawca bezpośredni. Promocja 0% dla nowych klientów obejmuje oddzielne warunki niż standardowa pożyczka 30-dniowa.
-- **Strona:** https://www.vivigo.pl/
+- **Strona:** https://doafftracking.tech/vivigo.pl/xyz/53807?d_pref=net2
 
 ### InstaFin
 
@@ -219,7 +208,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** do 30 dni
 - **Przykład kosztów:** Standardowy przykład: 1 000 zł / 30 dni, koszt 120,12 zł, RRSO 297,54%. Pierwsza pożyczka 1 100-5 000 zł dostępna z RRSO 0%.
 - **Uwagi:** Wniosek składany bezpośrednio bez zewnętrznego pośrednika. Pakiet Chroń PESEL (100 zł) jest opcjonalny i nie wpływa na decyzję.
-- **Strona:** https://instafin.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2191&aff_id=2570&aff_sub=2&source=net2
 
 ### Feniko
 
@@ -229,7 +218,18 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 300-7 000 zł (promo 0%: 300-3 000 zł wg regulaminu)
 - **Okres spłaty:** do 2 mies. / 61 dni (promo)
 - **Uwagi:** W części podstron pojawia się promocja do 5 000 zł, natomiast regulamin promocji określa limit 300-3 000 zł na 61 dni. Wymagany stały udokumentowany dochód.
-- **Strona:** https://feniko.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=158&aff_id=2570&aff_sub=2&source=net2
+
+### Rodzinne Pożyczki
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** Rodzinne Pożyczki Sp. z o.o. (KRS 0000777494, RIP000462)
+- **Kwota:** 300-3 000 zł (0%) / do 7 000 zł (kolejna)
+- **Okres spłaty:** do 61 dni (pierwsza)
+- **Przykład kosztów:** Pierwsza pożyczka: 3 000 zł / 61 dni, koszt 0 zł, do spłaty 3 000 zł, RRSO 0%. Kolejna pożyczka na 30 dni: RRSO ok. 297%.
+- **Uwagi:** Bezpośredni pożyczkodawca z Krakowa (ul. Rynek Główny 28; tel. +48 609 913 913). Weryfikacja bezpłatnie przez Kontomatik, wiek 19-71 lat.
+- **Strona:** https://rodzinnepozyczki.pl/
 
 ### MiLoan
 
@@ -240,7 +240,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 30 dni
 - **Przykład kosztów:** Standardowy przykład: 3 000 zł / 30 dni, łącznie 3 360,30 zł, RRSO 297,46%. Pierwsza pożyczka do 3 000 zł z RRSO 0% przy terminowej spłacie.
 - **Uwagi:** Wymagany minimalny wiek 21 lat. Oferta kartowa MiLoan Card jest odrębnym produktem.
-- **Strona:** https://miloan.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=339&aff_id=2570&aff_sub=2&source=net2
 
 ### Net Gotówka
 
@@ -251,7 +251,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 4 mies.
 - **Przykład kosztów:** 4 000 zł / 4 mies.: koszt 721,28 zł (oprocentowanie nominalne 14,5%, prowizja 10% + 10% rocznie), łącznie 4 721,28 zł, RRSO 69,74%.
 - **Uwagi:** W harmonogramie spłaty kapitał jest zwracany w ostatniej racie, a wcześniejsze raty obejmują odsetki i prowizję - nie jest to standardowa rata równa.
-- **Strona:** https://netgotowka.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=847&aff_id=2570&aff_sub=2&source=net2
 
 ### ProfiMo
 
@@ -262,7 +262,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** Przykład: 18 mies.
 - **Przykład kosztów:** 2 600 zł / 18 mies.: prowizja 650 zł, odsetki 308,60 zł, łącznie 3 558,60 zł, RRSO 51,73%.
 - **Uwagi:** Pożyczkodawca z siedzibą w Kielcach. Pełny bieżący zakres kwot i okresów określa formularz informacyjny w kalkulatorze.
-- **Strona:** https://profimo.pl/
+- **Strona:** https://doafftracking.tech/profimo.pl/xyz/40737?d_pref=net2
 
 ### easyPLN
 
@@ -272,7 +272,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** do 30 000 zł
 - **Okres spłaty:** 30 dni lub raty
 - **Uwagi:** Pożyczki online udzielane przez Fintopia Technology Sp. z o.o. Wcześniejsza promocja RRSO 0% została wycofana - aktualnie pożyczka jest płatna.
-- **Strona:** https://easypln.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2054&aff_id=2570&aff_sub=2&source=net2
 
 ### Minicredit
 
@@ -282,7 +282,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 500-9 000 zł (wg kalkulatora)
 - **Okres spłaty:** 30 dni
 - **Uwagi:** Instytucja pożyczkowa z wpisem w Rejestrze Instytucji Pożyczkowych KNF. Bieżące koszty i limity podaje formularz informacyjny.
-- **Strona:** https://minicredit.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1686&aff_id=2570&aff_sub=2&source=net2
 
 ### Creditu
 
@@ -292,7 +292,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 1 000-3 000 zł (wg kalkulatora)
 - **Okres spłaty:** 30 dni
 - **Uwagi:** Marka obsługiwana przez FinGO Capital S.A. wpisaną do Rejestru Instytucji Pożyczkowych KNF. Ostateczny koszt określa umowa po ocenie zdolności.
-- **Strona:** https://creditu.pl/
+- **Strona:** https://doafftracking.tech/creditu.pl/xyz/56571?d_pref=net2
 
 ### Ekassa
 
@@ -302,7 +302,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 1 000-30 000 zł
 - **Okres spłaty:** 12-36 mies.
 - **Uwagi:** Oferuje pożyczki ratalne online dla konsumentów i JDG. Przed zawarciem umowy należy sprawdzić nazwę kredytodawcy w konkretnym formularzu informacyjnym.
-- **Strona:** https://ekassa.pl/
+- **Strona:** https://doafftracking.tech/ekassa.com/xyz/55975?d_pref=net2
 
 ## Pośrednicy i platformy wielomarkowe (33)
 
@@ -316,7 +316,7 @@ Podkategorie pożyczek pozabankowych:
 - **Powiązane marki:** Smart Pożyczka (ta sama grupa pośrednictwa)
 - **Przykład kosztów:** Dla nowych klientów 2 100-8 000 zł / 30 dni z RRSO 0%. Kolejna pożyczka: 8 000 zł / 30 dni, do spłaty 8 960,91 zł, RRSO 297,52%.
 - **Uwagi:** Platforma pośrednictwa Aventus Group. Nazwa prawnego pożyczkodawcy (np. Arena Finance Sp. z o.o., KRS 0000617270) widnieje w formularzu umowy.
-- **Strona:** https://pozyczkaplus.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=20&aff_id=2570&aff_sub=2&source=net2
 
 ### Smart Pożyczka
 
@@ -328,7 +328,7 @@ Podkategorie pożyczek pozabankowych:
 - **Powiązane marki:** Pożyczka Plus (ta sama grupa pośrednictwa)
 - **Przykład kosztów:** Dla nowych klientów 2 100-8 000 zł / 65 dni z RRSO 0%. Kolejna pożyczka: 8 000 zł / 30 dni, koszt 960,91 zł, RRSO 297,52%.
 - **Uwagi:** Aventus Group obsługuje profil klienta i przekazuje wniosek do instytucji pożyczkowych (np. LTU Finance Sp. z o.o., KRS 0000611492, RIP000405).
-- **Strona:** https://smartpozyczka.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=18&aff_id=2570&aff_sub=2&source=net2
 
 ### Wandoo
 
@@ -340,7 +340,7 @@ Podkategorie pożyczek pozabankowych:
 - **Obsługa / partnerzy:** Partnerzy: Oreon (RIP000617), Timbex (RIP000589), MSKredyt (RIP000641)
 - **Powiązane marki:** Avinto (ten sam pośrednik Wandoo Finance)
 - **Uwagi:** Pośrednik kredytowy reprezentujący kilka instytucji pożyczkowych. Nie liczyć Wandoo i Avinto jako dwóch niezależnych pożyczkodawców.
-- **Strona:** https://wandoo.pl/
+- **Strona:** https://doafftracking.tech/wandoo.pl/xyz/15042?d_pref=net2
 
 ### Avinto
 
@@ -352,7 +352,7 @@ Podkategorie pożyczek pozabankowych:
 - **Obsługa / partnerzy:** Partnerzy: Oreon (RIP000617), Timbex (RIP000589), MSKredyt (RIP000641)
 - **Powiązane marki:** Wandoo (ten sam pośrednik Wandoo Finance)
 - **Uwagi:** Serwis działa w tym samym modelu pośrednictwa co Wandoo. Finalnego kredytodawcę wskazuje konkretny formularz informacyjny.
-- **Strona:** https://avinto.pl/
+- **Strona:** https://doafftracking.tech/avinto.pl/xyz/56069?d_pref=net2
 
 ### Szybka Gotówka
 
@@ -362,7 +362,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 500-20 000 zł (wg dopasowania)
 - **Okres spłaty:** 7-65 dni
 - **Uwagi:** W procesie udzielania pożyczek występują podmioty powiązane, m.in. Ranto Sp. z o.o. (KRS 0001027071) i Kasa Boom Sp. z o.o. (KRS 0000810432).
-- **Strona:** https://szybkagotowka.pl/
+- **Strona:** https://doafftracking.tech/szybkagotowka.pl/xyz/45630?d_pref=net2
 
 ### Freezl
 
@@ -372,7 +372,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 400-15 000 zł
 - **Okres spłaty:** 7, 30 lub 65 dni
 - **Uwagi:** Platforma obsługiwana przez Ranto Sp. z o.o., współpracująca z instytucjami pożyczkowymi przy dopasowaniu oferty.
-- **Strona:** https://freezl.pl/
+- **Strona:** https://doafftracking.tech/freezl.pl/xyz/53787?d_pref=net2
 
 ### Ekspres Pożyczka
 
@@ -383,7 +383,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 30 dni
 - **Powiązane marki:** PoCash (ten sam operator Argentum Capital)
 - **Uwagi:** Spółka działa jako pośrednik umocowany do zawierania umów w imieniu partnerów (np. DigitalFin Sp. z o.o.).
-- **Strona:** https://eksprespozyczka.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1624&aff_id=2570&aff_sub=2&source=net2
 
 ### PoCash
 
@@ -394,7 +394,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 2-4 mies.
 - **Powiązane marki:** Ekspres Pożyczka (ten sam operator)
 - **Uwagi:** Serwis pośrednictwa należący do Argentum Capital Sp. z o.o. Parametry zależą od przypisanego kredytodawcy.
-- **Strona:** https://pocash.pl/
+- **Strona:** https://doafftracking.tech/pocash.pl/xyz/56875?d_pref=net2
 
 ### Ratka.pl
 
@@ -405,7 +405,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 4-36 mies.
 - **Powiązane marki:** Aasa Polska (docelowy pożyczkodawca)
 - **Uwagi:** Serwis przekazuje wniosek do Aasa Polska S.A. - nie stanowi odrębnego pożyczkodawcy.
-- **Strona:** https://ratka.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1432&aff_id=2570&aff_sub=2&source=net2
 
 ### PożyczkaOK
 
@@ -416,7 +416,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** Raty (zależnie od partnera)
 - **Powiązane marki:** Grupa Loando Direct: Askredyt, Cashmey, DuoCash, MoneyPlanet, PanKredyt, Kredu
 - **Uwagi:** Kanał pośrednictwa grupy Loando Direct. Parametry i umowa zawsze pochodzą od dobranego pożyczkodawcy.
-- **Strona:** https://pozyczkaok.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=91&aff_id=2570&aff_sub=2&source=net2
 
 ### Askredyt
 
@@ -427,7 +427,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** Raty (zależnie od partnera)
 - **Powiązane marki:** Grupa Loando Direct: PożyczkaOK, Cashmey, DuoCash, MoneyPlanet, PanKredyt, Kredu
 - **Uwagi:** Serwis pozyskujący wnioski i kierujący je do zewnętrznych instytucji finansowych. Nie udziela własnych pożyczek.
-- **Strona:** https://askredyt.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=273&aff_id=2570&aff_sub=2&source=net2
 
 ### Cashmey
 
@@ -438,7 +438,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** Raty (zależnie od partnera)
 - **Powiązane marki:** Grupa Loando Direct: PożyczkaOK, Askredyt, DuoCash, MoneyPlanet, PanKredyt, Kredu
 - **Uwagi:** Kanał pośrednictwa powiązany z Loando Direct Sp. z o.o. Warunki określa docelowa instytucja finansowa.
-- **Strona:** https://cashmey.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1444&aff_id=2570&aff_sub=2&source=net2
 
 ### DuoCash
 
@@ -449,7 +449,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** Raty (zależnie od partnera)
 - **Powiązane marki:** Grupa Loando Direct: PożyczkaOK, Askredyt, Cashmey, MoneyPlanet, PanKredyt, Kredu
 - **Uwagi:** Marka pośrednictwa w grupie Loando Direct. Nie stanowi odrębnej instytucji pożyczkowej.
-- **Strona:** https://duocash.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=490&aff_id=2570&aff_sub=2&source=net2
 
 ### MoneyPlanet
 
@@ -460,7 +460,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** Zależnie od partnera
 - **Powiązane marki:** Grupa Loando Direct: PożyczkaOK, Askredyt, Cashmey, DuoCash, PanKredyt, Kredu
 - **Uwagi:** Serwis pośrednictwa zarządzany przez Loando Direct Sp. z o.o. (rejestr pośredników KNF).
-- **Strona:** https://moneyplanet.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1198&aff_id=2570&aff_sub=2&source=net2
 
 ### PanKredyt
 
@@ -471,7 +471,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** Raty (zależnie od partnera)
 - **Powiązane marki:** Grupa Loando Direct: PożyczkaOK, Askredyt, Cashmey, DuoCash, MoneyPlanet, Kredu
 - **Uwagi:** Pośrednik przekazujący wniosek do partnerów finansowych współpracujących z Loando Direct.
-- **Strona:** https://pankredyt.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=709&aff_id=2570&aff_sub=2&source=net2
 
 ### Kredu
 
@@ -482,7 +482,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** Zależnie od partnera
 - **Powiązane marki:** Grupa Loando Direct
 - **Uwagi:** Serwis pośrednictwa w ramach Loando Direct Sp. z o.o. (RPK018024).
-- **Strona:** https://kredu.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1973&aff_id=2570&aff_sub=2&source=net2
 
 ### Ofin (OfinPożyczka)
 
@@ -492,7 +492,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Platforma pośrednictwa kierująca wnioski do współpracujących firm pożyczkowych. Nie udziela własnych pożyczek.
-- **Strona:** https://ofin.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=717&aff_id=2570&aff_sub=2&source=net2
 
 ### Lendero
 
@@ -502,7 +502,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Bezpłatny pośrednik przekazujący jeden wniosek do wybranych instytucji pożyczkowych.
-- **Strona:** https://lendero.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2025&aff_id=2570&aff_sub=2&source=net2
 
 ### Modna Pożyczka
 
@@ -512,7 +512,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Warunki umowy, koszt całkowity i pożyczkodawcę określa wybrany partner po przesłaniu formularza.
-- **Strona:** https://modnapozyczka.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=99&aff_id=2570&aff_sub=2&source=net2
 
 ### Moniak
 
@@ -522,7 +522,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Raty (zależnie od partnera)
 - **Uwagi:** Pośrednik wpisany do rejestru pośredników kredytowych KNF. Finalne warunki ustala pożyczkodawca.
-- **Strona:** https://moniak.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2091&aff_id=2570&aff_sub=2&source=net2
 
 ### Akcepto
 
@@ -532,7 +532,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Raty (zależnie od partnera)
 - **Uwagi:** Serwis pośrednictwa finansowego - umowa pożyczki zawierana jest bezpośrednio z dopasowaną instytucją.
-- **Strona:** https://akcepto.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2092&aff_id=2570&aff_sub=2&source=net2
 
 ### RataPro
 
@@ -542,7 +542,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Raty (zależnie od partnera)
 - **Uwagi:** Nie należy przypisywać serwisowi własnego przykładu reprezentatywnego - koszt określa wybrany kredytodawca.
-- **Strona:** https://ratapro.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1739&aff_id=2570&aff_sub=2&source=net2
 
 ### Ratina
 
@@ -552,7 +552,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Raty (zależnie od partnera)
 - **Uwagi:** Pośrednik finansowy przekazujący wnioski do instytucji pożyczkowych i bankowych.
-- **Strona:** https://ratina.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2285&aff_id=2570&aff_sub=2&source=net2
 
 ### Poozyczka
 
@@ -562,7 +562,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 100-100 000 zł (zakres partnerów)
 - **Okres spłaty:** 1-120 mies. (zależnie od partnera)
 - **Uwagi:** Pośrednik kredytowy wpisany do rejestru KNF. Prezentowane kwoty obejmują szeroką sieć partnerów.
-- **Strona:** https://poozyczka.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2215&aff_id=2570&aff_sub=2&source=net2
 
 ### Funeda
 
@@ -572,7 +572,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 100-100 000 zł (zakres partnerów)
 - **Okres spłaty:** do 120 rat (zależnie od partnera)
 - **Uwagi:** Platforma przekierowująca wniosek do zewnętrznych pożyczkodawców. Nazwa kredytodawcy pojawia się w konkretnej ofercie.
-- **Strona:** https://funeda.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1972&aff_id=2570&aff_sub=2&source=net2
 
 ### OnlineGotowka
 
@@ -582,7 +582,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Platforma pośrednictwa pożyczkowego - umowa pożyczki zawierana jest z instytucją finansową wybraną po analizie wniosku.
-- **Strona:** https://onlinegotowka.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1512&aff_id=2570&aff_sub=2&source=net2
 
 ### Mutum
 
@@ -592,7 +592,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Raty (zależnie od partnera)
 - **Uwagi:** Przed podpisaniem umowy należy sprawdzić nazwę prawnego kredytodawcy i formularz informacyjny.
-- **Strona:** https://mutum.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=653&aff_id=2570&aff_sub=2&source=net2
 
 ### ŁatwaPożyczka
 
@@ -602,7 +602,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Raty (zależnie od partnera)
 - **Uwagi:** Portal zbierający wnioski i kierujący je do współpracujących firm pożyczkowych.
-- **Strona:** https://latwapozyczka.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=160&aff_id=2570&aff_sub=2&source=net2
 
 ### Ratado
 
@@ -612,7 +612,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Raty (zależnie od partnera)
 - **Uwagi:** Platforma pośrednictwa - nie udziela własnych pożyczek gotówkowych.
-- **Strona:** https://ratado.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=279&aff_id=2570&aff_sub=2&source=net2
 
 ### SuperKasa
 
@@ -622,7 +622,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Mimo zbliżonej nazwy jest to odrębny serwis od SuperGrosz (AIQLABS Sp. z o.o.).
-- **Strona:** https://superkasa.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=343&aff_id=2570&aff_sub=2&source=net2
 
 ### Wygodna pożyczka
 
@@ -632,7 +632,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Umowa i rzeczywiste koszty wynikają zawsze z oferty dobranego pożyczkodawcy.
-- **Strona:** https://wygodnapozyczka.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1384&aff_id=2570&aff_sub=2&source=net2
 
 ### Cashtogo (CASH2GO)
 
@@ -642,7 +642,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Platforma przekierowująca wnioski pożyczkowe do podmiotów zewnętrznych. Sprawdź regulamin i zgody marketingowe przed wysłaniem formularza.
-- **Strona:** https://cashtogo.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2313&aff_id=2570&aff_sub=2&source=net2
 
 ### OnlinePożyczka.pl
 
@@ -665,7 +665,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 12-120 mies.
 - **Powiązane marki:** PożyczkaOK, Askredyt, Cashmey, DuoCash, MoneyPlanet, PanKredyt, Kredu
 - **Uwagi:** Główna porównywarka i platforma pośrednictwa grupy Loando Direct. Nie jest bezpośrednim pożyczkodawcą.
-- **Strona:** https://loando.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2116&aff_id=2570&aff_sub=2&source=net2
 
 ### Tarata.pl
 
@@ -676,7 +676,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 3-36 mies.
 - **Powiązane marki:** Youmoney (ten sam operator Findao Sp. z o.o.)
 - **Uwagi:** Serwis porównujący i pośredniczący wpisany do rejestru pośredników kredytowych KNF.
-- **Strona:** https://tarata.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1901&aff_id=2570&aff_sub=2&source=net2
 
 ### Youmoney.pl
 
@@ -687,7 +687,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 15-60 dni
 - **Powiązane marki:** Tarata.pl (ten sam operator Findao Sp. z o.o.)
 - **Uwagi:** Porównywarka pożyczek krótkoterminowych obsługiwana przez Findao Sp. z o.o. (Warszawa).
-- **Strona:** https://youmoney.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1785&aff_id=2570&aff_sub=2&source=net2
 
 ### CreditYES
 
@@ -697,7 +697,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 100-10 000 zł (zakres partnerów)
 - **Okres spłaty:** 2-6 mies.
 - **Uwagi:** Zagraniczny portal agregujący wnioski i kierujący je do partnerskich instytucji pożyczkowych.
-- **Strona:** https://credityes.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1823&aff_id=2570&aff_sub=2&source=net2
 
 ### SmartCredit.pl
 
@@ -707,7 +707,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 500-150 000 zł (zakres partnerów)
 - **Okres spłaty:** 12-120 mies.
 - **Uwagi:** Porównywarka ofert finansowych - nie udziela własnych pożyczek pozabankowych.
-- **Strona:** https://smartcredit.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2287&aff_id=2570&aff_sub=2&source=net2
 
 ### Crezu
 
@@ -717,7 +717,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 100-10 000 zł (zakres partnerów)
 - **Okres spłaty:** 15-60 dni
 - **Uwagi:** Darmowa wyszukiwarka pożyczek; nie gwarantuje własnej oferty 0% ani konkretnego pożyczkodawcy.
-- **Strona:** https://crezu.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1656&aff_id=2570&aff_sub=2&source=net2
 
 ### SolCredit
 
@@ -727,7 +727,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 1 000-30 000 zł (zakres partnerów)
 - **Okres spłaty:** 91-120 dni
 - **Uwagi:** Porównywarka pozabankowa bez własnego RRSO - ostateczny koszt określa partner.
-- **Strona:** https://solcredit.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2017&aff_id=2570&aff_sub=2&source=net2
 
 ### Cashtero
 
@@ -737,7 +737,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 100-10 000 zł (zakres partnerów)
 - **Okres spłaty:** 61-90 dni
 - **Uwagi:** Serwis przekazuje zapytanie do partnerów finansowych i prezentuje dopasowane propozycje.
-- **Strona:** https://cashtero.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2097&aff_id=2570&aff_sub=2&source=net2
 
 ### Credy
 
@@ -747,7 +747,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 500-3 000 zł (zakres partnerów)
 - **Okres spłaty:** 1-31 dni
 - **Uwagi:** Międzynarodowa porównywarka pożyczek online; umowa jest zawierana wyłącznie z zewnętrznym partnerem.
-- **Strona:** https://credy.pl/
+- **Strona:** https://doafftracking.tech/credy.pl/xyz/41364?d_pref=net2
 
 ### Binixo
 
@@ -757,7 +757,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Zagraniczna porównywarka ofert pozabankowych. Przed podaniem danych sprawdź zakres zgód marketingowych.
-- **Strona:** https://binixo.pl/
+- **Strona:** https://doafftracking.tech/binixo.pl/xyz/56967?d_pref=net2
 
 ### Scorector
 
@@ -767,7 +767,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Koncentruje się na ocenie profilu finansowego oraz przekierowaniach do partnerskich ofert pożyczkowych.
-- **Strona:** https://scorector.pl/
+- **Strona:** https://doafftracking.tech/pl.scorector.com/xyz/55118?d_pref=net2
 
 ### FinRada
 
@@ -777,7 +777,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Zestawienie ofert partnerów zewnętrznych - nie posiada statusu bezpośredniej instytucji pożyczkowej.
-- **Strona:** https://finrada.pl/
+- **Strona:** https://doafftracking.tech/finrada.pl/xyz/57643?d_pref=net2
 
 ### Chwilowkionline24.pl
 
@@ -787,7 +787,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Agreguje propozycje chwilówek od firm zewnętrznych. Warunki zawsze potwierdzaj na stronie docelowego pożyczkodawcy.
-- **Strona:** https://chwilowkionline24.pl/
+- **Strona:** https://doafftracking.tech/chwilowkionline24.pl/xyz/57798?d_pref=net2
 
 ### Finpug
 
@@ -797,7 +797,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Dopasowuje propozycje firm zewnętrznych; nie udziela własnej pożyczki.
-- **Strona:** https://finpug.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2149&aff_id=2570&aff_sub=2&source=net2
 
 ### Zaimoo
 
@@ -807,7 +807,7 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** do 5 000 zł (zakres partnerów)
 - **Okres spłaty:** 30 dni
 - **Uwagi:** Przekazuje wniosek do zewnętrznych partnerów. Nie gwarantuje stałych parametrów ani oferty 0%.
-- **Strona:** https://zaimoo.pl/
+- **Strona:** https://doafftracking.tech/zaimoo.pl/xyz/56896?d_pref=net2
 
 ### Payto
 
@@ -818,7 +818,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 1-120 mies.
 - **Obsługa / partnerzy:** M.in. Fincard, Aasa Polska, Aventus Group, Wandoo Finance, AIQLABS, Fincapital, Miloan, Argentum Capital, Everest Finanse, Provident Polska, Findao oraz banki
 - **Uwagi:** Porównywarka (NIP 5252800642, Plac Bankowy 2, 00-095 Warszawa). Nie udziela własnych pożyczek; hasło "od 0%" dotyczy wybranych ofert partnerów.
-- **Strona:** https://payto.pl/
+- **Strona:** https://tmlead.pl/redirect/541_3126
 
 ### HajsOnline
 
@@ -829,7 +829,7 @@ Podkategorie pożyczek pozabankowych:
 - **Okres spłaty:** 3-36 mies. (oferty od 61 dni)
 - **Powiązane marki:** Tarata.pl, Youmoney.pl (ten sam operator Findao Sp. z o.o.)
 - **Uwagi:** Porównywarka i serwis przekazujący zapytania obsługiwany przez Findao Sp. z o.o. (Aleja Jana Pawła II 27, 00-867 Warszawa). Nie podejmuje decyzji kredytowych ani nie udziela pożyczek.
-- **Strona:** https://hajsonline.pl/
+- **Strona:** https://doafftracking.tech/hajsonline.pl/xyz/57644?d_pref=net2
 
 ### Miniratka
 
@@ -839,29 +839,9 @@ Podkategorie pożyczek pozabankowych:
 - **Kwota:** 500-150 000 zł (zakres suwaka)
 - **Okres spłaty:** 2-48 mies. (stopka: 61 dni - 36 mies.)
 - **Uwagi:** Porównywarka ofert pożyczkowych (NIP 5252673149, ul. Prosta 70, 00-838 Warszawa; tel. +48 732 108 777). Nie udziela pożyczek i nie zawiera umów w imieniu kredytodawców.
-- **Strona:** https://miniratka.pl/
+- **Strona:** https://far.produktyfinansowe.pl/e/lead/3158?source=net2
 
 ## Najczęściej zadawane pytania (FAQ)
-
-### Jaki to model biznesowy? Na czym zarabiacie?
-
-Korzystanie z serwisu jest bezpłatne. Serwis utrzymuje się z prowizji z linków partnerskich prowadzących do stron pożyczkodawców, przy czym nie wpływa to na koszt ani warunki pożyczki dla użytkownika.
-
-### Czy wypłacacie pożyczkę?
-
-Nie. KosztPożyczek jest serwisem informacyjnym i porównywarką - nie udziela pożyczek, nie przyjmuje wniosków ani nie wypłaca pieniędzy. Udostępnia zestawienia ofert, kalkulatory finansowe, poradniki i wzory wniosków, a umowę zawierasz i środki otrzymujesz bezpośrednio od wybranej instytucji pożyczkowej.
-
-### Gdzie najlepiej wziąć pożyczkę?
-
-Nie ma jednej oferty najlepszej dla każdego. Warto porównać dostępne parametry, odwiedzić kilka stron pożyczkodawców i zestawić kwotę, okres spłaty, sposób weryfikacji oraz warunki umowy - dzięki temu możesz realnie zaoszczędzić na kosztach pożyczki i uniknąć niespodzianek.
-
-### Przejdę na stronę pożyczkodawcy i co dalej?
-
-Na stronie wybranego pożyczkodawcy wybierasz kwotę oraz okres spłaty, wypełniasz krótki formularz online i potwierdzasz tożsamość (najczęściej przez logowanie do banku lub symboliczny przelew weryfikacyjny). Po sprawdzeniu zdolności kredytowej otrzymujesz decyzję oraz formularz umowy do zapoznania i akceptacji, a po zatwierdzeniu środki trafiają na Twoje konto bankowe.
-
-### Czy moje dane są bezpieczne?
-
-W tym serwisie nie zakładasz konta, nie podajesz numeru PESEL ani danych bankowych i nie składasz wniosku pożyczkowego. Kalkulatory działają lokalnie w przeglądarce bez wysyłania kwot na serwer, połączenie jest szyfrowane przez HTTPS, a dane osobowe potrzebne do zawarcia umowy przekazujesz dopiero bezpośrednio wybranemu pożyczkodawcy na jego stronie.
 
 ### Czym różni się pożyczkodawca bezpośredni od pośrednika i agregatora?
 
@@ -929,7 +909,7 @@ NetCredit i Halvo Card to produkty kartowe obsługiwane przez tę samą spółk�
 
 ## Produkty innego typu i wycofane z katalogu (4)
 
-- **NetCredit** (Karta / limit odnawialny, Fincard Sp. z o.o.): Produkt kartowy z limitem odnawialnym, a nie klasyczna pożyczka gotówkowa. Ten sam podmiot prawny co Halvo Card. (https://www.netcredit.pl/)
-- **Halvo Card** (Karta / limit odnawialny, Fincard Sp. z o.o.): Ten sam podmiot prawny co NetCredit; produkt kartowy o odmiennej konstrukcji kosztów niż chwilówka lub pożyczka ratalna. (https://halvo.pl/)
+- **NetCredit** (Karta / limit odnawialny, Fincard Sp. z o.o.): Produkt kartowy z limitem odnawialnym, a nie klasyczna pożyczka gotówkowa. Ten sam podmiot prawny co Halvo Card. (https://tracking.aff44.com/aff_c?offer_id=1593&aff_id=2570&aff_sub=2&source=net2)
+- **Halvo Card** (Karta / limit odnawialny, Fincard Sp. z o.o.): Ten sam podmiot prawny co NetCredit; produkt kartowy o odmiennej konstrukcji kosztów niż chwilówka lub pożyczka ratalna. (https://doafftracking.tech/halvo.pl/xyz/56450?d_pref=net2)
 - **Bocian Finanse** (Leasing konsumencki / karta, Bocian Pożyczki / PejKarta): Obejmuje produkty alternatywne (m.in. PejKartę oraz leasing konsumencki zwrotny), dlatego nie jest zestawiany razem ze standardowymi pożyczkami gotówkowymi. (https://www.bocianpozyczki.pl/)
 - **MikroKasa / MikroKasa partner** (Wycofana z katalogu, Mikrokasa S.A.): Spółka poinformowała o zaprzestaniu udzielania pożyczek konsumenckich. Wpis nie jest prezentowany jako aktywna instytucja pożyczkowa. (https://mikrokasa.pl/)

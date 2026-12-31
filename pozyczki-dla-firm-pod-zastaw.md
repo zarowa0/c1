@@ -15,7 +15,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 ofert)](pozycz
 - Zabezpieczenie: Bez hipoteki (Rozwój); hipoteka 70-90% LTV (CORE 70%, RENT MAX 75%, PRIME 90%); celowa wypłata do ZUS/US
 - Kto może wnioskować: JDG, sp. z o.o., S.A.; Rozwój: min. 6 mies. i 200 000 zł obrotu/sumy bilansowej; Hipoteka: nieruchomość mieszkalna lub komercyjna.
 - Uwagi: Cztery osobne produkty w jednej ofercie: pożyczka na rozwój (bez hipoteki), finansowanie pod nieruchomość (do 4 mln zł), pożyczka pomostowa na ZUS i podatki (środki trafiają bezpośrednio do urzędu) oraz faktoring/finansowanie kontraktów. Sprawdź zawsze warunki konkretnego wariantu w umowie.
-- Strona: https://www.pavenow.io/pl/finansowanie/pozyczka-na-wzrost
+- Strona: https://www.pavenow.io/en/finansowanie/pozyczki-pavenow?utm_source=veryfin.pl&utm_medium=referral&utm_campaign=ranking
 
 ### NovaLend
 - Podmiot: NovaLend
@@ -26,7 +26,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 ofert)](pozycz
 - Zabezpieczenie: Dobierane indywidualnie (poręczenie, weksel, cesja, zastaw na majątku firmy)
 - Kto może wnioskować: JDG i spółki; min. 3 mies. działalności i obroty od 10 000 zł miesięcznie.
 - Uwagi: Weryfikacja obejmuje BIK, BIG InfoMonitor, KRD, ERIF, CEIDG/KRS oraz analizę rachunku Kontomatik. Decyzja do 24 h.
-- Strona: https://novalend.pl/pozyczka-pozabankowa-dla-firm/
+- Strona: https://tracking.aff44.com/aff_c?offer_id=1971&aff_id=2570&aff_sub=2&source=net2
 
 ### Noviti Finance
 - Podmiot: Noviti Finance
@@ -37,7 +37,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 ofert)](pozycz
 - Zabezpieczenie: Bez nieruchomości do 200 tys. zł; hipoteka dla wyższych kwot do 500 tys. zł
 - Kto może wnioskować: Przedsiębiorcy po analizie baz kredytowych i sytuacji firmy.
 - Uwagi: Wstępna oferta dostępna nawet w 1 godzinę, decyzja po pełnej analizie w 1-2 dni robocze. Zawsze sprawdź pełny koszt całkowity w umowie.
-- Strona: https://novitifinance.pl/kredyt-inwestycyjny-dla-firm/
+- Strona: https://www.novitifinance.pl/
 
 ### Miniraty / Nordbaltica
 - Podmiot: Nordbaltica Polska
@@ -48,7 +48,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 ofert)](pozycz
 - Zabezpieczenie: Bez zabezpieczeń w Start/Rozwój; hipoteka do 70% LTV w wariancie hipotecznym
 - Kto może wnioskować: Pożyczka na start dostępna od 1. dnia JDG; Rozwój >12 mies.; Linia >24 mies.; Hipoteka od 1. dnia.
 - Uwagi: Cztery osobne produkty o różnych wymaganiach stażu i zabezpieczeń - nie łącz limitu 500 tys. zł z warunkami wariantu bez zabezpieczeń.
-- Strona: https://miniraty.pl/
+- Strona: https://tracking.aff44.com/aff_c?offer_id=1986&aff_id=2570&aff_sub=2&source=net2
 
 ### Horyzont Capital
 - Podmiot: Horyzont Capital
@@ -59,7 +59,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 ofert)](pozycz
 - Zabezpieczenie: Hipoteka do 60% LTV (nieruchomość mieszkalna, komercyjna lub gruntowa)
 - Kto może wnioskować: JDG i spółki działające od min. 3 mies.; możliwa nieruchomość osoby trzeciej za zgodą.
 - Uwagi: Akceptowane również firmy z zaległościami ZUS/US lub wpisami KRD przy odpowiednim zabezpieczeniu. Pamiętaj o realnym ryzyku utraty nieruchomości przy niespłacie.
-- Strona: https://horyzontcapital.com/oferta/pozyczka-pod-zastaw-nieruchomosci
+- Strona: https://horyzontcapital.com/porownania-kredytow/veryfin
 
 ### Trend Capital
 - Podmiot: Trend Capital
@@ -70,7 +70,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 ofert)](pozycz
 - Zabezpieczenie: Hipoteka do 70% LTV (mieszkanie, dom, lokal użytkowy, działka)
 - Kto może wnioskować: Firmy działające od min. 6 mies. po ocenie sytuacji i zabezpieczenia.
 - Uwagi: Hasło "0% odsetek" nie oznacza darmowej pożyczki - głównym kosztem jest prowizja. Zawsze ustal koszt ewentualnej prolongaty przed balonową spłatą.
-- Strona: https://trendcapital.pl/
+- Strona: https://tracking.aff44.com/aff_c?offer_id=1354&aff_id=2570&aff_sub=2&source=net2
 
 ### Payflow Finanse
 - Podmiot: Payflow Finanse

@@ -1,6 +1,6 @@
 # Pożyczki pozabankowe dla firm (B2B) - katalog ofert (33)
 
-> Zestawienie pozabankowego finansowania przedsiębiorstw (JDG i spółki) w Polsce: pożyczki ratalne, hipoteczne, faktoring zakupowy, finansowanie POS oraz platformy B2B.
+> Zestawienie pozabankowego finansowania przedsiębiorstw (JDG i spółki): pożyczki ratalne, hipoteczne, faktoring zakupowy, finansowanie POS oraz platformy B2B.
 
 Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-dla-firm-pod-zastaw.md) ([HTML](pozyczki-dla-firm-pod-zastaw/)).
 
@@ -15,7 +15,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Bez hipoteki (Rozwój); hipoteka 70-90% LTV (CORE 70%, RENT MAX 75%, PRIME 90%); celowa wypłata do ZUS/US
 - Kto może wnioskować: JDG, sp. z o.o., S.A.; Rozwój: min. 6 mies. i 200 000 zł obrotu/sumy bilansowej; Hipoteka: nieruchomość mieszkalna lub komercyjna.
 - Uwagi: Cztery osobne produkty w jednej ofercie: pożyczka na rozwój (bez hipoteki), finansowanie pod nieruchomość (do 4 mln zł), pożyczka pomostowa na ZUS i podatki (środki trafiają bezpośrednio do urzędu) oraz faktoring/finansowanie kontraktów. Sprawdź zawsze warunki konkretnego wariantu w umowie.
-- Strona: https://www.pavenow.io/pl/finansowanie/pozyczka-na-wzrost
+- Strona: https://www.pavenow.io/en/finansowanie/pozyczki-pavenow?utm_source=veryfin.pl&utm_medium=referral&utm_campaign=ranking
 
 ### SMEO
 - Podmiot: SMEO S.A.
@@ -26,7 +26,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Ocena zdolności bez hipoteki
 - Kto może wnioskować: Jednoosobowa działalność gospodarcza (JDG) w Polsce od min. 4 mies.
 - Uwagi: Weryfikacja online m.in. przez Kontomatik, wypłata do 24 godzin po podpisaniu umowy. SMEO oferuje też osobno faktoring online.
-- Strona: https://smeo.pl/produkty/pozyczka-ratalna/
+- Strona: https://far.produktyfinansowe.pl/e/lead/2006?source=net2
 
 ### NovaLend
 - Podmiot: NovaLend
@@ -37,7 +37,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Dobierane indywidualnie (poręczenie, weksel, cesja, zastaw na majątku firmy)
 - Kto może wnioskować: JDG i spółki; min. 3 mies. działalności i obroty od 10 000 zł miesięcznie.
 - Uwagi: Weryfikacja obejmuje BIK, BIG InfoMonitor, KRD, ERIF, CEIDG/KRS oraz analizę rachunku Kontomatik. Decyzja do 24 h.
-- Strona: https://novalend.pl/pozyczka-pozabankowa-dla-firm/
+- Strona: https://tracking.aff44.com/aff_c?offer_id=1971&aff_id=2570&aff_sub=2&source=net2
 
 ### Noviti Finance
 - Podmiot: Noviti Finance
@@ -48,7 +48,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Bez nieruchomości do 200 tys. zł; hipoteka dla wyższych kwot do 500 tys. zł
 - Kto może wnioskować: Przedsiębiorcy po analizie baz kredytowych i sytuacji firmy.
 - Uwagi: Wstępna oferta dostępna nawet w 1 godzinę, decyzja po pełnej analizie w 1-2 dni robocze. Zawsze sprawdź pełny koszt całkowity w umowie.
-- Strona: https://novitifinance.pl/kredyt-inwestycyjny-dla-firm/
+- Strona: https://www.novitifinance.pl/
 
 ### Miniraty / Nordbaltica
 - Podmiot: Nordbaltica Polska
@@ -59,7 +59,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Bez zabezpieczeń w Start/Rozwój; hipoteka do 70% LTV w wariancie hipotecznym
 - Kto może wnioskować: Pożyczka na start dostępna od 1. dnia JDG; Rozwój >12 mies.; Linia >24 mies.; Hipoteka od 1. dnia.
 - Uwagi: Cztery osobne produkty o różnych wymaganiach stażu i zabezpieczeń - nie łącz limitu 500 tys. zł z warunkami wariantu bez zabezpieczeń.
-- Strona: https://miniraty.pl/
+- Strona: https://tracking.aff44.com/aff_c?offer_id=1986&aff_id=2570&aff_sub=2&source=net2
 
 ### PragmaGO (PragmaCash)
 - Podmiot: PragmaGO S.A. (NIP 6342427710)
@@ -70,7 +70,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Bez zabezpieczeń rzeczowych (weryfikacja Kontomatik, podpięcie karty)
 - Kto może wnioskować: JDG i spółki działające min. 12 mies. (z wyłączeniem spółdzielni, fundacji i gospodarstw rolnych).
 - Uwagi: Limit odnawialny: spłacony kapitał przywraca dostępność środków, a raty pobierane są co tydzień z podpiętej karty płatniczej. Wcześniejsza spłata zmniejsza liczbę rat i koszt. Decyzja online w 5 min, wypłata średnio w 4 h.
-- Strona: https://pragmago.pl/pozyczka-dla-firm/
+- Strona: https://pragmago.pl/
 
 ### NFG - finansowanie zakupów
 - Podmiot: Narodowy Fundusz Gwarancyjny S.A. (KRS 0000610456)
@@ -103,7 +103,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Indywidualna ocena wniosku
 - Kto może wnioskować: Przedsiębiorstwa poszukujące elastycznego finansowania bieżącego online.
 - Uwagi: Wniosek w 100% online, decyzja w 24 h. Przed podpisaniem uzyskaj pisemny koszt całkowity i zasady wcześniejszej spłaty.
-- Strona: https://wecfina.pl/
+- Strona: https://wecfina.pl/wniosek-gotowka/
 
 ### VISSET
 - Podmiot: VISSET
@@ -114,7 +114,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Indywidualne; w wybranych przypadkach opcja ograniczenia poręczenia zarządu
 - Kto może wnioskować: JDG oraz spółki (dla sp. z o.o. finansowanie dostępne nawet od 1. dnia).
 - Uwagi: Deklarowana wypłata do 4 godzin. Dostępne dodatkowe usługi opcjonalne (np. Fresh Rata, Flexi Spłata) - sprawdź ich koszt w umowie.
-- Strona: https://visset.pl/
+- Strona: https://tracking.aff44.com/aff_c?offer_id=1726&aff_id=2570&aff_sub=2&source=net2
 
 ### Avior Finance
 - Podmiot: Avior Finance
@@ -125,7 +125,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Ocena zdolności i weryfikacja baz
 - Kto może wnioskować: Działalność gospodarcza wpisana do CEIDG (warunki dla spółek do potwierdzenia w formularzu).
 - Uwagi: Wniosek online, decyzja w 24 h. Nie traktuj oferty jako "bez sprawdzania BIK" - firma prowadzi weryfikację baz kredytowych.
-- Strona: https://aviorfinance.pl/pozyczki-dla-firm/
+- Strona: https://pozyczka.aviorfinance.pl/application/introduce
 
 ### Wealthon POSCASH
 - Podmiot: Wealthon
@@ -136,7 +136,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Automatyczny udział w płatnościach kartą (do 20% dziennego obrotu)
 - Kto może wnioskować: Firmy z obrotem kartowym min. 7 500 zł miesięcznie (np. handel, gastronomia, usługi).
 - Uwagi: Spłata dopasowuje się do sprzedaży kartą - przy niższych wpływach dzienna kwota maleje. Decyzja możliwa nawet w 30 minut online.
-- Strona: https://wealthon.com/poscash
+- Strona: https://tracking.aff44.com/aff_c?offer_id=1974&aff_id=2570&aff_sub=2&source=net2
 
 ### Horyzont Capital
 - Podmiot: Horyzont Capital
@@ -147,7 +147,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Hipoteka do 60% LTV (nieruchomość mieszkalna, komercyjna lub gruntowa)
 - Kto może wnioskować: JDG i spółki działające od min. 3 mies.; możliwa nieruchomość osoby trzeciej za zgodą.
 - Uwagi: Akceptowane również firmy z zaległościami ZUS/US lub wpisami KRD przy odpowiednim zabezpieczeniu. Pamiętaj o realnym ryzyku utraty nieruchomości przy niespłacie.
-- Strona: https://horyzontcapital.com/oferta/pozyczka-pod-zastaw-nieruchomosci
+- Strona: https://horyzontcapital.com/porownania-kredytow/veryfin
 
 ### Trend Capital
 - Podmiot: Trend Capital
@@ -158,7 +158,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Hipoteka do 70% LTV (mieszkanie, dom, lokal użytkowy, działka)
 - Kto może wnioskować: Firmy działające od min. 6 mies. po ocenie sytuacji i zabezpieczenia.
 - Uwagi: Hasło "0% odsetek" nie oznacza darmowej pożyczki - głównym kosztem jest prowizja. Zawsze ustal koszt ewentualnej prolongaty przed balonową spłatą.
-- Strona: https://trendcapital.pl/
+- Strona: https://tracking.aff44.com/aff_c?offer_id=1354&aff_id=2570&aff_sub=2&source=net2
 
 ### Payflow Finanse
 - Podmiot: Payflow Finanse
@@ -303,7 +303,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Bez zastawu i poręczycieli
 - Kto może wnioskować: Wyłącznie JDG z aktywnym wpisem CEIDG (od 1. dnia działalności), PESEL i NIP; sprawdza BIK/BIG.
 - Uwagi: Operator platformy (TAMGACOM LLC, Sharjah Media City, ZEA) łączy przedsiębiorcę z zewnętrznymi firmami pożyczkowymi - przed akceptacją sprawdź w formularzu informacyjnym i umowie dokładną nazwę faktycznego pożyczkodawcy.
-- Strona: https://ekassa.pl/pozyczka-dla-firm
+- Strona: https://tracking.aff44.com/aff_c?offer_id=267&aff_id=2570&aff_sub=2&source=net2
 
 ### GoldKredyt
 - Podmiot: GoldKredyt (platforma partnerska)
@@ -314,7 +314,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Zależnie od wybranego pożyczkodawcy
 - Kto może wnioskować: Jeden formularz kierowany do wielu dostawców finansowania.
 - Uwagi: GoldKredyt pośredniczy w doborze oferty - przed przekazaniem dokumentów sprawdź nazwę faktycznego pożyczkodawcy, który podpisze umowę.
-- Strona: https://goldkredyt.pl/
+- Strona: https://tracking.aff44.com/aff_c?offer_id=510&aff_id=2570&aff_sub=2&source=net2
 
 ### PFP Hermes
 - Podmiot: Comodo One Sp. z o.o. (administrator danych / platforma)
@@ -358,7 +358,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: Ocena wniosku bez zabezpieczenia rzeczowego
 - Kto może wnioskować: Przedsiębiorcy z aktywną działalnością gospodarczą wpisaną do CEIDG.
 - Uwagi: Wnioski przyjmowane są 24/7 online, decyzja przekazywana jest SMS-em. Dostępna usługa przedłużenia terminu spłaty.
-- Strona: https://aventusbiznes.pl/
+- Strona: https://tracking.aff44.com/aff_c?offer_id=2070&aff_id=2570&aff_sub=2&source=net2
 
 ## Brak oferty B2B (1)
 
@@ -371,7 +371,7 @@ Zobacz też podkategorię: [Pożyczki dla firm pod zastaw (21 ofert)](pozyczki-d
 - Zabezpieczenie: -
 - Kto może wnioskować: Na stronie głównej prezentowane są wyłącznie pożyczki konsumenckie.
 - Uwagi: Uwzględnione wyłącznie dla porządku informacyjnego - brak aktywnej oferty B2B.
-- Strona: https://wandoo.pl/
+- Strona: https://tracking.aff44.com/aff_c?offer_id=2268&aff_id=2570&aff_sub=2&source=net2
 
 ## Najczęstsze pytania o pożyczki pozabankowe dla firm
 

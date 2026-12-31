@@ -1,15 +1,15 @@
 # KosztPożyczek
 
-> Informacyjny serwis porównujący oferty pożyczek pozabankowych online w Polsce, w tym zestawienie 12 pierwszych pożyczek 0%, katalog firm pozabankowych (bezpośredni, pośrednicy i agregatory) wraz z 6 podkategoriami (chwilówki, chwilówki od ręki, bez zaświadczeń / na dowód, pożyczki na raty, długoterminowe, BEZ BAZ - BIK BIG KRD ERIF KBIG), katalog pożyczek dla firm (33 ofert), podkategorię pożyczek dla firm pod zastaw (21 ofert), 13 kalkulatorów finansowych, poradniki BIK/PESEL oraz FAQ 11 firm (110 pytań).
+> Informacyjny serwis porównujący oferty pożyczek pozabankowych online, w tym zestawienie 12 pierwszych pożyczek 0%, katalog firm pozabankowych (bezpośredni, pośrednicy i agregatory) wraz z 6 podkategoriami (chwilówki, chwilówki od ręki, bez zaświadczeń / na dowód, pożyczki na raty, długoterminowe, BEZ BAZ - BIK BIG KRD ERIF KBIG), katalog pożyczek dla firm (33 ofert), podkategorię pożyczek dla firm pod zastaw (21 ofert), porównywarkę do 3 ofert obok siebie na każdym zestawieniu, 13 kalkulatorów finansowych, poradniki BIK/PESEL oraz FAQ 11 firm (110 pytań).
 
-Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad finansowych. Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Linki partnerskie udostępniają: aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o..
+Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad finansowych. Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Linki partnerskie (oznaczane rel="sponsored") udostępniają: aff44 sp. z o.o. (tracking.aff44.com), Kredora sp. z o.o. (doafftracking.tech), Totalmoney.pl sp. z o.o. (tmlead.pl), MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o. (far.produktyfinansowe.pl).
 
 ## Główne dokumenty (Markdown i HTML)
 
 - [Porównanie 12 pierwszych pożyczek 0% (Markdown)](index.md): tabela, parametry, koszty, rozbieżności regulaminów i FAQ ogólne
 - [Porównanie 12 pierwszych pożyczek 0% (HTML)](./): wersja dla użytkowników z filtrowaniem i sortowaniem
 - [Pożyczki pozabankowe - katalog firm, pośredników i agregatorów (Markdown)](pozyczki-pozabankowe.md) | [HTML](pozyczki-pozabankowe/)
-- [Chwilówki - 49 ofert (Markdown)](chwilowki.md) | [HTML](chwilowki/): Zestawienie chwilówek online w Polsce: bezpośredni pożyczkodawcy, pośrednicy i agregatory, ustawowe limity kosztów MPKK oraz FAQ przed zaciągnięciem pożyczki.
+- [Chwilówki - 49 ofert (Markdown)](chwilowki.md) | [HTML](chwilowki/): Zestawienie chwilówek online: bezpośredni pożyczkodawcy, pośrednicy i agregatory, ustawowe limity kosztów MPKK oraz FAQ przed zaciągnięciem pożyczki.
 - [Chwilówki od ręki - 29 ofert (Markdown)](chwilowki-od-reki.md) | [HTML](chwilowki-od-reki/): Zestawienie szybkich chwilówek online z automatyczną weryfikacją (bez papierowych zaświadczeń). Sprawdź, od czego zależy realny czas przelewu i jak uniknąć pułapek.
 - [Bez zaświadczeń / na dowód - 38 ofert (Markdown)](pozyczki-bez-zaswiadczen.md) | [HTML](pozyczki-bez-zaswiadczen/): Porównanie firm pożyczkowych online bez wymogu papierowego zaświadczenia od pracodawcy. Dowiedz się, jak weryfikowany jest dochód, jakie źródła są akceptowane i co z BIK.
 - [Pożyczki na raty - 44 ofert (Markdown)](pozyczki-na-raty.md) | [HTML](pozyczki-na-raty/): Porównanie pożyczek ratalnych online (bezpośredni pożyczkodawcy, pośrednicy i porównywarki). Sprawdź, jak porównywać ratę, RRSO, ubezpieczenie i wcześniejszą spłatę.
@@ -20,7 +20,7 @@ Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad f
 - [Darmowy Raport BIK (kopia danych RODO) i wzór wniosku (Markdown)](darmowy-raport-bik.md) | [HTML](darmowy-raport-bik/)
 - [PESEL - zastrzeż lub cofnij zastrzeżenie (mObywatel) (Markdown)](pesel-zastrzez-cofnij.md) | [HTML](pesel-zastrzez-cofnij/)
 - [Kalkulatory pożyczkowe i finansowe (13 narzędzi) (Markdown)](kalkulatory.md) | [HTML](kalkulatory/)
-- [Jak to działa (Markdown)](jak-to-dziala.md) | [HTML](jak-to-dziala/)
+- [Jak to działa i 5 pytań o serwis (Markdown)](jak-to-dziala.md) | [HTML](jak-to-dziala/): opis działania serwisu, porównywarki do 3 ofert obok siebie oraz 5 pytań o model biznesowy i bezpieczeństwo
 - [FAQ marek - 11 firm, 110 pytań (Markdown)](faq-marek.md) | [HTML](faq-marek/)
 - [Regulaminy / dokumenty (25) (Markdown)](zrodla.md) | [HTML](zrodla/)
 - [Pełny korpus tekstu (llms-full.txt)](llms-full.txt): wszystkie 33 podstron połączonych w jednym pliku tekstowym
@@ -49,7 +49,6 @@ Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad f
 
 - [Finbo](faq-marek/#faq-marka-finbo): Pośrednik + prawny pożyczkodawca PrimaStar, tylko 7 000 zł, 30 dni, weryfikacja: 0,01 zł
 - [Oros](faq-marek/#faq-marka-oros): Pożyczkodawca z pośrednictwem Fincapital, tylko 7 000 zł, 30 dni, weryfikacja: 0,01 zł
-- [Rodzinne Pożyczki](faq-marek/#faq-marka-rodzinne-pozyczki): Pożyczkodawca bezpośredni, 300-3 000 zł, 61 dni, weryfikacja: 0 zł
 - [InstaFin](faq-marek/#faq-marka-instafin): Pożyczkodawca bezpośredni, 1 100-5 000 zł, do 30 dni, weryfikacja: 0 zł
 - [Vivigo](faq-marek/#faq-marka-vivigo): Pożyczkodawca bezpośredni, 100-5 000 zł, 61 dni, weryfikacja: 0,01 zł
 - [Pożyczka Plus](faq-marek/#faq-marka-pozyczka-plus): Pożyczkodawca + pośrednik obsługujący profil/wniosek, 2 100-8 000 zł, 30 dni, weryfikacja: 0 zł
@@ -57,6 +56,7 @@ Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad f
 - [MiLoan](faq-marek/#faq-marka-miloan): Pożyczkodawca bezpośredni, do 3 000 zł, 30 dni, weryfikacja: 0 zł
 - [Smart Pożyczka](faq-marek/#faq-marka-smart-pozyczka): Pożyczkodawca + obsługa przez pośrednika, 2 100-8 000 zł, 65 dni, weryfikacja: 0 zł
 - [Feniko](faq-marek/#faq-marka-feniko): Pożyczkodawca bezpośredni, 300-3 000 zł, 61 dni, weryfikacja: 0 zł
+- [Rodzinne Pożyczki](faq-marek/#faq-marka-rodzinne-pozyczki): Pożyczkodawca bezpośredni, 300-3 000 zł, 61 dni, weryfikacja: 0 zł
 - [Wonga](faq-marek/#faq-marka-wonga): Pożyczkodawca bezpośredni, 100-6 000 zł, 61 dni, weryfikacja: 0,10 zł
 - [Provident naChwile](faq-marek/#faq-marka-provident-nachwile): Pożyczkodawca bezpośredni, 500-6 000 zł, 61 dni, weryfikacja: 0 zł
 

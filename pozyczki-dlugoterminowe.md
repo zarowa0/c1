@@ -15,7 +15,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Okres spłaty:** 12, 18, 24, 36, 44 lub 48 mies.
 - **Przykład kosztów:** 9 300 zł / 24 mies.: 23 raty po 499,79 zł i ostatnia 499,69 zł; łącznie 11 994,86 zł, koszt 2 694,86 zł, RRSO 29%.
 - **Uwagi:** Klasyczna pożyczka ratalna online i z opcją doradcy. Ostateczne warunki zależą od oceny zdolności kredytowej i wybranego kanału.
-- **Strona:** https://www.provident.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1769&aff_id=2570&aff_sub=2&source=net2
 
 ### Wonga
 
@@ -26,7 +26,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Okres spłaty:** 61 dni lub 3-48 mies.
 - **Przykład kosztów:** Ratalna: 6 000 zł / 41 rat po 183 zł i ostatnia 204,83 zł, łącznie 10 407,83 zł, RRSO 73,69%. Krótkoterminowa: 1 000 zł / 61 dni, RRSO 0% dla nowych klientów.
 - **Uwagi:** Dwa odrębne produkty jednego pożyczkodawcy: pożyczka krótkoterminowa (z promocją 0% dla nowych klientów) oraz dłuższa pożyczka ratalna.
-- **Strona:** https://www.wonga.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=28&aff_id=2570&aff_sub=2&source=net2
 
 ### Smartney
 
@@ -37,7 +37,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Okres spłaty:** 12-120 mies.
 - **Przykład kosztów:** Produkt DaSię Więcej: 105 277,78 zł / 112 mies., łącznie 203 951,62 zł, koszt 98 673,84 zł, RRSO 17,11%.
 - **Uwagi:** Segment wysokich kwot i długiego okresu spłaty. Zakres kwot i okresów pochodzi z oficjalnej karty produktu, a nie z szerszych przedziałów sieci afiliacyjnych.
-- **Strona:** https://www.smartney.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1203&aff_id=2570&aff_sub=2&source=net2
 
 ### SuperGrosz
 
@@ -48,7 +48,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Okres spłaty:** 4-50 mies.
 - **Przykład kosztów:** 4 500 zł / 42 mies.: z upustem za terminowość RRSO 19,61% (koszt 2 283,54 zł, łącznie 6 783,54 zł); bez upustu RRSO 31,05% (koszt 4 307,31 zł, łącznie 8 807,31 zł).
 - **Uwagi:** Kredytodawcą w formularzu jest AIQLABS Sp. z o.o. Wysokość RRSO zależy od spełnienia warunków upustu za terminową spłatę. Warianty "krótki/długi wniosek" dotyczą tego samego produktu.
-- **Strona:** https://supergrosz.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1780&aff_id=2570&aff_sub=2&source=net2
 
 ### Aasa Polska
 
@@ -59,7 +59,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Okres spłaty:** 4-36 mies.
 - **Przykład kosztów:** Wariant Pożyczka Plus: 9 700 zł / 36 mies., łącznie 15 932,41 zł, RRSO 40,77% (obejmuje pakiet usług dodatkowych 3 350 zł).
 - **Uwagi:** Sprawdź w formularzu, czy pakiet usług dodatkowych jest opcjonalny w wybranym wariancie. Marka Ratka.pl nie jest odrębnym pożyczkodawcą.
-- **Strona:** https://www.aasa.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=665&aff_id=2570&aff_sub=2&source=net2
 
 ### Opena
 
@@ -69,7 +69,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 2 000-30 000 zł
 - **Okres spłaty:** 12 lub 42 mies.
 - **Uwagi:** Pożyczka ratalna online udzielana przez Paytree S.A. z siedzibą w Gdańsku (wpis w Rejestrze Instytucji Pożyczkowych KNF). Ostateczne koszty zależą od kalkulacji w formularzu.
-- **Strona:** https://opena.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1850&aff_id=2570&aff_sub=2&source=net2
 
 ### KredytOK
 
@@ -80,7 +80,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Okres spłaty:** 6-36 mies. (ratalna)
 - **Przykład kosztów:** Ratalna: 5 000 zł / 24 mies., RRSO 47,17%. Dla pożyczki jednoratalnej publikowane jest odrębne RRSO 120,06%.
 - **Uwagi:** Dwa osobne produkty spółki Capital Service S.A. (wpisanej również jako Mała Instytucja Płatnicza). Należy oceniać wariant jednoratalny i ratalny oddzielnie.
-- **Strona:** https://www.kredytok.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1958&aff_id=2570&aff_sub=2&source=net2
 
 ### Ekassa
 
@@ -90,7 +90,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 1 000-30 000 zł
 - **Okres spłaty:** 12-36 mies.
 - **Uwagi:** Oferuje pożyczki ratalne online dla konsumentów i JDG. Przed zawarciem umowy należy sprawdzić nazwę kredytodawcy w konkretnym formularzu informacyjnym.
-- **Strona:** https://ekassa.pl/
+- **Strona:** https://doafftracking.tech/ekassa.com/xyz/55975?d_pref=net2
 
 ## Pośrednicy i platformy wielomarkowe (3)
 
@@ -102,7 +102,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 1 000-25 000 zł (oferta Aasa)
 - **Okres spłaty:** 4-36 mies.
 - **Uwagi:** Serwis przekazuje wniosek do Aasa Polska S.A. - nie stanowi odrębnego pożyczkodawcy.
-- **Strona:** https://ratka.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1432&aff_id=2570&aff_sub=2&source=net2
 
 ### Poozyczka
 
@@ -112,7 +112,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 100-100 000 zł (zakres partnerów)
 - **Okres spłaty:** 1-120 mies. (zależnie od partnera)
 - **Uwagi:** Pośrednik kredytowy wpisany do rejestru KNF. Prezentowane kwoty obejmują szeroką sieć partnerów.
-- **Strona:** https://poozyczka.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2215&aff_id=2570&aff_sub=2&source=net2
 
 ### Funeda
 
@@ -122,7 +122,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 100-100 000 zł (zakres partnerów)
 - **Okres spłaty:** do 120 rat (zależnie od partnera)
 - **Uwagi:** Platforma przekierowująca wniosek do zewnętrznych pożyczkodawców. Nazwa kredytodawcy pojawia się w konkretnej ofercie.
-- **Strona:** https://funeda.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1972&aff_id=2570&aff_sub=2&source=net2
 
 ## Agregatory i porównywarki (6)
 
@@ -134,7 +134,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 1 000-150 000 zł (oferty partnerów)
 - **Okres spłaty:** 12-120 mies.
 - **Uwagi:** Główna porównywarka i platforma pośrednictwa grupy Loando Direct. Nie jest bezpośrednim pożyczkodawcą.
-- **Strona:** https://loando.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2116&aff_id=2570&aff_sub=2&source=net2
 
 ### Tarata.pl
 
@@ -144,7 +144,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 100-60 000 zł (zakres partnerów)
 - **Okres spłaty:** 3-36 mies.
 - **Uwagi:** Serwis porównujący i pośredniczący wpisany do rejestru pośredników kredytowych KNF.
-- **Strona:** https://tarata.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1901&aff_id=2570&aff_sub=2&source=net2
 
 ### SmartCredit.pl
 
@@ -154,7 +154,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 500-150 000 zł (zakres partnerów)
 - **Okres spłaty:** 12-120 mies.
 - **Uwagi:** Porównywarka ofert finansowych - nie udziela własnych pożyczek pozabankowych.
-- **Strona:** https://smartcredit.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2287&aff_id=2570&aff_sub=2&source=net2
 
 ### Payto
 
@@ -164,7 +164,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 100-80 000 zł (zakres wyszukiwarki)
 - **Okres spłaty:** 1-120 mies.
 - **Uwagi:** Porównywarka (NIP 5252800642, Plac Bankowy 2, 00-095 Warszawa). Nie udziela własnych pożyczek; hasło "od 0%" dotyczy wybranych ofert partnerów.
-- **Strona:** https://payto.pl/
+- **Strona:** https://tmlead.pl/redirect/541_3126
 
 ### HajsOnline
 
@@ -174,7 +174,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 100-25 000 zł (zakres suwaka)
 - **Okres spłaty:** 3-36 mies. (oferty od 61 dni)
 - **Uwagi:** Porównywarka i serwis przekazujący zapytania obsługiwany przez Findao Sp. z o.o. (Aleja Jana Pawła II 27, 00-867 Warszawa). Nie podejmuje decyzji kredytowych ani nie udziela pożyczek.
-- **Strona:** https://hajsonline.pl/
+- **Strona:** https://doafftracking.tech/hajsonline.pl/xyz/57644?d_pref=net2
 
 ### Miniratka
 
@@ -184,7 +184,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 500-150 000 zł (zakres suwaka)
 - **Okres spłaty:** 2-48 mies. (stopka: 61 dni - 36 mies.)
 - **Uwagi:** Porównywarka ofert pożyczkowych (NIP 5252673149, ul. Prosta 70, 00-838 Warszawa; tel. +48 732 108 777). Nie udziela pożyczek i nie zawiera umów w imieniu kredytodawców.
-- **Strona:** https://miniratka.pl/
+- **Strona:** https://far.produktyfinansowe.pl/e/lead/3158?source=net2
 
 ## FAQ: pożyczki długoterminowe
 

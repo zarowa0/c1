@@ -2,7 +2,7 @@
 
 [KosztPożyczek](../)
 
-**Kalkulatory[Raport BIK](../darmowy-raport-bik/)[PESEL](../pesel-zastrzez-cofnij/)[Jak to działa](../jak-to-dziala/)[FAQ](../#faq)[Kontakt](../kontakt/)[Darmowe chwilówki 0%](../)[Pożyczki pozabankowe](../pozyczki-pozabankowe/)[Pożyczki dla firm](../pozyczki-dla-firm/)Darmowy Raport BIK (kopia danych RODO)Standardowy komercyjny Raport BIK kosztuje zwykle 59 zł**. Zgodnie z art. 15 RODO możesz jednak raz na 6 miesięcy otrzymać bezpłatną kopię swoich danych zgromadzonych w BIK (0 zł).
+**Kalkulatory[Raport BIK](../darmowy-raport-bik/)[PESEL](../pesel-zastrzez-cofnij/)[Jak to działa](../jak-to-dziala/)[FAQ](../jak-to-dziala/#faq)[Kontakt](../kontakt/)[Darmowe chwilówki 0%](../)[Pożyczki pozabankowe](../pozyczki-pozabankowe/)[Pożyczki dla firm](../pozyczki-dla-firm/)Darmowy Raport BIK (kopia danych RODO)Standardowy komercyjny Raport BIK kosztuje zwykle 59 zł**. Zgodnie z art. 15 RODO możesz jednak raz na 6 miesięcy otrzymać bezpłatną kopię swoich danych zgromadzonych w BIK (0 zł).
 
 [Załóż bezpłatne konto w BIK](https://nowekonto.bik.pl/register/confirm-identity-method-selection/)[Przejdź do wzoru wniosku](#bik-wzor-wniosku)Przejście na nowekonto.bik.pl
 
@@ -68,7 +68,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [Darmowy Raport BIK](../darmowy-raport-bik/)
 - [PESEL - zastrzeż / cofnij](../pesel-zastrzez-cofnij/)
 - [Regulaminy / dokumenty](../zrodla/)
-- [Pytania i odpowiedzi (FAQ)](../#faq)
+- [Pytania i odpowiedzi (FAQ)](../jak-to-dziala/#faq)
 - [FAQ marek (11 firm)](../faq-marek/)
 - [Jak to działa](../jak-to-dziala/)
 

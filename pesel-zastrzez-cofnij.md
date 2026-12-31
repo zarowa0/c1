@@ -2,7 +2,7 @@
 
 [KosztPożyczek](../)
 
-**Kalkulatory[Raport BIK](../darmowy-raport-bik/)[PESEL](../pesel-zastrzez-cofnij/)[Jak to działa](../jak-to-dziala/)[FAQ](../#faq)[Kontakt](../kontakt/)[Darmowe chwilówki 0%](../)[Pożyczki pozabankowe](../pozyczki-pozabankowe/)[Pożyczki dla firm](../pozyczki-dla-firm/)PESEL - zastrzeż lub cofnij zastrzeżenieUsługa Rejestru Zastrzeżeń PESEL w mObywatelu jest całkowicie bezpłatna i chroni przed wyłudzeniem pożyczki, kredytu lub duplikatu karty SIM na Twoje dane.[Otwórz Zastrzeż PESEL w mObywatel](https://www.mobywatel.gov.pl/twoje-dane/rzp-pesel)Oficjalny serwis mobywatel.gov.pl[Przed złożeniem wniosku o pożyczkę](#pesel-przed-wnioskiem)Twój numer PESEL nie może być zastrzeżony**. Banki oraz firmy pożyczkowe mają obowiązek sprawdzić Rejestr Zastrzeżeń PESEL przed zawarciem umowy. Jeżeli PESEL jest zastrzeżony, wniosek zostanie automatycznie odrzucony.
+**Kalkulatory[Raport BIK](../darmowy-raport-bik/)[PESEL](../pesel-zastrzez-cofnij/)[Jak to działa](../jak-to-dziala/)[FAQ](../jak-to-dziala/#faq)[Kontakt](../kontakt/)[Darmowe chwilówki 0%](../)[Pożyczki pozabankowe](../pozyczki-pozabankowe/)[Pożyczki dla firm](../pozyczki-dla-firm/)PESEL - zastrzeż lub cofnij zastrzeżenieUsługa Rejestru Zastrzeżeń PESEL w mObywatelu jest całkowicie bezpłatna i chroni przed wyłudzeniem pożyczki, kredytu lub duplikatu karty SIM na Twoje dane.[Otwórz Zastrzeż PESEL w mObywatel](https://www.mobywatel.gov.pl/twoje-dane/rzp-pesel)Oficjalny serwis mobywatel.gov.pl[Przed złożeniem wniosku o pożyczkę](#pesel-przed-wnioskiem)Twój numer PESEL nie może być zastrzeżony**. Banki oraz firmy pożyczkowe mają obowiązek sprawdzić Rejestr Zastrzeżeń PESEL przed zawarciem umowy. Jeżeli PESEL jest zastrzeżony, wniosek zostanie automatycznie odrzucony.
 
 Cofnięcie zastrzeżenia dla kredytów i pożyczek działa natychmiast (nie obowiązuje tu 12-godzinna karencja). Pamiętaj jednak, że po cofnięciu kolejne ponowne zastrzeżenie można włączyć po upływie 30 minut.
 
@@ -53,7 +53,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [Darmowy Raport BIK](../darmowy-raport-bik/)
 - [PESEL - zastrzeż / cofnij](../pesel-zastrzez-cofnij/)
 - [Regulaminy / dokumenty](../zrodla/)
-- [Pytania i odpowiedzi (FAQ)](../#faq)
+- [Pytania i odpowiedzi (FAQ)](../jak-to-dziala/#faq)
 - [FAQ marek (11 firm)](../faq-marek/)
 - [Jak to działa](../jak-to-dziala/)
 

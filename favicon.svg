@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <clipPath id="kp-clip">
+      <rect width="64" height="64" rx="10" ry="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#kp-clip)">
+    <rect width="64" height="64" fill="#141414"/>
+    <rect x="0" y="0" width="22" height="10" fill="#d91920"/>
+    <rect x="21" y="0" width="22" height="10" fill="#f26e00"/>
+    <rect x="42" y="0" width="22" height="10" fill="#008b47"/>
+  </g>
+  <text x="32" y="46" text-anchor="middle" font-family="Noto Sans, Liberation Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="900" letter-spacing="-1.5" fill="#ffffff">KP</text>
+</svg>

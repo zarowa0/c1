@@ -15,7 +15,39 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Okres spłaty:** 7-30 dni
 - **Przykład kosztów:** Kalkulator: 5 000 zł / 30 dni, prowizja 540,42 zł, odsetki 59,58 zł, koszt 600,00 zł, do spłaty 5 600,00 zł, RRSO 297,03%.
 - **Uwagi:** Obecnie markę obsługuje Rupi Finance Sp. z o.o. (NIP 5272880319, al. Jana Pawła II 27, 00-867 Warszawa; tel. 22 100 66 33) - to odrębna spółka od dawnej ALFAKREDYT Sp. z o.o. (RIP000156 wykreślonej z KNF). Weryfikacja: przelew 0,01 zł lub TransactionLink.
-- **Strona:** https://www.alfakredyt.pl/
+- **Strona:** https://doafftracking.tech/alfakredyt.pl/xyz/39929?d_pref=net2
+
+### AvaFin (dawniej Lendon)
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** AvaFin Poland Sp. z o.o. (KRS 0000453034)
+- **Kwota:** 500-15 000 zł
+- **Okres spłaty:** 30 dni
+- **Przykład kosztów:** 1 000 zł / 30 dni: koszt 120,14 zł, łącznie 1 120,14 zł, RRSO 297,63%.
+- **Uwagi:** Jedna spółka udziela finansowania pod markami AvaFin oraz Extraportfel. Limit pierwszej pożyczki bywa niższy niż maksymalny limit dla powracających klientów.
+- **Strona:** https://doafftracking.tech/avafin.pl/xyz/49882?d_pref=net2
+
+### Extraportfel
+
+- **Rola:** Pożyczkodawca bezpośredni (grupa)
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** AvaFin Poland Sp. z o.o. (KRS 0000453034)
+- **Kwota:** 500-15 000 zł
+- **Okres spłaty:** 30 dni
+- **Uwagi:** Marka powiązana z tym samym kredytodawcą co AvaFin (AvaFin Poland Sp. z o.o.). W analizie rynku stanowi jedną grupę kapitałową.
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=95&aff_id=2570&aff_sub=2&source=net2
+
+### InstaFin
+
+- **Rola:** Pożyczkodawca bezpośredni
+- **Produkt:** Chwilówka
+- **Podmiot / operator:** INSTAFIN Sp. z o.o. (KRS 0001155038)
+- **Kwota:** 1 100-5 000 zł (0%) / do 9 000 zł (kolejna)
+- **Okres spłaty:** do 30 dni
+- **Przykład kosztów:** Standardowy przykład: 1 000 zł / 30 dni, koszt 120,12 zł, RRSO 297,54%. Pierwsza pożyczka 1 100-5 000 zł dostępna z RRSO 0%.
+- **Uwagi:** Wniosek składany bezpośrednio bez zewnętrznego pośrednika. Pakiet Chroń PESEL (100 zł) jest opcjonalny i nie wpływa na decyzję.
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2191&aff_id=2570&aff_sub=2&source=net2
 
 ### Rodzinne Pożyczki
 
@@ -28,38 +60,6 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Uwagi:** Bezpośredni pożyczkodawca z Krakowa (ul. Rynek Główny 28; tel. +48 609 913 913). Weryfikacja bezpłatnie przez Kontomatik, wiek 19-71 lat.
 - **Strona:** https://rodzinnepozyczki.pl/
 
-### AvaFin (dawniej Lendon)
-
-- **Rola:** Pożyczkodawca bezpośredni
-- **Produkt:** Chwilówka
-- **Podmiot / operator:** AvaFin Poland Sp. z o.o. (KRS 0000453034)
-- **Kwota:** 500-15 000 zł
-- **Okres spłaty:** 30 dni
-- **Przykład kosztów:** 1 000 zł / 30 dni: koszt 120,14 zł, łącznie 1 120,14 zł, RRSO 297,63%.
-- **Uwagi:** Jedna spółka udziela finansowania pod markami AvaFin oraz Extraportfel. Limit pierwszej pożyczki bywa niższy niż maksymalny limit dla powracających klientów.
-- **Strona:** https://www.avafin.pl/
-
-### Extraportfel
-
-- **Rola:** Pożyczkodawca bezpośredni (grupa)
-- **Produkt:** Chwilówka
-- **Podmiot / operator:** AvaFin Poland Sp. z o.o. (KRS 0000453034)
-- **Kwota:** 500-15 000 zł
-- **Okres spłaty:** 30 dni
-- **Uwagi:** Marka powiązana z tym samym kredytodawcą co AvaFin (AvaFin Poland Sp. z o.o.). W analizie rynku stanowi jedną grupę kapitałową.
-- **Strona:** https://www.extraportfel.pl/
-
-### InstaFin
-
-- **Rola:** Pożyczkodawca bezpośredni
-- **Produkt:** Chwilówka
-- **Podmiot / operator:** INSTAFIN Sp. z o.o. (KRS 0001155038)
-- **Kwota:** 1 100-5 000 zł (0%) / do 9 000 zł (kolejna)
-- **Okres spłaty:** do 30 dni
-- **Przykład kosztów:** Standardowy przykład: 1 000 zł / 30 dni, koszt 120,12 zł, RRSO 297,54%. Pierwsza pożyczka 1 100-5 000 zł dostępna z RRSO 0%.
-- **Uwagi:** Wniosek składany bezpośrednio bez zewnętrznego pośrednika. Pakiet Chroń PESEL (100 zł) jest opcjonalny i nie wpływa na decyzję.
-- **Strona:** https://instafin.pl/
-
 ### easyPLN
 
 - **Rola:** Pożyczkodawca bezpośredni
@@ -68,7 +68,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** do 30 000 zł
 - **Okres spłaty:** 30 dni lub raty
 - **Uwagi:** Pożyczki online udzielane przez Fintopia Technology Sp. z o.o. Wcześniejsza promocja RRSO 0% została wycofana - aktualnie pożyczka jest płatna.
-- **Strona:** https://easypln.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2054&aff_id=2570&aff_sub=2&source=net2
 
 ### Minicredit
 
@@ -78,7 +78,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 500-9 000 zł (wg kalkulatora)
 - **Okres spłaty:** 30 dni
 - **Uwagi:** Instytucja pożyczkowa z wpisem w Rejestrze Instytucji Pożyczkowych KNF. Bieżące koszty i limity podaje formularz informacyjny.
-- **Strona:** https://minicredit.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1686&aff_id=2570&aff_sub=2&source=net2
 
 ### Creditu
 
@@ -88,7 +88,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 1 000-3 000 zł (wg kalkulatora)
 - **Okres spłaty:** 30 dni
 - **Uwagi:** Marka obsługiwana przez FinGO Capital S.A. wpisaną do Rejestru Instytucji Pożyczkowych KNF. Ostateczny koszt określa umowa po ocenie zdolności.
-- **Strona:** https://creditu.pl/
+- **Strona:** https://doafftracking.tech/creditu.pl/xyz/56571?d_pref=net2
 
 ### Ekassa
 
@@ -98,7 +98,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 1 000-30 000 zł
 - **Okres spłaty:** 12-36 mies.
 - **Uwagi:** Oferuje pożyczki ratalne online dla konsumentów i JDG. Przed zawarciem umowy należy sprawdzić nazwę kredytodawcy w konkretnym formularzu informacyjnym.
-- **Strona:** https://ekassa.pl/
+- **Strona:** https://doafftracking.tech/ekassa.com/xyz/55975?d_pref=net2
 
 ## Pośrednicy i platformy wielomarkowe (7)
 
@@ -110,7 +110,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 500-20 000 zł (wg dopasowania)
 - **Okres spłaty:** 7-65 dni
 - **Uwagi:** W procesie udzielania pożyczek występują podmioty powiązane, m.in. Ranto Sp. z o.o. (KRS 0001027071) i Kasa Boom Sp. z o.o. (KRS 0000810432).
-- **Strona:** https://szybkagotowka.pl/
+- **Strona:** https://doafftracking.tech/szybkagotowka.pl/xyz/45630?d_pref=net2
 
 ### Freezl
 
@@ -120,7 +120,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 400-15 000 zł
 - **Okres spłaty:** 7, 30 lub 65 dni
 - **Uwagi:** Platforma obsługiwana przez Ranto Sp. z o.o., współpracująca z instytucjami pożyczkowymi przy dopasowaniu oferty.
-- **Strona:** https://freezl.pl/
+- **Strona:** https://doafftracking.tech/freezl.pl/xyz/53787?d_pref=net2
 
 ### Lendero
 
@@ -130,7 +130,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Bezpłatny pośrednik przekazujący jeden wniosek do wybranych instytucji pożyczkowych.
-- **Strona:** https://lendero.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2025&aff_id=2570&aff_sub=2&source=net2
 
 ### Modna Pożyczka
 
@@ -140,7 +140,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Warunki umowy, koszt całkowity i pożyczkodawcę określa wybrany partner po przesłaniu formularza.
-- **Strona:** https://modnapozyczka.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=99&aff_id=2570&aff_sub=2&source=net2
 
 ### OnlineGotowka
 
@@ -150,7 +150,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Platforma pośrednictwa pożyczkowego - umowa pożyczki zawierana jest z instytucją finansową wybraną po analizie wniosku.
-- **Strona:** https://onlinegotowka.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1512&aff_id=2570&aff_sub=2&source=net2
 
 ### Cashtogo (CASH2GO)
 
@@ -160,7 +160,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Platforma przekierowująca wnioski pożyczkowe do podmiotów zewnętrznych. Sprawdź regulamin i zgody marketingowe przed wysłaniem formularza.
-- **Strona:** https://cashtogo.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2313&aff_id=2570&aff_sub=2&source=net2
 
 ### OnlinePożyczka.pl
 
@@ -182,7 +182,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 100-10 000 zł (zakres partnerów)
 - **Okres spłaty:** 15-60 dni
 - **Uwagi:** Porównywarka pożyczek krótkoterminowych obsługiwana przez Findao Sp. z o.o. (Warszawa).
-- **Strona:** https://youmoney.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1785&aff_id=2570&aff_sub=2&source=net2
 
 ### Crezu
 
@@ -192,7 +192,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 100-10 000 zł (zakres partnerów)
 - **Okres spłaty:** 15-60 dni
 - **Uwagi:** Darmowa wyszukiwarka pożyczek; nie gwarantuje własnej oferty 0% ani konkretnego pożyczkodawcy.
-- **Strona:** https://crezu.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=1656&aff_id=2570&aff_sub=2&source=net2
 
 ### SolCredit
 
@@ -202,7 +202,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 1 000-30 000 zł (zakres partnerów)
 - **Okres spłaty:** 91-120 dni
 - **Uwagi:** Porównywarka pozabankowa bez własnego RRSO - ostateczny koszt określa partner.
-- **Strona:** https://solcredit.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2017&aff_id=2570&aff_sub=2&source=net2
 
 ### Cashtero
 
@@ -212,7 +212,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 100-10 000 zł (zakres partnerów)
 - **Okres spłaty:** 61-90 dni
 - **Uwagi:** Serwis przekazuje zapytanie do partnerów finansowych i prezentuje dopasowane propozycje.
-- **Strona:** https://cashtero.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2097&aff_id=2570&aff_sub=2&source=net2
 
 ### Credy
 
@@ -222,7 +222,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 500-3 000 zł (zakres partnerów)
 - **Okres spłaty:** 1-31 dni
 - **Uwagi:** Międzynarodowa porównywarka pożyczek online; umowa jest zawierana wyłącznie z zewnętrznym partnerem.
-- **Strona:** https://credy.pl/
+- **Strona:** https://doafftracking.tech/credy.pl/xyz/41364?d_pref=net2
 
 ### Binixo
 
@@ -232,7 +232,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Zagraniczna porównywarka ofert pozabankowych. Przed podaniem danych sprawdź zakres zgód marketingowych.
-- **Strona:** https://binixo.pl/
+- **Strona:** https://doafftracking.tech/binixo.pl/xyz/56967?d_pref=net2
 
 ### Scorector
 
@@ -242,7 +242,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Koncentruje się na ocenie profilu finansowego oraz przekierowaniach do partnerskich ofert pożyczkowych.
-- **Strona:** https://scorector.pl/
+- **Strona:** https://doafftracking.tech/pl.scorector.com/xyz/55118?d_pref=net2
 
 ### FinRada
 
@@ -252,7 +252,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Zestawienie ofert partnerów zewnętrznych - nie posiada statusu bezpośredniej instytucji pożyczkowej.
-- **Strona:** https://finrada.pl/
+- **Strona:** https://doafftracking.tech/finrada.pl/xyz/57643?d_pref=net2
 
 ### Chwilowkionline24.pl
 
@@ -262,7 +262,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Agreguje propozycje chwilówek od firm zewnętrznych. Warunki zawsze potwierdzaj na stronie docelowego pożyczkodawcy.
-- **Strona:** https://chwilowkionline24.pl/
+- **Strona:** https://doafftracking.tech/chwilowkionline24.pl/xyz/57798?d_pref=net2
 
 ### Finpug
 
@@ -272,7 +272,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** Wg oferty partnera
 - **Okres spłaty:** Zależnie od partnera
 - **Uwagi:** Dopasowuje propozycje firm zewnętrznych; nie udziela własnej pożyczki.
-- **Strona:** https://finpug.pl/
+- **Strona:** https://tracking.aff44.com/aff_c?offer_id=2149&aff_id=2570&aff_sub=2&source=net2
 
 ### Zaimoo
 
@@ -282,7 +282,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** do 5 000 zł (zakres partnerów)
 - **Okres spłaty:** 30 dni
 - **Uwagi:** Przekazuje wniosek do zewnętrznych partnerów. Nie gwarantuje stałych parametrów ani oferty 0%.
-- **Strona:** https://zaimoo.pl/
+- **Strona:** https://doafftracking.tech/zaimoo.pl/xyz/56896?d_pref=net2
 
 ### HajsOnline
 
@@ -292,7 +292,7 @@ Powrót do pełnego katalogu: [Pożyczki pozabankowe (77 firm)](pozyczki-pozaban
 - **Kwota:** 100-25 000 zł (zakres suwaka)
 - **Okres spłaty:** 3-36 mies. (oferty od 61 dni)
 - **Uwagi:** Porównywarka i serwis przekazujący zapytania obsługiwany przez Findao Sp. z o.o. (Aleja Jana Pawła II 27, 00-867 Warszawa). Nie podejmuje decyzji kredytowych ani nie udziela pożyczek.
-- **Strona:** https://hajsonline.pl/
+- **Strona:** https://doafftracking.tech/hajsonline.pl/xyz/57644?d_pref=net2
 
 ## FAQ: pożyczki bez baz BIK, BIG, KRD, ERIF i KBIG
 

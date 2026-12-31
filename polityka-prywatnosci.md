@@ -15,7 +15,7 @@ Niniejsza polityka prywatności opisuje zasady przetwarzania danych osobowych u�
 
 ## [3. Odbiorcy danych, linki partnerskie i strony zewnętrzne](#odbiorcy-danych)
 
-Dane techniczne serwera mogą być przetwarzane przez podmioty świadczące usługi hostingowe oraz obsługę poczty elektronicznej na podstawie odpowiednich umów powierzenia. Serwis zawiera linki partnerskie udostępniane przez sieci afiliacyjne (aff44 sp. z o.o., Kredora sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o.), prowadzące do zewnętrznych pożyczkodawców, a także linki informacyjne do serwisów zewnętrznych i instytucji publicznych (np. BIK, mObywatel). Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Szczegółowy wykaz podmiotów partnerskich i zasad znajduje się w [Regulaminie](../regulamin/). Po opuszczeniu niniejszej witryny przetwarzanie danych osobowych odbywa się wyłącznie na zasadach określonych w politykach prywatności tych podmiotów trzecich.
+Dane techniczne serwera mogą być przetwarzane przez podmioty świadczące usługi hostingowe oraz obsługę poczty elektronicznej na podstawie odpowiednich umów powierzenia. Serwis zawiera linki partnerskie udostępniane przez sieci afiliacyjne (aff44 sp. z o.o., Kredora sp. z o.o., Totalmoney.pl sp. z o.o., MYLEAD CY LTD, Bonnier Business (Polska) sp. z o.o.), prowadzące do zewnętrznych pożyczkodawców, a także linki informacyjne do serwisów zewnętrznych i instytucji publicznych (np. BIK, mObywatel). Prowizja z linku partnerskiego jest wypłacana wyłącznie wtedy, gdy użytkownik zawrze umowę o pożyczkę, a środki zostaną wypłacone. Prowizja nie jest wypłacana, jeżeli klient w ciągu 14 dni odstąpi od umowy. Szczegółowy wykaz podmiotów partnerskich i zasad znajduje się w [Regulaminie](../regulamin/). Po opuszczeniu niniejszej witryny przetwarzanie danych osobowych odbywa się wyłącznie na zasadach określonych w politykach prywatności tych podmiotów trzecich.
 
 ## [4. Okres przechowywania danych i brak profilowania](#okres-przechowywania)
 
@@ -31,10 +31,7 @@ Połączenie z serwisem realizowane jest z użyciem szyfrowanego protokołu HTTP
 
 ## [7. Dane właściciela / administratora danych osobowych](#admin-heading)
 
-Dane administratora do uzupełnienia ręcznego (edycja centralna w pliku `src/data/siteConfig.ts`).
-
-- **Administrator:** [WSTAW NAZWĘ FIRMY LUB IMIĘ I NAZWISKO WŁAŚCICIELA]
-- **Adres:** [WSTAW ULICĘ I NUMER], [WSTAW KOD POCZTOWY I MIEJSCOWOŚĆ], Polska
-- **NIP / REGON:** [WSTAW NIP - JEŚLI DOTYCZY] · [WSTAW REGON / KRS - JEŚLI DOTYCZY]
-- **E-mail (RODO):** [WSTAW ADRES E-MAIL DO SPRAW RODO]
-- **Telefon:** [WSTAW NUMER TELEFONU - OPCJONALNIE]
+- **Administrator:** Wojciech Mendyka
+- **Adres:** Barwinek 8/60, 25-150 Kielce, Polska
+- **E-mail (RODO):** [wojciechmendyka@veryfin.pl](mailto:wojciechmendyka@veryfin.pl)
+- **Profile publiczne:** [LinkedIn ↗](https://www.linkedin.com/in/wojciech-mendyka/)[Profil autora w Veryfin ↗](https://veryfin.pl/author/wojciech-mendyka/)

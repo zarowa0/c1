@@ -4,7 +4,7 @@
 
 Kalkulatory
 
-[Raport BIK](../../darmowy-raport-bik/)[PESEL](../../pesel-zastrzez-cofnij/)[Jak to działa](../../jak-to-dziala/)[FAQ](../../#faq)[Kontakt](../../kontakt/)
+[Raport BIK](../../darmowy-raport-bik/)[PESEL](../../pesel-zastrzez-cofnij/)[Jak to działa](../../jak-to-dziala/)[FAQ](../../jak-to-dziala/#faq)[Kontakt](../../kontakt/)
 
 [Darmowe chwilówki 0%](../../)[Pożyczki pozabankowe](../../pozyczki-pozabankowe/)[Pożyczki dla firm](../../pozyczki-dla-firm/)
 
@@ -92,7 +92,7 @@ Ostrzeżenie: zaciąganie krótkoterminowych pożyczek pozabankowych wiąże si�
 - [Darmowy Raport BIK](../../darmowy-raport-bik/)
 - [PESEL - zastrzeż / cofnij](../../pesel-zastrzez-cofnij/)
 - [Regulaminy / dokumenty](../../zrodla/)
-- [Pytania i odpowiedzi (FAQ)](../../#faq)
+- [Pytania i odpowiedzi (FAQ)](../../jak-to-dziala/#faq)
 - [FAQ marek (11 firm)](../../faq-marek/)
 - [Jak to działa](../../jak-to-dziala/)
 
