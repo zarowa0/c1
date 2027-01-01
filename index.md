@@ -11,10 +11,11 @@ Podkategorie kredytów gotówkowych:
 
 | Instytucja | Typ | Oferta główna | RRSO | Kwota | Okres |
 | --- | --- | --- | --- | --- | --- |
+| Raiffeisen Digital Bank | Bank komercyjny | Pożyczka gotówkowa (kod RDB870) | 8,70% | 5 000 - 150 000 zł (limit produktu 200 000 zł) | 12 - 120 mies. |
+| Erste Bank Polska | Bank komercyjny | Pierwszy kredyt gotówkowy | 7,97% | do 15 000 zł (std. do 250 000 zł) | 3 - 120 mies. (std.) |
 | Ikano Bank | Bank komercyjny | Kredyt gotówkowy na dowolny cel | 8,59% / 10,44% | do 150 000 zł | do 120 mies. |
 | Santander Consumer Bank | Bank komercyjny | Kredyt Online z kodem NATERAZZ | 7,90% (kod NATERAZZ) | 15 000 - 35 000 zł (std. do 125 000 zł) | 10 - 60 mies. (std. do 120 mies.) |
 | UniCredit | Bank komercyjny | Kredyt Gotówkowy | od 8,08% | 1 000 - 250 000 zł | 3 - 120 mies. |
-| Erste Bank Polska | Bank komercyjny | Pierwszy kredyt gotówkowy | 7,97% | do 15 000 zł (std. do 250 000 zł) | 3 - 120 mies. (std.) |
 | PKO Bank Polski | Bank komercyjny | Pożyczka gotówkowa dla nowych pożyczkobiorców | Kalkulator indywidualny | 15 000 - 50 000 zł | do 60 mies. |
 | Alior Bank | Bank komercyjny | Pożyczka internetowa (oferta specjalna) | 9,15% | 500 - 250 000 zł | do 120 mies. (std. do 144 mies.) |
 | BNP Paribas | Bank komercyjny | Pierwsza Pożyczka | 9,26% | do 50 000 zł (std. do 250 000 zł) | 6 - 120 mies. (std.) |
@@ -22,7 +23,6 @@ Podkategorie kredytów gotówkowych:
 | mBank | Bank komercyjny | Kredyt gotówkowy | 11,24% | Wg kalkulatora w bankowości | Wg oferty indywidualnej |
 | Bank Millennium | Bank komercyjny | Pożyczka Gotówkowa (promocja edycja 15) | 8,40% | 5 000 - 100 000 zł (std. do 250 000 zł) | 6 - 108 mies. |
 | Credit Agricole | Bank komercyjny | Kredyt gotówkowy na co tylko chcesz (nowy klient) | 7,93% | do 255 550 zł | do 120 mies. |
-| Raiffeisen Digital Bank | Bank komercyjny | Pożyczka gotówkowa (kod RDB870) | 8,70% | 5 000 - 150 000 zł (limit produktu 200 000 zł) | 12 - 120 mies. |
 | VeloBank | Bank komercyjny | Kredyt Gotówkowy zmiennoprocentowy | 8,10% | do 250 000 zł (1 os.) / 300 000 zł (2 os.) | 6 - 120 mies. |
 | Bank Pocztowy | Bank komercyjny | Kredyt na Szybkie Wydatki | 8,07% | 1 000 - 100 000 zł (std. do 250 000 zł) | 3 - 120 mies. |
 | Bank BPS | Bank spółdzielczy | Bezpieczna Gotówka w bankowości internetowej | 8,61% | do 50 000 zł | do 120 mies. |
@@ -34,6 +34,34 @@ Podkategorie kredytów gotówkowych:
 | BS w Wolbromiu | Bank spółdzielczy | Kredyt gotówkowy | 9,49% | Wg oceny banku | do 96 mies. |
 | BS w Gliwicach | Bank spółdzielczy | Kredyt gotówkowy | 12,85% | od 2 000 zł | do 84 mies. |
 | BS w Skórczu | Bank spółdzielczy | Kredyt Powitalny | 8,71% | do 30 000 zł | do 36 mies. |
+
+### Raiffeisen Digital Bank - Pożyczka gotówkowa (kod RDB870)
+
+- **RRSO:** 8,70%
+- **Oprocentowanie:** stałe (obniżka kodem o 2,10 p.p.)
+- **Kwota:** 5 000 - 150 000 zł (limit produktu 200 000 zł)
+- **Okres:** 12 - 120 mies.
+- **Prowizja / opłaty:** 0 zł prowizji
+- **Kanał:** 100% online
+- **Dla kogo / warunki:** Nowi klienci korzystający z kodu RDB870 (pula ograniczona do pierwszych 40 klientów). Weryfikacja i zawarcie umowy w pełni zdalnie.
+- **Przykład kosztu:** RRSO 8,70%, 0 zł prowizji, oprocentowanie stałe obniżone kodem o 2,10 p.p. Kwota promocyjna 5 000 - 150 000 zł na 12 - 120 mies.
+- **Uwagi:** Przed złożeniem wniosku warto potwierdzić, czy limitowana pula kodu RDB870 jest nadal aktywna.
+- **Strona oferty:** https://www.raiffeisendigital.com/pl/pl/pozyczki/pozyczka-gotowkowa.html
+
+### Erste Bank Polska - Pierwszy kredyt gotówkowy
+
+- **RRSO:** 7,97%
+- **Oprocentowanie:** 7,69% stałe
+- **Kwota:** do 15 000 zł (std. do 250 000 zł)
+- **Okres:** 3 - 120 mies. (std.)
+- **Prowizja / opłaty:** 0 zł prowizji
+- **Kanał:** Aplikacja / online / oddział
+- **Dla kogo / warunki:** Pierwszy kredyt dla klientów bez wcześniejszej pożyczki gotówkowej lub konsolidacyjnej w Erste Bank Polska. Wariant standardowy dla nowych i obecnych klientów.
+- **Przykład kosztu:** Pierwszy kredyt: RRSO 7,97%, oprocentowanie stałe 7,69%, prowizja 0 zł, kwota do 15 000 zł.
+- **Uwagi:** Erste Bank Polska jest następcą marki Santander Bank Polska. Nie należy go mylić z odrębnym Santander Consumer Bankiem.
+- **Strona oferty:** https://www.erstebank.pl/klient-indywidualny/kredyty/kredyt-gotowkowy-online
+- **Pozostałe warianty oferty (1):**
+  - Kredyt gotówkowy standardowy / online - RRSO: 15,49%, opr.: 8,49% - 14,50% (stałe do 24 mies.), kwota: 500 - 250 000 zł, okres: 3 - 120 mies.
 
 ### Ikano Bank - Kredyt gotówkowy na dowolny cel
 
@@ -75,21 +103,6 @@ Podkategorie kredytów gotówkowych:
 - **Przykład kosztu:** 55 000 zł na 60 mies., 59 rat po 1 109,68 zł i ostatnia 1 109,89 zł, koszt 11 581,01 zł, do zapłaty 66 581,01 zł (RRSO od 8,08%).
 - **Uwagi:** Ostateczna stawka oprocentowania i RRSO zależą od indywidualnej oceny zdolności kredytowej.
 - **Strona oferty:** https://unicredit.pl/indywidualni/kredyty/kredyt-gotowkowy
-
-### Erste Bank Polska - Pierwszy kredyt gotówkowy
-
-- **RRSO:** 7,97%
-- **Oprocentowanie:** 7,69% stałe
-- **Kwota:** do 15 000 zł (std. do 250 000 zł)
-- **Okres:** 3 - 120 mies. (std.)
-- **Prowizja / opłaty:** 0 zł prowizji
-- **Kanał:** Aplikacja / online / oddział
-- **Dla kogo / warunki:** Pierwszy kredyt dla klientów bez wcześniejszej pożyczki gotówkowej lub konsolidacyjnej w Erste Bank Polska. Wariant standardowy dla nowych i obecnych klientów.
-- **Przykład kosztu:** Pierwszy kredyt: RRSO 7,97%, oprocentowanie stałe 7,69%, prowizja 0 zł, kwota do 15 000 zł.
-- **Uwagi:** Erste Bank Polska jest następcą marki Santander Bank Polska. Nie należy go mylić z odrębnym Santander Consumer Bankiem.
-- **Strona oferty:** https://www.erstebank.pl/klient-indywidualny/kredyty/kredyt-gotowkowy-online
-- **Pozostałe warianty oferty (1):**
-  - Kredyt gotówkowy standardowy / online - RRSO: 15,49%, opr.: 8,49% - 14,50% (stałe do 24 mies.), kwota: 500 - 250 000 zł, okres: 3 - 120 mies.
 
 ### PKO Bank Polski - Pożyczka gotówkowa dla nowych pożyczkobiorców
 
@@ -146,7 +159,7 @@ Podkategorie kredytów gotówkowych:
 - **Dla kogo / warunki:** Wnioskodawca nie może posiadać aktywnej pożyczki gotówkowej w ING w dniu składania wniosku. Produkt dostępny w bankowości Moje ING.
 - **Przykład kosztu:** 114 430,50 zł na 65 mies., 64 raty po 2 185,92 zł i ostatnia 2 186,11 zł, koszt 27 654,49 zł, do zapłaty 142 084,99 zł (RRSO 8,51%).
 - **Uwagi:** Dla konsolidacji zobowiązań z innych banków (min. 30 000 zł) dostępny jest osobny wariant z niższą stawką nominalną (7,69%, RRSO od 7,97%).
-- **Strona oferty:** https://www.ing.pl/indywidualni/kredyty-i-pozyczki/pozyczka-gotowkowa-online
+- **Strona oferty:** https://www.ing.pl/indywidualni/kredyty-i-pozyczki/kalkulator-pozyczki
 - **Pozostałe warianty oferty (1):**
   - Pożyczka gotówkowa online - RRSO: 11,02%, opr.: zmienne: 12,49% (1-15 tys.), 10,49% (>15-30 tys.), 8,49% (>30-250 tys.), kwota: 1 000 - 250 000 zł, okres: do 120 mies.
 
@@ -160,7 +173,7 @@ Podkategorie kredytów gotówkowych:
 - **Kanał:** Serwis transakcyjny / aplikacja
 - **Dla kogo / warunki:** Klienci mBanku (osobne warunki dla aktywnych klientów oraz posiadaczy mKonta Intensive). Wniosek dostępny online w serwisie i aplikacji mobilnej.
 - **Przykład kosztu:** RRSO prezentowane na stronie: 11,24%, 0% prowizji. Parametry kwotowe, okres i stawka zależą od segmentu klienta, kwoty i opcjonalnych produktów dodatkowych.
-- **Strona oferty:** https://www.mbank.pl/indywidualny/kredyty/kredyty-gotowkowe/
+- **Strona oferty:** https://www.mbank.pl/indywidualny/kredyty/kredyty-gotowkowe/kredyt-nowosc/
 
 ### Bank Millennium - Pożyczka Gotówkowa (promocja edycja 15)
 
@@ -193,19 +206,6 @@ Podkategorie kredytów gotówkowych:
   - Kredyt na coś wyjątkowego - RRSO: 9,60%, opr.: 9,20% stałe, kwota: do 50 000 zł, okres: do 60 mies.
   - Kredyt gotówkowy standardowy - RRSO: 12,91%, opr.: Stawka indywidualna, kwota: do 200 000 zł, okres: do 120 mies.
 
-### Raiffeisen Digital Bank - Pożyczka gotówkowa (kod RDB870)
-
-- **RRSO:** 8,70%
-- **Oprocentowanie:** stałe (obniżka kodem o 2,10 p.p.)
-- **Kwota:** 5 000 - 150 000 zł (limit produktu 200 000 zł)
-- **Okres:** 12 - 120 mies.
-- **Prowizja / opłaty:** 0 zł prowizji
-- **Kanał:** 100% online
-- **Dla kogo / warunki:** Nowi klienci korzystający z kodu RDB870 (pula ograniczona do pierwszych 40 klientów). Weryfikacja i zawarcie umowy w pełni zdalnie.
-- **Przykład kosztu:** RRSO 8,70%, 0 zł prowizji, oprocentowanie stałe obniżone kodem o 2,10 p.p. Kwota promocyjna 5 000 - 150 000 zł na 12 - 120 mies.
-- **Uwagi:** Przed złożeniem wniosku warto potwierdzić, czy limitowana pula kodu RDB870 jest nadal aktywna.
-- **Strona oferty:** https://www.raiffeisendigital.com/pl/pl/pozyczki/pozyczka-gotowkowa.html
-
 ### VeloBank - Kredyt Gotówkowy zmiennoprocentowy
 
 - **RRSO:** 8,10%
@@ -230,7 +230,7 @@ Podkategorie kredytów gotówkowych:
 - **Dla kogo / warunki:** Promocja na Szybkie Wydatki aktywna do 28.02.2027 dla nowych klientów (wymagane wpływy min. 1 000 zł mies., e-mail i zgody). Osobny wariant online AIS jest dostępny bez konta w Banku Pocztowym.
 - **Przykład kosztu:** 59 500 zł na 86 mies., 85 rat po 905,06 zł i ostatnia 903,95 zł, koszt 18 334,05 zł, do zapłaty 77 834,05 zł (RRSO 8,07%).
 - **Uwagi:** Brak wpływu przez 2 mies. z rzędu w promocji na Szybkie Wydatki podnosi stawkę o 1 p.p.
-- **Strona oferty:** https://www.pocztowy.pl/indywidualni/kredyty-i-pozyczki
+- **Strona oferty:** https://www.pocztowy.pl/indywidualni/kredyty-i-pozyczki/kredyt-online-nie-tylko-dla-naszych-klientow
 - **Pozostałe warianty oferty (3):**
   - Kredyt online nie tylko dla naszych klientów (AIS) - RRSO: 8,83%, opr.: 8,49% zmienne (w przykładzie), kwota: do 70 000 zł, okres: do 120 mies.
   - Kredyt ze stałym oprocentowaniem - RRSO: 9,37%, opr.: 8,99% stałe (7,99% z ubezp.), kwota: 1 000 - 250 000 zł, okres: do 120 mies.

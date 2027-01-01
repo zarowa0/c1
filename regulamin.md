@@ -23,7 +23,7 @@ Linki partnerskie udostępniane są przez następujące podmioty zewnętrzne (si
 - **aff44 sp. z o.o.** - ul. Marka Kotańskiego 8/4, 10-166 Olsztyn (NIP: 5223035736, KRS: 0000570760, REGON: 362264862, Kapitał zakładowy: 500 000 zł) · domena linków: `tracking.aff44.com`
 - **Kredora sp. z o.o.** - al. Jana Pawła II 27, 00-867 Warszawa (NIP: 5273147851, KRS: 0001150660, REGON: 540708198, Kapitał zakładowy: 5 000 zł) · domena linków: `doafftracking.tech`
 - **Totalmoney.pl sp. z o.o.** - ul. Jaworska 13, 53-612 Wrocław (Sąd rejestrowy: Sąd Rejonowy dla Wrocławia-Fabrycznej VI Wydział Gospodarczy KRS, KRS: 45348, NIP: 8971652608, Kapitał zakładowy: 3 279 500,00 zł) · domena linków: `tmlead.pl`
-- **MYLEAD CY LTD** - Arch. Makariou III & Evagorou, 1-7, MITSI 3, 1. piętro, biuro 102, 1065 Nikozja, Cypr (Nr rejestrowy (HE): HE 450986, VAT UE: CY60026100J)
+- **MYLEAD CY LTD** - Arch. Makariou III & Evagorou, 1-7, MITSI 3, 1. piętro, biuro 102, 1065 Nikozja, Cypr (Nr rejestrowy (HE): HE 450986, VAT UE: CY60026100J) · domena linków: `goradar.xyz`
 - **Bonnier Business (Polska) sp. z o.o.** - ul. Kijowska 1, 03-738 Warszawa (NIP: 1130155210, KRS: 0000024847, REGON: 011823316, Kapitał zakładowy: 2 000 000 zł) · domena linków: `far.produktyfinansowe.pl`
 
 Kolejność pozycji w zestawieniach nie stanowi rekomendacji. Przed zawarciem umowy użytkownik powinien samodzielnie zapoznać się z aktualnymi warunkami, tabelą opłat, formularzem informacyjnym i regulaminem danego banku, SKOK-u lub pożyczkodawcy.

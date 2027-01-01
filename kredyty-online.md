@@ -4,6 +4,24 @@
 
 Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML](./)).
 
+### Erste Bank Polska - Pierwszy kredyt gotówkowy
+
+- **RRSO:** 7,97%
+- **Oprocentowanie:** 7,69% stałe
+- **Kwota:** do 15 000 zł (std. do 250 000 zł)
+- **Okres:** 3 - 120 mies. (std.)
+- **Kanał:** Aplikacja / online / oddział
+- **Strona oferty:** https://www.erstebank.pl/klient-indywidualny/kredyty/kredyt-gotowkowy-online
+
+### Raiffeisen Digital Bank - Pożyczka gotówkowa (kod RDB870)
+
+- **RRSO:** 8,70%
+- **Oprocentowanie:** stałe (obniżka kodem o 2,10 p.p.)
+- **Kwota:** 5 000 - 150 000 zł (limit produktu 200 000 zł)
+- **Okres:** 12 - 120 mies.
+- **Kanał:** 100% online
+- **Strona oferty:** https://www.raiffeisendigital.com/pl/pl/pozyczki/pozyczka-gotowkowa.html
+
 ### Ikano Bank - Kredyt gotówkowy na dowolny cel
 
 - **RRSO:** 8,59% / 10,44%
@@ -30,15 +48,6 @@ Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML]
 - **Okres:** 3 - 120 mies.
 - **Kanał:** Online lub oddział
 - **Strona oferty:** https://unicredit.pl/indywidualni/kredyty/kredyt-gotowkowy
-
-### Erste Bank Polska - Pierwszy kredyt gotówkowy
-
-- **RRSO:** 7,97%
-- **Oprocentowanie:** 7,69% stałe
-- **Kwota:** do 15 000 zł (std. do 250 000 zł)
-- **Okres:** 3 - 120 mies. (std.)
-- **Kanał:** Aplikacja / online / oddział
-- **Strona oferty:** https://www.erstebank.pl/klient-indywidualny/kredyty/kredyt-gotowkowy-online
 
 ### PKO Bank Polski - Pożyczka gotówkowa dla nowych pożyczkobiorców
 
@@ -74,7 +83,7 @@ Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML]
 - **Kwota:** powyżej 30 000 - 250 000 zł
 - **Okres:** do 120 mies.
 - **Kanał:** Moje ING / online
-- **Strona oferty:** https://www.ing.pl/indywidualni/kredyty-i-pozyczki/pozyczka-gotowkowa-online
+- **Strona oferty:** https://www.ing.pl/indywidualni/kredyty-i-pozyczki/kalkulator-pozyczki
 
 ### mBank - Kredyt gotówkowy
 
@@ -83,7 +92,7 @@ Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML]
 - **Kwota:** Wg kalkulatora w bankowości
 - **Okres:** Wg oferty indywidualnej
 - **Kanał:** Serwis transakcyjny / aplikacja
-- **Strona oferty:** https://www.mbank.pl/indywidualny/kredyty/kredyty-gotowkowe/
+- **Strona oferty:** https://www.mbank.pl/indywidualny/kredyty/kredyty-gotowkowe/kredyt-nowosc/
 
 ### Bank Millennium - Pożyczka Gotówkowa (promocja edycja 15)
 
@@ -103,15 +112,6 @@ Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML]
 - **Kanał:** Zdalnie z doradcą / online
 - **Strona oferty:** https://www.credit-agricole.pl/klienci-indywidualni/kredyty/kredyt-gotowkowy
 
-### Raiffeisen Digital Bank - Pożyczka gotówkowa (kod RDB870)
-
-- **RRSO:** 8,70%
-- **Oprocentowanie:** stałe (obniżka kodem o 2,10 p.p.)
-- **Kwota:** 5 000 - 150 000 zł (limit produktu 200 000 zł)
-- **Okres:** 12 - 120 mies.
-- **Kanał:** 100% online
-- **Strona oferty:** https://www.raiffeisendigital.com/pl/pl/pozyczki/pozyczka-gotowkowa.html
-
 ### VeloBank - Kredyt Gotówkowy zmiennoprocentowy
 
 - **RRSO:** 8,10%
@@ -128,7 +128,7 @@ Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML]
 - **Kwota:** 1 000 - 100 000 zł (std. do 250 000 zł)
 - **Okres:** 3 - 120 mies.
 - **Kanał:** Online
-- **Strona oferty:** https://www.pocztowy.pl/indywidualni/kredyty-i-pozyczki
+- **Strona oferty:** https://www.pocztowy.pl/indywidualni/kredyty-i-pozyczki/kredyt-online-nie-tylko-dla-naszych-klientow
 
 ### Bank BPS - Bezpieczna Gotówka w bankowości internetowej
 

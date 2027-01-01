@@ -57,4 +57,4 @@ Ostrzeżenie: zaciąganie kredytów i pożyczek wiąże się z ryzykiem dodatkow
 - [Polityka cookies](../polityka-cookies/)
 - [Kontakt](../kontakt/)
 
-© 2026 PoKredyt.NET
+© 2027 PoKredyt.NET

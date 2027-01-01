@@ -38,7 +38,7 @@ Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML]
 - **Kwota:** powyżej 30 000 - 250 000 zł
 - **Okres:** do 120 mies.
 - **Kanał:** Moje ING / online
-- **Strona oferty:** https://www.ing.pl/indywidualni/kredyty-i-pozyczki/pozyczka-gotowkowa-online
+- **Strona oferty:** https://www.ing.pl/indywidualni/kredyty-i-pozyczki/kalkulator-pozyczki
 
 ### mBank - Kredyt gotówkowy
 
@@ -47,7 +47,7 @@ Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML]
 - **Kwota:** Wg kalkulatora w bankowości
 - **Okres:** Wg oferty indywidualnej
 - **Kanał:** Serwis transakcyjny / aplikacja
-- **Strona oferty:** https://www.mbank.pl/indywidualny/kredyty/kredyty-gotowkowe/
+- **Strona oferty:** https://www.mbank.pl/indywidualny/kredyty/kredyty-gotowkowe/kredyt-nowosc/
 
 ### Bank Pocztowy - Kredyt na Szybkie Wydatki
 
@@ -56,7 +56,7 @@ Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML]
 - **Kwota:** 1 000 - 100 000 zł (std. do 250 000 zł)
 - **Okres:** 3 - 120 mies.
 - **Kanał:** Online
-- **Strona oferty:** https://www.pocztowy.pl/indywidualni/kredyty-i-pozyczki
+- **Strona oferty:** https://www.pocztowy.pl/indywidualni/kredyty-i-pozyczki/kredyt-online-nie-tylko-dla-naszych-klientow
 
 ## FAQ: Kredyty na dowód i bez zaświadczeń
 

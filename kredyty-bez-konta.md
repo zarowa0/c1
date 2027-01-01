@@ -4,6 +4,15 @@
 
 Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML](./)).
 
+### Raiffeisen Digital Bank - Pożyczka gotówkowa (kod RDB870)
+
+- **RRSO:** 8,70%
+- **Oprocentowanie:** stałe (obniżka kodem o 2,10 p.p.)
+- **Kwota:** 5 000 - 150 000 zł (limit produktu 200 000 zł)
+- **Okres:** 12 - 120 mies.
+- **Kanał:** 100% online
+- **Strona oferty:** https://www.raiffeisendigital.com/pl/pl/pozyczki/pozyczka-gotowkowa.html
+
 ### Ikano Bank - Kredyt gotówkowy na dowolny cel
 
 - **RRSO:** 8,59% / 10,44%
@@ -40,15 +49,6 @@ Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML]
 - **Kanał:** Online
 - **Strona oferty:** https://www.aliorbank.pl/klienci-indywidualni/kredyty-i-pozyczki/pozyczka
 
-### Raiffeisen Digital Bank - Pożyczka gotówkowa (kod RDB870)
-
-- **RRSO:** 8,70%
-- **Oprocentowanie:** stałe (obniżka kodem o 2,10 p.p.)
-- **Kwota:** 5 000 - 150 000 zł (limit produktu 200 000 zł)
-- **Okres:** 12 - 120 mies.
-- **Kanał:** 100% online
-- **Strona oferty:** https://www.raiffeisendigital.com/pl/pl/pozyczki/pozyczka-gotowkowa.html
-
 ### Bank Pocztowy - Kredyt na Szybkie Wydatki
 
 - **RRSO:** 8,07%
@@ -56,7 +56,7 @@ Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML]
 - **Kwota:** 1 000 - 100 000 zł (std. do 250 000 zł)
 - **Okres:** 3 - 120 mies.
 - **Kanał:** Online
-- **Strona oferty:** https://www.pocztowy.pl/indywidualni/kredyty-i-pozyczki
+- **Strona oferty:** https://www.pocztowy.pl/indywidualni/kredyty-i-pozyczki/kredyt-online-nie-tylko-dla-naszych-klientow
 
 ### Bank BPS - Bezpieczna Gotówka w bankowości internetowej
 
