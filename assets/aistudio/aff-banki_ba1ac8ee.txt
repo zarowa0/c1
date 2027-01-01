@@ -1,0 +1,20 @@
+{
+  "erste":         "https://tracking.aff44.com/aff_c?offer_id=2159&aff_id=2570&aff_sub=2&source=pokredyt",
+  "velobank": "https://tracking.aff44.com/aff_c?offer_id=1816&aff_id=2570&aff_sub=2&source=pokredyt",
+  "santanderconsumer":         "https://tracking.aff44.com/aff_c?offer_id=1448&aff_id=2570&aff_sub=2&source=pokredyt",
+  "creditagricole":         "https://www.credit-agricole.pl/klienci-indywidualni/kredyty/kredyt-gotowkowy",
+  "unicredit":       		"https://goradar.xyz/a/W6kM6SPW06izoD8",
+  "millennium":        "https://far.produktyfinansowe.pl/e/lead/22?source=pokredyt",
+  "pekao":               "https://tracking.aff44.com/aff_c?offer_id=1856&aff_id=2570&aff_sub=2&source=pokredyt",
+  "bnpparibas":            "https://tracking.aff44.com/aff_c?offer_id=1400&aff_id=2570&aff_sub=2&source=pokredyt",
+  "aliorbank":             "https://tracking.aff44.com/aff_c?offer_id=2062&aff_id=2570&aff_sub=2&source=pokredyt",
+  "erste":              "https://tracking.aff44.com/aff_c?offer_id=2159&aff_id=2570&aff_sub=2&source=pokredyt",
+   "pko":                 "https://tracking.aff44.com/aff_c?offer_id=1379&aff_id=2570&aff_sub=2&source=pokredyt",
+  "raiffeisendigital":		"https://tracking.aff44.com/aff_c?offer_id=1920&aff_id=2570&aff_sub=2&source=pokredyt",
+  "ikano":		"https://ikanobank.pl/kredyt-gotowkowy",
+  "ing":		"https://www.ing.pl/indywidualni/kredyty-i-pozyczki/kalkulator-pozyczki",
+  "mbank":                  "https://www.mbank.pl/indywidualny/kredyty/kredyty-gotowkowe/kredyt-nowosc/",
+  "bankpocztowy":          "https://www.pocztowy.pl/indywidualni/kredyty-i-pozyczki/kredyt-online-nie-tylko-dla-naszych-klientow",
+  "revolut":          "https://www.revolut.com/pl-PL/personal-loans/",
+  "inbank":                    "https://inbank.pl/kredyty/kredyt-gotowkowy-online"
+}

@@ -23,7 +23,7 @@ AddType "text/plain; charset=UTF-8" .txt
 
   RewriteCond %{HTTP_USER_AGENT} !Googlebot [NC]
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
-  RewriteRule ^(kredyty-na-dowod|kredyty-online|kredyty-bez-konta|pozyczki-skok|darmowe-pozyczki-0|pozyczki-pozabankowe|chwilowki-od-reki|chwilowki|pozyczki-bez-zaswiadczen|pozyczki-bez-baz|pozyczki-na-raty|pozyczki-dlugoterminowe|pozyczki-dla-firm-pod-zastaw|pozyczki-pozabankowe-dla-firm|darmowy-raport-bik|pesel-zastrzez-cofnij|kalkulatory|jak-to-dziala|faq-marek|zrodla|regulamin|polityka-prywatnosci|polityka-cookies|kontakt)/?$ $1.md [L,T=text/markdown;charset=UTF-8]
+  RewriteRule ^(kredyty-na-dowod|kredyty-online|kredyty-bez-konta|pozyczki-w-spoldzielczych|pozyczki-skok|darmowe-pozyczki-0|pozyczki-pozabankowe|chwilowki-od-reki|chwilowki|pozyczki-bez-zaswiadczen|pozyczki-bez-baz|pozyczki-na-raty|pozyczki-dlugoterminowe|pozyczki-dla-firm-pod-zastaw|pozyczki-pozabankowe-dla-firm|darmowy-raport-bik|pesel-zastrzez-cofnij|kalkulatory|jak-to-dziala|faq-marek|zrodla|regulamin|polityka-prywatnosci|polityka-cookies|kontakt)/?$ $1.md [L,T=text/markdown;charset=UTF-8]
 
   RewriteCond %{HTTP_USER_AGENT} !Googlebot [NC]
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]

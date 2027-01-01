@@ -1,11 +1,12 @@
-# Pożyczki i kredyty gotówkowe bankowe - porównanie 23 banków
+# Pożyczki i kredyty gotówkowe bankowe - porównanie 26 banków
 
-> PoKredyt.NET - zestawienie kredytów gotówkowych banków komercyjnych (14) i spółdzielczych (9). Zweryfikowano: 02.01.2027.
+> PoKredyt.NET - zestawienie kredytów gotówkowych banków komercyjnych (17) i spółdzielczych (9). Zweryfikowano: 02.01.2027.
 
 Podkategorie kredytów gotówkowych:
 - [Kredyty na dowód / bez zaświadczeń (6 banków)](kredyty-na-dowod.md) ([HTML](kredyty-na-dowod/))
-- [Kredyty online (15 banków)](kredyty-online.md) ([HTML](kredyty-online/))
-- [Bez zakładania konta (7 banków)](kredyty-bez-konta.md) ([HTML](kredyty-bez-konta/))
+- [Kredyty online (18 banków)](kredyty-online.md) ([HTML](kredyty-online/))
+- [Bez zakładania konta (8 banków)](kredyty-bez-konta.md) ([HTML](kredyty-bez-konta/))
+- [Pożyczki w spółdzielczych (9 banków)](pozyczki-w-spoldzielczych.md) ([HTML](pozyczki-w-spoldzielczych/))
 
 ## Banki komercyjne i spółdzielcze
 
@@ -25,6 +26,9 @@ Podkategorie kredytów gotówkowych:
 | Credit Agricole | Bank komercyjny | Kredyt gotówkowy na co tylko chcesz (nowy klient) | 7,93% | do 255 550 zł | do 120 mies. |
 | VeloBank | Bank komercyjny | Kredyt Gotówkowy zmiennoprocentowy | 8,10% | do 250 000 zł (1 os.) / 300 000 zł (2 os.) | 6 - 120 mies. |
 | Bank Pocztowy | Bank komercyjny | Kredyt na Szybkie Wydatki | 8,07% | 1 000 - 100 000 zł (std. do 250 000 zł) | 3 - 120 mies. |
+| Inbank | Bank komercyjny | Kredyt gotówkowy online | od 10,04% (przykł. 12,17%) | 2 000 - 120 000 zł | 4 - 84 mies. (stała) / 7 - 120 mies. (zmienna) |
+| Revolut | Bank komercyjny | Kredyt gotówkowy w aplikacji | Wg oceny (arch. przykł. 10,49%) | 500 - 150 000 zł (Centrum Pomocy: do 200 000 zł) | do 120 mies. |
+| Bank Pekao S.A. | Bank komercyjny | Pożyczka gotówkowa online | Wg aktualnej oferty (arch. 8,82%) | 1 000 - 250 000 zł | 12 - 120 mies. |
 | Bank BPS | Bank spółdzielczy | Bezpieczna Gotówka w bankowości internetowej | 8,61% | do 50 000 zł | do 120 mies. |
 | BS w Lipnie | Bank spółdzielczy | Kredyt Na co chcesz | 6,97% | Wg oceny indywidualnej | Wg umowy (przykł. 32 mies.) |
 | BS w Oleśnicy | Bank spółdzielczy | Kredyt dla Ciebie | 7,98% | 1 000 - 80 000 zł | do 60 mies. |
@@ -236,6 +240,48 @@ Podkategorie kredytów gotówkowych:
   - Kredyt ze stałym oprocentowaniem - RRSO: 9,37%, opr.: 8,99% stałe (7,99% z ubezp.), kwota: 1 000 - 250 000 zł, okres: do 120 mies.
   - Kredyt online ze stałym oprocentowaniem - RRSO: 9,37%, opr.: 8,99% stałe, kwota: 1 000 - 70 000 zł, okres: 3 - 120 mies.
 
+### Inbank - Kredyt gotówkowy online
+
+- **RRSO:** od 10,04% (przykł. 12,17%)
+- **Oprocentowanie:** stałe od 9,99% / zmienne od 6,0 p.p. + POLSTR 3M
+- **Kwota:** 2 000 - 120 000 zł
+- **Okres:** 4 - 84 mies. (stała) / 7 - 120 mies. (zmienna)
+- **Prowizja / opłaty:** od 0% (w przykł. 237,60 zł)
+- **Kanał:** 100% online (PSD2/AIS, bez konta)
+- **Dla kogo / warunki:** Obywatel Polski z dowodem osobistym, telefonem, adresem e-mail i rachunkiem bankowym w Polsce. Wniosek jednoosobowy (bez zgody małżonka). W razie potrzeby bank prosi o dokumenty PDF na adres poczta@inbank.pl (AS Inbank Oddział w Polsce, ul. Fabryczna 5, Warszawa, KRS 0000635086, nadzór estońskiego Finantsinspektsioon i KNF w zakresie art. 141a Prawa bankowego).
+- **Przykład kosztu:** 18 000 zł na 66 mies., opr. stałe 10,99%, prowizja 237,60 zł (3,60 zł w każdej racie), odsetki 6 157,24 zł, całkowity koszt 6 394,84 zł, do zapłaty 24 394,84 zł, 65 rat po 369,62 zł i ostatnia 369,54 zł (RRSO 12,17%, kalkulacja 03.11.2026).
+- **Uwagi:** Wcześniejsza spłata bez opłaty (domyślnie skraca okres). Pierwsza zmiana harmonogramu 0 zł, każda kolejna oraz aneks lub zaświadczenie 50 zł. Odsetki za opóźnienie 18,5% (stopa ref. NBP 3,75%). Kredyt trafia do BIK. Decyzja UOKiK z września 2026 r. (4,692 mln zł, nieprawomocna, bank zapowiedział odwołanie) dotyczyła kredytów wiązanych (OZE), a nie kredytu gotówkowego.
+- **Strona oferty:** https://inbank.pl/kredyty/kredyt-gotowkowy-online
+- **Pozostałe warianty oferty (2):**
+  - Stopa stała - RRSO: od 10,61%, opr.: od 9,99% stałe, kwota: 2 000 - 120 000 zł, okres: 4 - 84 mies.
+  - Stopa zmienna - RRSO: od 10,04%, opr.: od 6,0 p.p. + POLSTR 3M, kwota: 2 000 - 120 000 zł, okres: 7 - 120 mies.
+
+### Revolut - Kredyt gotówkowy w aplikacji
+
+- **RRSO:** Wg oceny (arch. przykł. 10,49%)
+- **Oprocentowanie:** Ustalane indywidualnie
+- **Kwota:** 500 - 150 000 zł (Centrum Pomocy: do 200 000 zł)
+- **Okres:** do 120 mies.
+- **Prowizja / opłaty:** 0 zł w przykł. (bez opłat za wcześn. spłatę i zmianę daty)
+- **Kanał:** Aplikacja mobilna Revolut
+- **Dla kogo / warunki:** Wiek min. 18 lat, polski dowód osobisty lub paszport i PESEL, stałe zamieszkanie w Polsce, polski numer telefonu, regularny dochód oraz brak ujemnego salda Revolut. Weryfikacja przez otwartą bankowość trwa do 5 dni roboczych. Wniosek zgłaszany jest do BIK (Revolut Bank UAB).
+- **Przykład kosztu:** Przykład historyczny (kalkulacja 29.08.2023): 12 000 zł na 36 mies., opr. stałe 9,99%, prowizja 0 zł, odsetki 1 937,40 zł, do zapłaty 13 937,40 zł, rata 387,15 zł (RRSO 10,49%). Aktualne warunki ustalane są indywidualnie w aplikacji.
+- **Uwagi:** W materiałach Revolut występuje rozbieżność maksymalnej kwoty: strona produktu podaje 150 000 zł, a Centrum Pomocy do 200 000 zł. Ostateczny limit i cena widoczne są po ocenie zdolności w aplikacji.
+- **Strona oferty:** https://www.revolut.com/pl-PL/personal-loans/
+
+### Bank Pekao S.A. - Pożyczka gotówkowa online
+
+- **RRSO:** Wg aktualnej oferty (arch. 8,82%)
+- **Oprocentowanie:** Wg aktualnej oferty
+- **Kwota:** 1 000 - 250 000 zł
+- **Okres:** 12 - 120 mies.
+- **Prowizja / opłaty:** Wg taryfy (arch. 0%)
+- **Kanał:** Online do 8 000 zł / pow. 8 000 zł oddział
+- **Dla kogo / warunki:** Progi okresu spłaty zależą od kwoty: 1 000 - 2 999 zł (12 - 36 mies.), 3 000 - 14 999 zł (12 - 96 mies.), 15 000 - 250 000 zł (12 - 120 mies.). Weryfikacja tożsamości przez PeoPay (zdjęcie twarzy i dowód) lub logowanie w innym banku. Wypłata nawet w 1 dzień od podpisania umowy (Bank Polska Kasa Opieki S.A.).
+- **Przykład kosztu:** Archiwalny przykład promocji do 11.01.2026 (kalkulacja 24.11.2025): 9 079 zł na 30 mies., opr. zmienne 8,47%, prowizja 0%, koszt 1 027,02 zł, do zapłaty 10 106,02 zł, 29 rat po 336,87 zł i ostatnia 336,79 zł (RRSO 8,82%).
+- **Uwagi:** Poprzednie kampanie promocyjne (RRSO 8,82% do 11.01.2026 oraz 8,09% do 08.11.2026) zakończyły się. Aktualne oprocentowanie, prowizję i przykład reprezentatywny sprawdź bezpośrednio w formularzu banku.
+- **Strona oferty:** https://www.pekao.com.pl/klient-indywidualny/pozyczanie-gotowki.html
+
 ### Bank BPS - Bezpieczna Gotówka w bankowości internetowej
 
 - **RRSO:** 8,61%
@@ -385,7 +431,7 @@ Dla kredytu konsumenckiego do 255 550 zł przysługuje 14 dni na odstąpienie be
 - [Pożyczki SKOK - 9 kas](pozyczki-skok.md) ([HTML](pozyczki-skok/))
 - [Darmowe pożyczki 0% - 12 chwilówek](darmowe-pozyczki-0.md) ([HTML](darmowe-pozyczki-0/))
 - [Pożyczki pozabankowe - 77 firm i pośredników](pozyczki-pozabankowe.md) ([HTML](pozyczki-pozabankowe/))
-- [Pożyczki pozabankowe dla firm (B2B) - 33 ofert](pozyczki-pozabankowe-dla-firm.md) ([HTML](pozyczki-pozabankowe-dla-firm/))
+- [Pożyczki pozabankowe dla firm (B2B) - 33 oferty](pozyczki-pozabankowe-dla-firm.md) ([HTML](pozyczki-pozabankowe-dla-firm/))
 - [Pożyczki dla firm pod zastaw - 21 ofert i FAQ](pozyczki-dla-firm-pod-zastaw.md) ([HTML](pozyczki-dla-firm-pod-zastaw/))
 - [Kalkulatory finansowe (13 narzędzi)](kalkulatory.md) ([HTML](kalkulatory/))
 - [Darmowy Raport BIK (kopia danych RODO)](darmowy-raport-bik.md) ([HTML](darmowy-raport-bik/))

@@ -18,7 +18,7 @@ Materiał ma wyłącznie charakter informacyjny i nie stanowi doradztwa finansow
 - Pośrednicy i agregatory (osobna tabela): 8
 - Pozycje wykluczone z 0%: 8
 - Zweryfikowane źródła: 25
-- Osobne FAQ marek: 11 firm (110 pytań i odpowiedzi)
+- Osobne FAQ marek: 114 firm (434 pytania i odpowiedzi)
 
 ## Najważniejsze rozbieżności w regulaminach
 
@@ -471,22 +471,22 @@ Wykluczono m.in. Creditstar (0% odsetek, ale występują prowizja i koszty całk
 
 ## Podstrony serwisu
 
-- [Pożyczki bankowe - 23 banków](index.md) ([HTML](./))
+- [Pożyczki bankowe - 26 banków](index.md) ([HTML](./))
 - [Pożyczki SKOK - 9 kas](pozyczki-skok.md) ([HTML](pozyczki-skok/))
 - [Pożyczki pozabankowe - katalog firm, pośredników i agregatorów](pozyczki-pozabankowe.md) ([HTML](pozyczki-pozabankowe/))
 - [Chwilówki - 49 ofert](chwilowki.md) ([HTML](chwilowki/))
 - [Chwilówki od ręki - 29 ofert](chwilowki-od-reki.md) ([HTML](chwilowki-od-reki/))
 - [Bez zaświadczeń / na dowód - 38 ofert](pozyczki-bez-zaswiadczen.md) ([HTML](pozyczki-bez-zaswiadczen/))
-- [Pożyczki na raty - 44 ofert](pozyczki-na-raty.md) ([HTML](pozyczki-na-raty/))
+- [Pożyczki na raty - 44 oferty](pozyczki-na-raty.md) ([HTML](pozyczki-na-raty/))
 - [Pożyczki długoterminowe - 17 ofert](pozyczki-dlugoterminowe.md) ([HTML](pozyczki-dlugoterminowe/))
 - [BEZ BAZ - 28 ofert](pozyczki-bez-baz.md) ([HTML](pozyczki-bez-baz/))
-- [Pożyczki pozabankowe dla firm (B2B) - 33 ofert](pozyczki-pozabankowe-dla-firm.md) ([HTML](pozyczki-pozabankowe-dla-firm/))
+- [Pożyczki pozabankowe dla firm (B2B) - 33 oferty](pozyczki-pozabankowe-dla-firm.md) ([HTML](pozyczki-pozabankowe-dla-firm/))
 - [Pożyczki dla firm pod zastaw - 21 ofert i FAQ](pozyczki-dla-firm-pod-zastaw.md) ([HTML](pozyczki-dla-firm-pod-zastaw/))
 - [Kalkulatory finansowe (13 narzędzi)](kalkulatory.md) ([HTML](kalkulatory/))
 - [Darmowy Raport BIK (kopia danych RODO)](darmowy-raport-bik.md) ([HTML](darmowy-raport-bik/))
 - [PESEL - zastrzeż lub cofnij zastrzeżenie](pesel-zastrzez-cofnij.md) ([HTML](pesel-zastrzez-cofnij/))
 - [Jak to działa](jak-to-dziala.md) ([HTML](jak-to-dziala/))
-- [FAQ marek - 11 firm, 110 pytań](faq-marek.md) ([HTML](faq-marek/))
+- [FAQ marek - 114 firm, 434 pytania](faq-marek.md) ([HTML](faq-marek/))
 - [Regulaminy / dokumenty (25)](zrodla.md) ([HTML](zrodla/))
 - [Regulamin serwisu](regulamin.md) ([HTML](regulamin/))
 - [Polityka prywatności (RODO) i dane administratora](polityka-prywatnosci.md) ([HTML](polityka-prywatnosci/))

@@ -2,7 +2,7 @@
 
 > Podkategoria zestawienia B2B obejmująca oferty pożyczek dla firm z opcją zabezpieczenia nieruchomością (hipoteka) lub innym majątkiem.
 
-Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 ofert)](pozyczki-pozabankowe-dla-firm.md) ([HTML](pozyczki-pozabankowe-dla-firm/)).
+Powrót do pełnego katalogu: [Pożyczki pozabankowe dla firm (33 oferty)](pozyczki-pozabankowe-dla-firm.md) ([HTML](pozyczki-pozabankowe-dla-firm/)).
 
 ## Bezpośredni finansujący (18)
 

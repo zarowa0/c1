@@ -1,8 +1,8 @@
-# Kredyty gotówkowe bez zakładania konta (7)
+# Kredyty gotówkowe bez zakładania konta (8)
 
 > "Bez konta" oznacza brak obowiązku zakładania nowego ROR w banku kredytującym. Pieniądze trafiają na Twój obecny rachunek w innym banku, z którego możesz też spłacać raty przelewem.
 
-Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML](./)).
+Powrót do pełnego katalogu: [Pożyczki bankowe (26 banków)](index.md) ([HTML](./)).
 
 ### Raiffeisen Digital Bank - Pożyczka gotówkowa (kod RDB870)
 
@@ -57,6 +57,15 @@ Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML]
 - **Okres:** 3 - 120 mies.
 - **Kanał:** Online
 - **Strona oferty:** https://www.pocztowy.pl/indywidualni/kredyty-i-pozyczki/kredyt-online-nie-tylko-dla-naszych-klientow
+
+### Inbank - Kredyt gotówkowy online
+
+- **RRSO:** od 10,04% (przykł. 12,17%)
+- **Oprocentowanie:** stałe od 9,99% / zmienne od 6,0 p.p. + POLSTR 3M
+- **Kwota:** 2 000 - 120 000 zł
+- **Okres:** 4 - 84 mies. (stała) / 7 - 120 mies. (zmienna)
+- **Kanał:** 100% online (PSD2/AIS, bez konta)
+- **Strona oferty:** https://inbank.pl/kredyty/kredyt-gotowkowy-online
 
 ### Bank BPS - Bezpieczna Gotówka w bankowości internetowej
 

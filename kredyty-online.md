@@ -1,8 +1,8 @@
-# Kredyty gotówkowe online (15)
+# Kredyty gotówkowe online (18)
 
 > Przed złożeniem wniosku sprawdź, które etapy (identyfikacja, decyzja, podpisanie umowy, wypłata) przebiegają w pełni zdalnie, a czy dana oferta dotyczy wyłącznie obecnych klientów banku.
 
-Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML](./)).
+Powrót do pełnego katalogu: [Pożyczki bankowe (26 banków)](index.md) ([HTML](./)).
 
 ### Erste Bank Polska - Pierwszy kredyt gotówkowy
 
@@ -129,6 +129,33 @@ Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML]
 - **Okres:** 3 - 120 mies.
 - **Kanał:** Online
 - **Strona oferty:** https://www.pocztowy.pl/indywidualni/kredyty-i-pozyczki/kredyt-online-nie-tylko-dla-naszych-klientow
+
+### Inbank - Kredyt gotówkowy online
+
+- **RRSO:** od 10,04% (przykł. 12,17%)
+- **Oprocentowanie:** stałe od 9,99% / zmienne od 6,0 p.p. + POLSTR 3M
+- **Kwota:** 2 000 - 120 000 zł
+- **Okres:** 4 - 84 mies. (stała) / 7 - 120 mies. (zmienna)
+- **Kanał:** 100% online (PSD2/AIS, bez konta)
+- **Strona oferty:** https://inbank.pl/kredyty/kredyt-gotowkowy-online
+
+### Revolut - Kredyt gotówkowy w aplikacji
+
+- **RRSO:** Wg oceny (arch. przykł. 10,49%)
+- **Oprocentowanie:** Ustalane indywidualnie
+- **Kwota:** 500 - 150 000 zł (Centrum Pomocy: do 200 000 zł)
+- **Okres:** do 120 mies.
+- **Kanał:** Aplikacja mobilna Revolut
+- **Strona oferty:** https://www.revolut.com/pl-PL/personal-loans/
+
+### Bank Pekao S.A. - Pożyczka gotówkowa online
+
+- **RRSO:** Wg aktualnej oferty (arch. 8,82%)
+- **Oprocentowanie:** Wg aktualnej oferty
+- **Kwota:** 1 000 - 250 000 zł
+- **Okres:** 12 - 120 mies.
+- **Kanał:** Online do 8 000 zł / pow. 8 000 zł oddział
+- **Strona oferty:** https://www.pekao.com.pl/klient-indywidualny/pozyczanie-gotowki.html
 
 ### Bank BPS - Bezpieczna Gotówka w bankowości internetowej
 

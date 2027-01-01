@@ -6,7 +6,7 @@ Podkategorie pożyczek pozabankowych:
 - [Chwilówki (49 ofert)](chwilowki.md) ([HTML](chwilowki/))
 - [Chwilówki od ręki (29 ofert)](chwilowki-od-reki.md) ([HTML](chwilowki-od-reki/))
 - [Bez zaświadczeń / na dowód (38 ofert)](pozyczki-bez-zaswiadczen.md) ([HTML](pozyczki-bez-zaswiadczen/))
-- [Pożyczki na raty (44 ofert)](pozyczki-na-raty.md) ([HTML](pozyczki-na-raty/))
+- [Pożyczki na raty (44 oferty)](pozyczki-na-raty.md) ([HTML](pozyczki-na-raty/))
 - [Pożyczki długoterminowe (17 ofert)](pozyczki-dlugoterminowe.md) ([HTML](pozyczki-dlugoterminowe/))
 - [BEZ BAZ (28 ofert)](pozyczki-bez-baz.md) ([HTML](pozyczki-bez-baz/))
 

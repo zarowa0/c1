@@ -1,4 +1,4 @@
-- [Przejdź do treści głównej](#main-content)[PoKredyt.NET](../)**Kalkulatory[Raport BIK](../darmowy-raport-bik/)[PESEL](../pesel-zastrzez-cofnij/)[Jak to działa](../jak-to-dziala/)[FAQ](../jak-to-dziala/#faq)[Kontakt](../kontakt/)[Pożyczki bankowe (23)](../)[Pożyczki SKOK (9)](../pozyczki-skok/)[Darmowe pożyczki 0% (12)](../darmowe-pozyczki-0/)[Pożyczki pozabankowe (77)](../pozyczki-pozabankowe/)Darmowy Raport BIK (kopia danych RODO)Standardowy komercyjny Raport BIK kosztuje zwykle 59 zł**. Zgodnie z art. 15 RODO możesz jednak raz na 6 miesięcy otrzymać bezpłatną kopię swoich danych zgromadzonych w BIK (0 zł).[Załóż bezpłatne konto w BIK](https://nowekonto.bik.pl/register/confirm-identity-method-selection/)[Przejdź do wzoru wniosku](#bik-wzor-wniosku)Przejście na nowekonto.bik.pl ## [Bezpłatna kopia danych (RODO)](#bik-kopia-rodo) 0,00 złDostępna bezpłatnie co 6 miesięcy (art. 15 RODO).
+- [Przejdź do treści głównej](#main-content)[PoKredyt.NET](../)**Kalkulatory[Raport BIK](../darmowy-raport-bik/)[PESEL](../pesel-zastrzez-cofnij/)[Jak to działa](../jak-to-dziala/)[FAQ](../jak-to-dziala/#faq)[Kontakt](../kontakt/)[Pożyczki bankowe (26)](../)[Pożyczki SKOK (9)](../pozyczki-skok/)[Darmowe pożyczki 0% (12)](../darmowe-pozyczki-0/)[Pożyczki pozabankowe (77)](../pozyczki-pozabankowe/)Darmowy Raport BIK (kopia danych RODO)Standardowy komercyjny Raport BIK kosztuje zwykle 59 zł**. Zgodnie z art. 15 RODO możesz jednak raz na 6 miesięcy otrzymać bezpłatną kopię swoich danych zgromadzonych w BIK (0 zł).[Załóż bezpłatne konto w BIK](https://nowekonto.bik.pl/register/confirm-identity-method-selection/)[Przejdź do wzoru wniosku](#bik-wzor-wniosku)Przejście na nowekonto.bik.pl ## [Bezpłatna kopia danych (RODO)](#bik-kopia-rodo) 0,00 złDostępna bezpłatnie co 6 miesięcy (art. 15 RODO).
 - Zawiera aktywne i zamknięte kredyty, opóźnienia, zapytania i zgody.
 - Czas oczekiwania: ustawowo do 30 dni (zwykle w formie pliku PDF).
 - Nie zawiera oceny punktowej (scoringu) ani danych z BIG InfoMonitor.
@@ -60,7 +60,7 @@ Ostrzeżenie: zaciąganie kredytów i pożyczek wiąże się z ryzykiem dodatkow
 - [PESEL - zastrzeż / cofnij](../pesel-zastrzez-cofnij/)
 - [Regulaminy / dokumenty](../zrodla/)
 - [Pytania i odpowiedzi (FAQ)](../jak-to-dziala/#faq)
-- [FAQ marek (11 firm)](../faq-marek/)
+- [FAQ marek (114 firm)](../faq-marek/)
 - [Jak to działa](../jak-to-dziala/)
 
 ## [Dokumenty prawne](#stopka-prawne)

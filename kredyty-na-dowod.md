@@ -2,7 +2,7 @@
 
 > Hasło "na dowód" lub "bez zaświadczeń" oznacza uproszczoną ścieżkę potwierdzania dochodu (np. przez zgodę AIS na wgląd w rachunek lub historię wpływów u obecnego klienta banku), a nie rezygnację z ustawowej oceny zdolności kredytowej.
 
-Powrót do pełnego katalogu: [Pożyczki bankowe (23 banków)](index.md) ([HTML](./)).
+Powrót do pełnego katalogu: [Pożyczki bankowe (26 banków)](index.md) ([HTML](./)).
 
 ### PKO Bank Polski - Pożyczka gotówkowa dla nowych pożyczkobiorców
 
