@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="PoKredyt.NET">
+  <!-- Red upper bar + bevel -->
+  <path d="M 27 8 L 112 8 C 122 8 131 11 139 17 L 173 41 C 176 43 179 46 181 49 L 130 58 L 27 58 Z" fill="#E6241E" />
+  <!-- Orange curved right arm -->
+  <path d="M 130 58 L 181 49 C 185 55 187 63 187 71 L 187 89 C 187 96 186 102 183 108 L 130 98 C 134 94 137 88 137 81 L 137 71 C 137 66 134 61 130 58 Z" fill="#FD8604" />
+  <!-- Green lower return arm -->
+  <path d="M 130 98 L 183 108 C 179 116 172 123 163 128 L 89 162 L 89 118 L 123 102 C 126 101 128 100 130 98 Z" fill="#05944A" />
+  <!-- Orange lower-left diagonal top -->
+  <path d="M 27 101 L 107 62 L 107 100 L 78 114 L 78 130 L 27 153 Z" fill="#FD8604" />
+  <!-- Green lower-left stem -->
+  <path d="M 27 153 L 78 130 L 78 192 L 27 192 Z" fill="#05944A" />
+</svg>

@@ -1,0 +1,147 @@
+Order Deny,Allow
+Deny from all
+Allow from 37.31
+
+
+# PoKredyt.NET - utwardzona konfiguracja Apache
+# Brak ogolnego przekierowania brakujacych sciezek do index.html: nieistniejace URL zwracaja HTTP 404.
+
+ServerSignature Off
+Options -Indexes -ExecCGI -MultiViews
+DirectoryIndex index.html
+
+# Dedykowane strony bledow HTTP (root-relative - dzialaja na kazdym poziomie URL)
+ErrorDocument 400 /400.html
+ErrorDocument 401 /401.html
+ErrorDocument 403 /403.html
+ErrorDocument 404 /404.html
+ErrorDocument 500 /500.html
+ErrorDocument 503 /503.html
+
+# UTF-8 oraz jawne typy MIME
+AddDefaultCharset UTF-8
+AddType "text/markdown; charset=UTF-8" .md
+AddType "text/plain; charset=UTF-8" .txt
+AddType "image/webp" .webp
+AddType "image/svg+xml" .svg
+
+# Zezwolenie wylacznie na bezpieczne metody HTTP (serwis czysto statyczny)
+<IfModule mod_authz_core.c>
+  <LimitExcept GET HEAD OPTIONS>
+    Require all denied
+  </LimitExcept>
+</IfModule>
+
+# Blokada plikow ukrytych (z wyjatkiem .well-known), konfiguracji i kopii zapasowych
+<FilesMatch "(^\.(?!well-known)|\.(env|git|gitignore|gitattributes|htpasswd|ini|log|sh|sql|sqlite|bak|swp|swo|old|orig|tmp|yml|yaml|toml|lock|map|ts|tsx|jsx)$|package(-lock)?\.json|tsconfig\.json|vite\.config\.|composer\.(json|lock)|wp-config\.php)">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# Blokada wykonywania skryptow po stronie serwera w katalogu statycznym
+<FilesMatch "\.(php|php[0-9]|phtml|phar|pl|py|rb|cgi|asp|aspx|jsp)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Blokada metod TRACE/TRACK oraz probe dostepu do katalogow ukrytych (poza .well-known)
+  RewriteCond %{REQUEST_METHOD} ^(TRACE|TRACK|DELETE|PUT|PATCH|CONNECT) [NC]
+  RewriteRule ^ - [F,L]
+
+  RewriteCond %{REQUEST_URI} !^/\.well-known/
+  RewriteRule (^|/)\. - [F,L]
+
+  # Blokada typowych prob naduzyc, traversal, skanerow CMS i wstrzykniec w query string / URI
+  RewriteCond %{REQUEST_URI} (wp-admin|wp-login\.php|xmlrpc\.php|wp-content|wp-includes|phpmyadmin|adminer|cgi-bin|etc/passwd|proc/self|\.{2,}) [NC,OR]
+  RewriteCond %{QUERY_STRING} (\.{2}/|\.{2}\\|<script|%3Cscript|javascript:|vbscript:|base64_encode|concat\(|union(%20|\+)+select|information_schema|benchmark\(|sleep\(|GLOBALS|_REQUEST|auto_prepend_file|allow_url_include|eval\(|php://) [NC]
+  RewriteRule ^ - [F,L]
+
+  # Wymuszenie HTTPS oraz domeny bez www (tylko na produkcji pokredyt.net)
+  RewriteCond %{HTTP_HOST} ^www\.pokredyt\.net$ [NC]
+  RewriteRule ^ https://pokredyt.net%{REQUEST_URI} [R=301,L,NE]
+
+  RewriteCond %{HTTP_HOST} ^pokredyt\.net$ [NC]
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+  RewriteRule ^ https://pokredyt.net%{REQUEST_URI} [R=301,L,NE]
+
+  # Ochrona przed hotlinkowaniem obrazow i logo (dozwolone: brak referera oraz pokredyt.net)
+  RewriteCond %{HTTP_REFERER} !^$
+  RewriteCond %{HTTP_REFERER} !^https?://(www\.)?pokredyt\.net(/|$) [NC]
+  RewriteRule \.(png|jpe?g|gif|webp|avif|svg|ico)$ - [F,NC,L]
+
+  # Trwale przekierowania 301 ze starych adresow
+  RewriteRule ^pozyczki-dla-firm/?$ /pozyczki-pozabankowe-dla-firm/ [R=301,L]
+  RewriteRule ^faq-marek/?$ /faq-marek-pozabankowych/ [R=301,L]
+  RewriteRule ^faq-marek\.md$ /faq-marek-pozabankowych.md [R=301,L]
+
+  # Negocjacja Accept: text/markdown (addytywna i odwracalna - nigdy nie dotyczy Googlebot ani ludzi)
+  RewriteCond %{HTTP_USER_AGENT} !Googlebot [NC]
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^$ index.md [L,T=text/markdown;charset=UTF-8]
+
+  RewriteCond %{HTTP_USER_AGENT} !Googlebot [NC]
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^(kredyty-na-dowod|kredyty-online|kredyty-bez-konta|pozyczki-w-spoldzielczych|pozyczki-skok|darmowe-pozyczki-0|pozyczki-pozabankowe|chwilowki-od-reki|chwilowki|pozyczki-bez-zaswiadczen|pozyczki-bez-baz|pozyczki-na-raty|pozyczki-dlugoterminowe|pozyczki-dla-firm-pod-zastaw|pozyczki-pozabankowe-dla-firm|darmowy-raport-bik|pesel-zastrzez-cofnij|kalkulatory|jak-to-dziala|faq-marek-pozabankowych|zrodla|regulamin|polityka-prywatnosci|polityka-cookies|kontakt)/?$ $1.md [L,T=text/markdown;charset=UTF-8]
+
+  RewriteCond %{HTTP_USER_AGENT} !Googlebot [NC]
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^kalkulatory/(zdolnosc-kredytowa|kalkulator-rat|kalkulator-pozyczki-gotowkowej|kalkulator-chwilowek|kalkulator-pozyczki-prywatnej|kalkulator-pozyczki-leasingowej|kalkulator-pozyczki-hipotecznej|kalkulator-pozyczki-pod-zastaw|kalkulator-inwestycji-na-kredyt|kalkulator-odsetek|koszty-braku-splaty|koszty-sadowe|kalkulator-przedterminowej-splaty)/?$ kalkulatory-$1.md [L,T=text/markdown;charset=UTF-8]
+
+  # Brak reguly catch-all do index.html: nieistniejace podstrony zawsze zwracaja HTTP 404 (404.html)
+</IfModule>
+
+# Naglowki bezpieczenstwa (anti-clickjacking, CSP, HSTS, MIME sniffing, COOP/CORP, polityki uprawnien)
+<IfModule mod_headers.c>
+  Header always unset X-Powered-By
+  Header always unset Server
+  Header always set X-Frame-Options "DENY"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-XSS-Protection "0"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Cross-Origin-Resource-Policy "same-origin"
+  Header always set X-Permitted-Cross-Domain-Policies "none"
+  Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains; preload" env=HTTPS
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+
+  # Brak indeksowania stron bledow HTTP
+  <FilesMatch "^(400|401|403|404|500|503)\.html$">
+    Header always set X-Robots-Tag "noindex, nofollow"
+    Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+  </FilesMatch>
+
+  # Separacja cache dla negocjacji tresci (HTML vs Markdown)
+  <FilesMatch "\.(html|md)$">
+    Header append Vary Accept
+  </FilesMatch>
+
+  # Dlugi cache dla hashowanych zasobow statycznych
+  <FilesMatch "\.(css|js|webp|png|jpe?g|svg|ico|woff2)$">
+    Header set Cache-Control "public, max-age=2592000, immutable"
+  </FilesMatch>
+
+  <FilesMatch "\.(html|md|xml|txt)$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
+</IfModule>
+
+# Kompresja HTTP
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml text/markdown application/javascript application/json application/xml image/svg+xml
+</IfModule>
